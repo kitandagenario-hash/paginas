@@ -15,6 +15,9 @@
 - Publicados em 14/12: Celular, Pacote Office, Excel/Power BI, Violão, Guitarra, Manicure e Pedicure, +500 Treinos, 30 Dias, Receitas, STC, Epóxi (botões vão direto ao checkout)
 - Observação: Manicure e Pedicure (Faby) — checkout de afiliado R$ 149; a página da produtora mostra promoção de R$ 59 em outra oferta.
 
+## Removidos
+- 14/12: 30 Dias Para Emagrecer (928522) e Receitas Para Secar (531261): Hotmart mostra "produto não está mais disponível"; páginas viraram redirecionamento para a vitrine.
+
 ## Próximas buscas de cursos (Kiwify marketplace e Hotmart Mercado de afiliação)
 - Profissões e dores: eletricista, refrigeração/ar split, solda, energia solar, motos, funilaria, pintura automotiva, marcenaria, confeitaria, salgados, costura, barbeiro, cílios, sobrancelha, estética, drywall, CNC, AutoCAD, inglês para trabalho, concursos.
 - Conferir sempre as ofertas reais (aba Ofertas/Links), não o "Receba até".
