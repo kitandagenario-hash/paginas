@@ -48,3 +48,9 @@
 - Definidas em gerador/prateleiras.json; gerar com `python3 gerador/prateleiras.py` DEPOIS do gerar.py (o gerar.py já põe as prateleiras no sitemap).
 - Publicadas: cursos-para-renda-extra, cursos-de-beleza-para-trabalhar-em-casa, cursos-de-construcao-civil-online, cursos-de-ingles-para-destravar-a-fala, cursos-baratos-com-certificado.
 - Ao publicar curso novo, incluir o slug na prateleira certa. Os links das prateleiras aparecem sozinhos na home (bloco "Procurando por objetivo?").
+
+
+## 14/12 tarde – Hotmart (Termos de Uso autorizados pelo Genario em todas as afiliações)
+- Publicados com pixel e fotos IA: curso-de-eletricista-online (ID 1138056, R$229,95), curso-ar-condicionado-split (ID 1485300, R$97; produtor proíbe usar a marca "TOP REFRIGERISTA" — não usar no título/slug), curso-de-autocad (ID 2118888, R$497, comissão até R$268 – candidato a anúncio).
+- Checkout Hotmart de afiliado: pay.hotmart.com/<código>?off=<oferta>&checkoutMode=10&ref=<hotlink> (código/oferta pelo botão "Comprar agora" do Mercado; hotlink em app.hotmart.com/hotlinks/<ID>).
+- Kiwify ainda pendentes (14h): HH6SThEg, XWb2FZtI, EKioZGc5, IUCchahw. No PC de casa a Kiwify logada é dashboard.kiwify.com (sem .br).
