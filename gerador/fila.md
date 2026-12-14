@@ -29,3 +29,8 @@
 - curso-de-automaquiagem, curso-manutencao-maquina-de-costura, curso-de-costura-do-zero, curso-confeitaria-pet-petiscos-para-caes (pixel 2017930229642840 salvo em todos; links = checkout).
 - PENDENTE: confeitaria-pet sem imagem (páginas do produtor quebradas) → gerar imagem IA (bolo/petisco para cães).
 - Próximos nichos Kiwify: eletricista, barbeiro, sobrancelha, inglês, marcenaria, drywall.
+
+## 14/12 manhã – mais 5 Kiwify publicados (pixel salvo)
+- curso-de-drywall (R$597, comissão R$238,80 – candidato a anúncio), curso-de-ingles-online (Talkers R$297), curso-visagismo-barbearia (R$297), curso-design-de-sobrancelhas (R$39,90), curso-de-barbeiro (R$39,90).
+- PENDENTE imagem: drywall, inglês, visagismo, barbeiro (páginas do produtor sem imagem acessível).
+- Aguardando aprovação do produtor: Marcenaria 4.0 (EKioZGc5, R$197) e Desprogressiva Fácil (IUCchahw, R$97) → quando aprovar, pegar links em products/affiliate/<id>?tab=links e salvar pixel.
