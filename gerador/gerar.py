@@ -78,23 +78,69 @@ def pagina(c):
     open(os.path.join(RAIZ, c['slug'], 'index.html'), 'w', encoding='utf-8').write(h + corpo + rel + t)
 
 
-def vitrine():
-    p = os.path.join(RAIZ, 'index.html')
-    s = open(p, encoding='utf-8').read()
-    itens = []
+HOME_FOTO = 'https://cdn.openart.ai/openart-ai/production/2026-12/create-image/caxULmNgMGhq7NDngh79/image_1797217908542_06284795_1797217908778_96d6a103.png'
+
+
+def secoes():
+    """Agrupa os cursos nas áreas da home (gerador/secoes.json). Curso com "secao" usa essa área;
+    sem "secao", entra pela "cat"; o que não casar vai para "Mais cursos" (nenhum curso some da home)."""
+    defs = json.load(open(os.path.join(G, 'secoes.json'), encoding='utf-8'))
+    por_id = {d['id']: d for d in defs}
+    por_cat = {cat: d['id'] for d in defs for cat in d.get('cats', [])}
+    grupos = {d['id']: [] for d in defs}
+    outros = []
     for c in cursos:
-        it = {"s": c['slug'], "c": c['cat'], "t": c['titulo'], "pr": c['preco'], "in": c['parcela'], "col": c['cor'],
-              "k": c.get('busca', ''), "img": c.get('img', '')}
-        itens.append(it)
-    novo = 'const P=' + json.dumps(itens, ensure_ascii=False) + ';'
-    s = re.sub(r'const P=\[.*?\n\];|const P=\[.*?\];', lambda m: novo, s, count=1, flags=re.S)
-    # cards_fixos: links no HTML para o Google, o script redesenha igual ao abrir
-    cards = ''.join(f'<a class="p" href="{x["s"]}/"><div class="th" style="background:{x["col"]}">'
-                    + (f'<img src="{e(x["img"])}" alt="{e(x["t"])}" width="640" height="360" loading="lazy" decoding="async">' if x['img'] else '')
-                    + f'<em>{e(x["c"])}</em></div><div class="bd"><b>{e(x["t"])}</b><span class="pr">{e(x["pr"])}</span>'
-                    f'<span class="in">{e(x["in"])}</span><span class="go">Ver curso</span></div></a>' for x in itens)
-    s = re.sub(r'<div class="grid" id="g">.*?</div>\s*(?=<p class="none")', lambda m: '<div class="grid" id="g">' + cards + '</div>\n', s, count=1, flags=re.S)
-    open(p, 'w', encoding='utf-8').write(s)
+        sid = c.get('secao') if c.get('secao') in por_id else por_cat.get(c['cat'])
+        (grupos[sid] if sid else outros).append(c)
+    lista = [(d, grupos[d['id']]) for d in defs if grupos[d['id']]]
+    if outros:
+        lista.append(({'id': 'outros', 'nome': 'Mais cursos', 'desc': 'Outros cursos selecionados pela Afil.', 'capa': ''}, outros))
+    return lista
+
+
+def card_home(c):
+    img = (f'<img src="{e(c["img"])}" alt="{e(c["titulo"])}" width="640" height="360" loading="lazy" decoding="async">' if c.get('img') else '')
+    return (f'<a class="p" href="{c["slug"]}/"><div class="th" style="background:{e(c["cor"])}">{img}<em>{e(c["cat"])}</em></div>'
+            f'<div class="bd"><b>{e(c["titulo"])}</b><span class="pr">{e(c["preco"])}</span><span class="in">{e(c["parcela"])}</span>'
+            f'<span class="go">Ver curso</span></div></a>')
+
+
+def vitrine():
+    """Monta a home inteira a partir de gerador/molde_home.html: áreas (secoes.json) com os cards de cada uma.
+    Não editar index.html à mão: a próxima rodada do gerador reescreve o arquivo."""
+    molde = open(os.path.join(G, 'molde_home.html'), encoding='utf-8').read()
+    lista = secoes()
+    itens = []
+    for d, cs in lista:
+        for c in cs:
+            itens.append({"s": c['slug'], "c": c['cat'], "g": d['id'], "gn": d['nome'], "t": c['titulo'], "pr": c['preco'],
+                          "in": c['parcela'], "col": c['cor'], "k": c.get('busca', ''), "img": c.get('img', '')})
+    catbar = ''.join(f'<a href="#{d["id"]}">{e(d["nome"])}</a>' for d, cs in lista)
+    areas = ''
+    for d, cs in lista:
+        capa = por_slug.get(d.get('capa', '')) or cs[0]
+        foto = capa.get('img') or next((x.get('img') for x in cs if x.get('img')), '')
+        img = f'<img src="{e(foto)}" alt="" width="640" height="480" loading="lazy" decoding="async">' if foto else ''
+        n = len(cs)
+        areas += f'<a class="at" href="#{d["id"]}">{img}<span><b>{e(d["nome"])}</b><small>{n} curso{"s" if n > 1 else ""}</small></span></a>'
+    secs = ''
+    for d, cs in lista:
+        n = len(cs)
+        secs += (f'<section class="sec" id="{d["id"]}"><div class="wrap"><div class="sh"><h2>{e(d["nome"])}</h2>'
+                 f'<span class="n">{n} curso{"s" if n > 1 else ""}</span></div><p class="sd">{e(d.get("desc", ""))}</p>'
+                 f'<div class="grid">{"".join(card_home(c) for c in cs)}</div></div></section>\n')
+    obj = ''
+    pp = os.path.join(G, 'prateleiras.json')
+    if os.path.exists(pp):
+        prats = json.load(open(pp, encoding='utf-8'))
+        if prats:
+            links = ''.join(f'<a href="{p["slug"]}/">{e(re.sub(r"<[^>]+>", "", p["h1"]))}</a>' for p in prats)
+            obj = (f'<section class="obj"><div class="wrap"><h2>Procurando por objetivo?</h2>'
+                   f'<p class="sub">Listas de cursos separadas pelo que você quer resolver.</p><div class="og">{links}</div></div></section>')
+    h = (molde.replace('{{HERO_IMG}}', HOME_FOTO).replace('{{N_CURSOS}}', str(len(itens))).replace('{{N_AREAS}}', str(len(lista)))
+         .replace('{{CATBAR}}', catbar).replace('{{AREAS}}', areas).replace('{{SECOES}}', secs).replace('{{OBJ}}', obj)
+         .replace('{{P}}', json.dumps(itens, ensure_ascii=False).replace('</', '<\\/')))
+    open(os.path.join(RAIZ, 'index.html'), 'w', encoding='utf-8').write(h)
 
 
 def sitemap():

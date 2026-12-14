@@ -9,7 +9,8 @@
 - Comissão abaixo de ~R$ 150: só orgânico (site/Google). Acima: candidato a anúncio (decisão do Genario/coordenador).
 - Nunca digitar senha, nunca aceitar termos novos sem o Genario ter liberado, nunca mexer em orçamento.
 - Fotos (obrigatório, todo curso novo entra com foto): gerar 2 fotos no OpenArt (projeto Personal Project, modelo nano-banana-2, proporção 4:3, 1K, 20 créditos cada): (1) a DOR do cliente, (2) o RESULTADO/profissão em ação. Prompt em inglês, pessoas brasileiras, foto realista, e terminar com: "Photorealistic editorial photograph, Brazil, natural light, shallow depth of field, realistic skin and hands, no text, no letters, no logos, no watermark, no brand names." No cursos.json preencher: "hero" = URL do PNG da dor (cdn.openart.ai/openart-ai/...png), "foto2" = URL do PNG do resultado, "img" = thumbnailUrl (.webp) do resultado (capa 16:9 da vitrine), "alt_hero", "alt_foto2" (descrição curta em português do que aparece) e "legenda" (uma frase do que o curso entrega, sem prometer ganho). O gerar.py PARA e lista os cursos sem essas 3 fotos; não usar --sem-foto sem ok do coordenador. Conferir a página no ar com print.
-- Fluxo: adicionar o curso em gerador/cursos.json -> gerar as fotos (item acima) -> `python3 gerador/gerar.py` -> enviar a pasta do curso + index.html + sitemap.xml pelo upload do GitHub (github.com/kitandagenario-hash/paginas/upload/main/<pasta>).
+- Home (index.html) por áreas (14/12, pedido do Genario): a home é montada INTEIRA pelo gerar.py a partir de gerador/molde_home.html + gerador/secoes.json (áreas, ordem, texto e capa de cada área). Não editar index.html à mão nem subir cópia antiga: a próxima rodada reescreve. Curso novo entra na área pela "cat" (cats listadas em secoes.json); para forçar outra área, pôr "secao": "<id>" na ficha. Cat nova que não esteja em nenhuma área cai em "Mais cursos": nesse caso, incluir a cat na área certa em secoes.json. Mudança de visual da home = mexer em molde_home.html.
+- Fluxo: adicionar o curso em gerador/cursos.json -> gerar as fotos (item acima) -> `python3 gerador/gerar.py` -> enviar a pasta do curso + index.html + sitemap.xml (e gerar.py, molde_home.html e secoes.json só se mudarem) pelo upload do GitHub (github.com/kitandagenario-hash/paginas/upload/main/<pasta>).
 
 ## Pendentes (afiliações já ativas, falta página)
 - Kiwify AutoMaquiagem (Samara Duarte, 40%, ativa) — pegar link do checkout em Produtos > Minhas afiliações > Links
@@ -46,4 +47,4 @@
 ## Prateleiras (páginas de dor -> lista de cursos) – 14/12
 - Definidas em gerador/prateleiras.json; gerar com `python3 gerador/prateleiras.py` DEPOIS do gerar.py (o gerar.py já põe as prateleiras no sitemap).
 - Publicadas: cursos-para-renda-extra, cursos-de-beleza-para-trabalhar-em-casa, cursos-de-construcao-civil-online, cursos-de-ingles-para-destravar-a-fala, cursos-baratos-com-certificado.
-- Ao publicar curso novo, incluir o slug na prateleira certa. Falta: link para as prateleiras na home (menu/rodapé).
+- Ao publicar curso novo, incluir o slug na prateleira certa. Os links das prateleiras aparecem sozinhos na home (bloco "Procurando por objetivo?").
