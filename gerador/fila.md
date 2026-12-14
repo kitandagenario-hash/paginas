@@ -35,3 +35,9 @@
 - curso-de-drywall (R$597, comissão R$238,80 – candidato a anúncio), curso-de-ingles-online (Talkers R$297), curso-visagismo-barbearia (R$297), curso-design-de-sobrancelhas (R$39,90), curso-de-barbeiro (R$39,90).
 - PENDENTE imagem: drywall, inglês, visagismo, barbeiro (páginas do produtor sem imagem acessível).
 - Aguardando aprovação do produtor: Marcenaria 4.0 (EKioZGc5, R$197) e Desprogressiva Fácil (IUCchahw, R$97) → quando aprovar, pegar links em products/affiliate/<id>?tab=links e salvar pixel.
+
+## 14/12 10h – mais 5 Kiwify publicados (pixel salvo)
+- curso-de-eletricista-residencial (R$38), curso-instalador-solar-e-eletricista (R$47,99), curso-limpeza-de-pele (R$39,90), curso-forro-e-divisoria-drywall (R$177,70), curso-de-ingles-com-filmes-e-series (R$997,50, comissão R$299 – candidato a anúncio).
+- Aguardando produtor: Inglês sem Escala (HH6SThEg), Bella Brow (XWb2FZtI), Marcenaria 4.0, Desprogressiva.
+- Hotmart: afiliação exige marcar "Termos de Uso" — aguardando autorização do Genario. Primeiro da fila: Curso de Eletricista (Rafaela Mendes, ID 1138056, R$229,95).
+- Pulado: Injeção Eletrônica Honda (Kiwify) – sem oferta de venda para afiliado.
