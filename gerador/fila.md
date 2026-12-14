@@ -24,3 +24,8 @@
 
 ## Páginas de prateleira (dor -> cursos)
 - "moto injetada falhando", "ar-condicionado do carro não gela", "como ganhar mais na oficina", "renda extra com profissão", "currículo sem informática".
+
+## 14/12 – Kiwify publicados
+- curso-de-automaquiagem, curso-manutencao-maquina-de-costura, curso-de-costura-do-zero, curso-confeitaria-pet-petiscos-para-caes (pixel 2017930229642840 salvo em todos; links = checkout).
+- PENDENTE: confeitaria-pet sem imagem (páginas do produtor quebradas) → gerar imagem IA (bolo/petisco para cães).
+- Próximos nichos Kiwify: eletricista, barbeiro, sobrancelha, inglês, marcenaria, drywall.
