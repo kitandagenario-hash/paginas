@@ -115,7 +115,7 @@ def vitrine():
         for c in cs:
             itens.append({"s": c['slug'], "c": c['cat'], "g": d['id'], "gn": d['nome'], "t": c['titulo'], "pr": c['preco'],
                           "in": c['parcela'], "col": c['cor'], "k": c.get('busca', ''), "img": c.get('img', '')})
-    catbar = ''.join(f'<a href="#{d["id"]}">{e(d["nome"])}</a>' for d, cs in lista)
+    catbar = ''.join(f'<a href="./#{d["id"]}">{e(d["nome"])}</a>' for d, cs in lista)
     areas = ''
     for d, cs in lista:
         capa = por_slug.get(d.get('capa', '')) or cs[0]
