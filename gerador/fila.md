@@ -42,3 +42,8 @@
 - Aguardando produtor: Inglês sem Escala (HH6SThEg), Bella Brow (XWb2FZtI), Marcenaria 4.0, Desprogressiva.
 - Hotmart: afiliação exige marcar "Termos de Uso" — aguardando autorização do Genario. Primeiro da fila: Curso de Eletricista (Rafaela Mendes, ID 1138056, R$229,95).
 - Pulado: Injeção Eletrônica Honda (Kiwify) – sem oferta de venda para afiliado.
+
+## Prateleiras (páginas de dor -> lista de cursos) – 14/12
+- Definidas em gerador/prateleiras.json; gerar com `python3 gerador/prateleiras.py` DEPOIS do gerar.py (o gerar.py já põe as prateleiras no sitemap).
+- Publicadas: cursos-para-renda-extra, cursos-de-beleza-para-trabalhar-em-casa, cursos-de-construcao-civil-online, cursos-de-ingles-para-destravar-a-fala, cursos-baratos-com-certificado.
+- Ao publicar curso novo, incluir o slug na prateleira certa. Falta: link para as prateleiras na home (menu/rodapé).

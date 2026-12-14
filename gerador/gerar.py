@@ -99,7 +99,9 @@ def vitrine():
 
 def sitemap():
     hoje = datetime.date.today().isoformat()
-    urls = [''] + [c['slug'] + '/' for c in cursos] + ['privacidade/']
+    pp = os.path.join(G, 'prateleiras.json')
+    prats = [p['slug'] + '/' for p in json.load(open(pp, encoding='utf-8'))] if os.path.exists(pp) else []
+    urls = [''] + [c['slug'] + '/' for c in cursos] + prats + ['privacidade/']
     xml = ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
            ''.join(f'<url><loc>{SITE}{u}</loc><lastmod>{hoje}</lastmod></url>\n' for u in urls) + '</urlset>\n')
     open(os.path.join(RAIZ, 'sitemap.xml'), 'w').write(xml)
