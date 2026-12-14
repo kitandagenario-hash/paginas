@@ -20,7 +20,7 @@ def card_rel(slug, origem):
     c = por_slug.get(slug)
     if not c:
         return ''
-    return (f'<a class="rc" href="../{slug}/?utm_source=relacionado_{origem}"><small>{e(c["cat"])}</small>'
+    return (f'<a class="rc" href="../{slug}/"><small>{e(c["cat"])}</small>'
             f'<b>{e(c["titulo"])}</b><span>{e(c["preco"])}</span></a>')
 
 
@@ -31,9 +31,10 @@ def pagina(c):
           "inLanguage": "pt-BR", "provider": {"@type": "Organization", "name": c['produtor']},
           "image": ([x for x in (c.get('hero'), c.get('foto2')) if x] or abs_img(c.get('img', ''))),
           "offers": {"@type": "Offer", "price": f"{c['valor']:.2f}", "priceCurrency": "BRL", "url": url, "category": "Paid"}}
+    fq = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in c['faq']]}
     h = (head_t.replace('{{TITLE}}', e(c['seo_titulo'])).replace('{{DESC}}', e(c['seo_desc']))
          .replace('{{URL}}', url).replace('{{OGT}}', e(c['titulo'])).replace('{{IMG}}', e(c.get('hero') or abs_img(c.get('img', ''))))
-         .replace('{{LD}}', '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + '</script>')
+         .replace('{{LD}}', '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + '</script>' + ('<script type="application/ld+json">' + json.dumps(fq, ensure_ascii=False) + '</script>' if c.get('faq') else ''))
          .replace('{{DARK}}', c['cor']).replace('{{AC}}', c['ac']).replace('{{AC2}}', c['ac2']))
     if c.get('hero'):
         img = f'<img class="ph" src="{e(c["hero"])}" alt="{e(c.get("alt_hero", c["titulo"]))}" width="1200" height="896" fetchpriority="high" decoding="async">'
@@ -57,7 +58,7 @@ def pagina(c):
 <a class="btn" href="{e(link)}_topo">{e(c['cta'])}</a>
 <small>Pagamento seguro pela {plat} · Garantia de 7 dias</small>
 </div>{img}</div></header>
-<section><div class="wrap"><h2>Você se reconhece em alguma destas?</h2><div class="cards">{dores}</div></div></section>
+<section><div class="wrap"><h2>{e(c.get('h2_dor', 'Você se reconhece em alguma destas?'))}</h2>{('<p style="font-size:18px;max-width:52em">' + e(c['seo_texto']) + '</p>') if c.get('seo_texto') else ''}<div class="cards">{dores}</div></div></section>
 <section class="dk"><div class="wrap"><h2>O que você vai aprender</h2><div class="cols">{cols}</div>{gal}</div></section>
 <section><div class="wrap"><h2>O que vem com a inscrição</h2><ul class="ck">{inc}</ul></div></section>
 <section class="dk"><div class="wrap" style="max-width:860px"><h2>Quem ensina</h2><p style="font-size:19px">{e(c['quem'])}</p></div></section>
@@ -87,6 +88,12 @@ def vitrine():
         itens.append(it)
     novo = 'const P=' + json.dumps(itens, ensure_ascii=False) + ';'
     s = re.sub(r'const P=\[.*?\n\];|const P=\[.*?\];', lambda m: novo, s, count=1, flags=re.S)
+    # cards_fixos: links no HTML para o Google, o script redesenha igual ao abrir
+    cards = ''.join(f'<a class="p" href="{x["s"]}/"><div class="th" style="background:{x["col"]}">'
+                    + (f'<img src="{e(x["img"])}" alt="{e(x["t"])}" width="640" height="360" loading="lazy" decoding="async">' if x['img'] else '')
+                    + f'<em>{e(x["c"])}</em></div><div class="bd"><b>{e(x["t"])}</b><span class="pr">{e(x["pr"])}</span>'
+                    f'<span class="in">{e(x["in"])}</span><span class="go">Ver curso</span></div></a>' for x in itens)
+    s = re.sub(r'<div class="grid" id="g">.*?</div>\s*(?=<p class="none")', lambda m: '<div class="grid" id="g">' + cards + '</div>\n', s, count=1, flags=re.S)
     open(p, 'w', encoding='utf-8').write(s)
 
 

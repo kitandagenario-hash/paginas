@@ -1,6 +1,7 @@
 # Fila da Afil (rodadas automáticas)
 
 ## Regras de toda rodada
+- Links internos sempre limpos, sem ?utm_ (vitrine, relacionados, entre páginas). Cada curso novo precisa de seo_titulo (até 60 caracteres, palavra-chave + dor), seo_desc (até 155), h2_dor e seo_texto (termos que a pessoa digita no Google, em frase natural) no cursos.json. Endereços novos de 14/12: /curso-ar-condicionado-automotivo/, /curso-alongamento-de-unhas/, /curso-mecanica-industrial/ (os antigos só redirecionam; não subir cópia velha por cima).
 - Título, descrição e link (slug) sempre otimizados para busca e escritos a partir da DOR do cliente ("rolo para dor nas costas", não "rolo para exercícios").
 - Só usar no site o que está na página do produtor (módulos, bônus, preço, garantia). Nada de depoimento, nota ou número inventado; números do produtor vão como "o produtor informa".
 - Imagens: material oficial do produtor (capa, mockup) ou imagem gerada por IA sem imitar marca/pessoa real. Sempre abrir a página no ar e olhar o que pode melhorar.

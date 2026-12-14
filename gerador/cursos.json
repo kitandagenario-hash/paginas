@@ -1,6 +1,6 @@
 [
  {
-  "slug": "ar-condicionado",
+  "slug": "curso-ar-condicionado-automotivo",
   "manual": true,
   "cat": "Mecânica",
   "titulo": "Ar-condicionado Automotivo e Agrícola",
@@ -32,7 +32,7 @@
   "legenda": "Testar sensor, bico e central com método, em vez de trocar peça no chute."
  },
  {
-  "slug": "mecanica-industrial",
+  "slug": "curso-mecanica-industrial",
   "manual": true,
   "cat": "Indústria",
   "titulo": "Curso Completo de Mecânica Industrial",
@@ -48,7 +48,7 @@
   "legenda": "Entender a máquina por dentro para resolver a parada, e não só esperar quem resolve."
  },
  {
-  "slug": "unhas",
+  "slug": "curso-alongamento-de-unhas",
   "manual": true,
   "cat": "Beleza",
   "titulo": "Alongamento de Unhas: Fibra de Vidro e Gel",
@@ -72,8 +72,8 @@
   "preco": "12x de R$ 20,37",
   "parcela": "ou R$ 197 à vista",
   "valor": 197,
-  "seo_titulo": "Curso de Conserto de Celular do Zero com Certificado | Afil",
-  "seo_desc": "Cansado de viver apertado e sem uma profissão? Aprenda a consertar celular do zero: troca de tela, conectores e placa. Mais de 230 videoaulas, 4 certificados e acesso vitalício.",
+  "seo_titulo": "Curso de conserto de celular do zero: profissão e renda extra",
+  "seo_desc": "Sem profissão e com dinheiro curto? Aprenda a consertar celular do zero: troca de tela, conectores e placa, com mais de 230 videoaulas e certificado.",
   "h1": "Cansado de viver apertado e <span>sem uma profissão</span>?",
   "lead": "Todo mundo tem celular e todo celular um dia quebra. Aprenda manutenção de celular do zero, com aulas passo a passo, e comece a atender mesmo sem experiência.",
   "cta": "Quero aprender a consertar celular",
@@ -155,7 +155,9 @@
   "foto2": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/caxULmNgMGhq7NDngh79/image_1797219214054_3edf0dac_1797219214121_e0939f1a.png",
   "alt_hero": "Rapaz preocupado com as contas do mês ao lado de um celular de tela quebrada",
   "alt_foto2": "Técnico trocando a tela de um celular na bancada de manutenção",
-  "legenda": "Todo celular um dia quebra: quem sabe consertar tem serviço o ano inteiro."
+  "legenda": "Todo celular um dia quebra: quem sabe consertar tem serviço o ano inteiro.",
+  "h2_dor": "Sem profissão e precisando de renda extra?",
+  "seo_texto": "Se você procura como ganhar dinheiro consertando celular, uma profissão para começar do zero ou um trabalho para fazer em casa, este curso começa no básico da manutenção de celular e vai até troca de tela, conectores e placa."
  },
  {
   "slug": "curso-pacote-office-completo",
@@ -166,8 +168,8 @@
   "preco": "12x de R$ 20,37",
   "parcela": "ou R$ 197 à vista",
   "valor": 197,
-  "seo_titulo": "Curso de Pacote Office Completo com Certificado | Afil",
-  "seo_desc": "Vaga pedindo Excel e Word e você trava na hora? Curso de Pacote Office completo, 90 horas com certificado e acesso vitalício. 12x de R$ 20,37.",
+  "seo_titulo": "Curso de Pacote Office com certificado para o currículo | Afil",
+  "seo_desc": "A vaga pede Excel e Word e você trava? Curso de Pacote Office completo, do básico ao avançado: 90 horas, certificado para o currículo e acesso vitalício.",
   "h1": "A vaga pede Excel e Word e você <span>trava na hora</span>?",
   "lead": "Quase toda vaga de escritório pede Pacote Office. Aprenda do básico ao avançado, no seu ritmo, e coloque o certificado no currículo.",
   "cta": "Quero dominar o Pacote Office",
@@ -249,7 +251,9 @@
   "foto2": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/caxULmNgMGhq7NDngh79/image_1797219214551_58974227_1797219214627_a9a89077.png",
   "alt_hero": "Candidata insegura em entrevista de emprego segurando o currículo",
   "alt_foto2": "Profissional de escritório trabalhando com planilha, documento e apresentação no computador",
-  "legenda": "Excel, Word e PowerPoint no currículo, do básico ao avançado."
+  "legenda": "Excel, Word e PowerPoint no currículo, do básico ao avançado.",
+  "h2_dor": "A vaga pede Excel, Word e PowerPoint e você trava?",
+  "seo_texto": "Para quem procura como aprender Excel e Word para conseguir emprego, como colocar informática no currículo ou um curso de Office para iniciantes com certificado: o conteúdo vai do básico ao avançado, no seu ritmo."
  },
  {
   "slug": "curso-excel-power-bi",
@@ -260,8 +264,8 @@
   "preco": "12x de R$ 20,37",
   "parcela": "ou R$ 197 à vista",
   "valor": 197,
-  "seo_titulo": "Curso de Excel e Power BI com Certificado | Afil",
-  "seo_desc": "Perde horas em planilha e o chefe quer o relatório para ontem? Aprenda Excel e Power BI na prática, 60 horas com certificado e acesso vitalício. 12x de R$ 20,37.",
+  "seo_titulo": "Curso de Excel e Power BI: planilhas e relatórios mais rápidos",
+  "seo_desc": "Perde horas em planilha e o relatório é para ontem? Aprenda Excel e Power BI na prática: fórmulas, planilhas e painéis, 60 horas com certificado.",
   "h1": "Perde horas em planilha e o chefe quer o relatório <span>para ontem</span>?",
   "lead": "Aprenda a montar planilhas, fórmulas e painéis no Excel e no Power BI e entregue em minutos o que hoje leva a tarde inteira.",
   "cta": "Quero dominar Excel e Power BI",
@@ -343,7 +347,9 @@
   "foto2": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/caxULmNgMGhq7NDngh79/image_1797219216588_e67b3517_1797219216645_b026d2c2.png",
   "alt_hero": "Analista cansado à noite diante de uma planilha bagunçada no notebook",
   "alt_foto2": "Analista apresentando um painel de indicadores com gráficos para a equipe",
-  "legenda": "Da planilha que não fecha ao painel pronto para a reunião."
+  "legenda": "Da planilha que não fecha ao painel pronto para a reunião.",
+  "h2_dor": "Perde horas montando planilha e relatório?",
+  "seo_texto": "Para quem procura como fazer dashboard, como parar de montar relatório na mão ou como aprender Power BI do zero para o trabalho: fórmulas, planilhas e painéis no Excel e no Power BI, na prática."
  },
  {
   "slug": "curso-de-violao-online",
@@ -354,8 +360,8 @@
   "preco": "12x de R$ 103,22",
   "parcela": "ou R$ 998 à vista",
   "valor": 998,
-  "seo_titulo": "Curso de Violão Online para Iniciantes do Zero | Afil",
-  "seo_desc": "Violão parado no canto e você nunca passou das primeiras notas? Curso de violão do zero com o Método Tríade, mais de 70 horas de aulas passo a passo.",
+  "seo_titulo": "Curso de violão para iniciantes: aprenda do zero até a pestana",
+  "seo_desc": "Violão parado no canto e você nunca passou das primeiras notas? Aprenda violão do zero com o Método Tríade: das primeiras músicas à pestana, em +70 horas.",
   "h1": "Violão parado no canto e você <span>nunca passou das primeiras notas</span>?",
   "lead": "Aprenda violão do zero com aulas passo a passo, saindo das primeiras músicas até a pestana, no seu ritmo.",
   "cta": "Quero aprender violão",
@@ -430,7 +436,9 @@
   "foto2": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/caxULmNgMGhq7NDngh79/image_1797219494146_0ae139b0_1797219494377_f12c3427.png",
   "alt_hero": "Violão parado no canto da sala enquanto a pessoa olha o celular",
   "alt_foto2": "Pessoa tocando violão com pestana no sofá de casa",
-  "legenda": "Das primeiras notas à pestana, com aulas em sequência no seu ritmo."
+  "legenda": "Das primeiras notas à pestana, com aulas em sequência no seu ritmo.",
+  "h2_dor": "Dedos doendo e acordes que não saem?",
+  "seo_texto": "Se você procura como aprender violão sozinho, como fazer pestana ou aulas de violão para iniciantes que não sejam enroladas, o Método Tríade começa pelas primeiras músicas e segue passo a passo até a pestana."
  },
  {
   "slug": "curso-de-guitarra-online",
@@ -441,8 +449,8 @@
   "preco": "12x de R$ 65,43",
   "parcela": "ou R$ 597 à vista",
   "valor": 597,
-  "seo_titulo": "Curso de Guitarra Online do Zero ao Avançado | Afil",
-  "seo_desc": "Já tentou aprender guitarra pelo YouTube e ficou perdido? Guitarra Intensiva: 300 aulas do zero absoluto ao avançado, acesso vitalício e garantia de 7 dias.",
+  "seo_titulo": "Curso de guitarra online do zero: método com 300 aulas | Afil",
+  "seo_desc": "Tentou aprender guitarra pelo YouTube e ficou perdido? Guitarra Intensiva 2.0: 300 aulas em ordem, do zero absoluto ao avançado, com acesso vitalício.",
   "h1": "Tentou aprender guitarra pelo YouTube e <span>ficou perdido</span>?",
   "lead": "Pare de pular de vídeo em vídeo. Siga um método com começo, meio e fim: 300 aulas do zero absoluto ao avançado.",
   "cta": "Quero aprender guitarra",
@@ -510,7 +518,9 @@
   "foto2": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/caxULmNgMGhq7NDngh79/image_1797219494969_5884b6b1_1797219495196_5148c7aa.png",
   "alt_hero": "Iniciante com guitarra perdido entre vários vídeos no notebook",
   "alt_foto2": "Guitarrista tocando guitarra elétrica com confiança no estúdio de casa",
-  "legenda": "Um método com começo, meio e fim, em vez de pular de vídeo em vídeo."
+  "legenda": "Um método com começo, meio e fim, em vez de pular de vídeo em vídeo.",
+  "h2_dor": "Perdido em vídeos soltos de guitarra?",
+  "seo_texto": "Para quem procura como aprender guitarra sozinho, por onde começar na guitarra ou um curso de guitarra para iniciantes com começo, meio e fim: são 300 aulas em ordem, do zero absoluto ao avançado."
  },
  {
   "slug": "curso-de-manicure-e-pedicure",
@@ -521,8 +531,8 @@
   "preco": "12x de R$ 15,41",
   "parcela": "ou R$ 149 à vista",
   "valor": 149,
-  "seo_titulo": "Curso de Manicure e Pedicure para Iniciantes | Afil",
-  "seo_desc": "Quer trabalhar com unhas mas não sabe por onde começar? Aulas de manicure e pedicure para iniciantes com a Faby Cardoso e garantia de 7 dias.",
+  "seo_titulo": "Curso de manicure e pedicure para iniciantes: renda em casa",
+  "seo_desc": "Quer trabalhar com unhas e não sabe por onde começar? Aulas de manicure e pedicure do básico com a Faby Cardoso, para atender em casa ou no salão.",
   "h1": "Quer trabalhar com unhas mas <span>não sabe por onde começar</span>?",
   "lead": "Aprenda manicure e pedicure do básico, com a Faby Cardoso, e comece a atender em casa ou no salão.",
   "cta": "Quero aprender manicure",
@@ -582,13 +592,15 @@
   "ac": "#ff8fb3",
   "ac2": "#f06d97",
   "rel": [
-   "unhas"
+   "curso-alongamento-de-unhas"
   ],
   "hero": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/caxULmNgMGhq7NDngh79/image_1797219494527_e86c7afd_1797219494575_e14077f8.png",
   "foto2": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/caxULmNgMGhq7NDngh79/image_1797219496086_d1774f19_1797219496183_908485d7.png",
   "alt_hero": "Iniciante olhando um kit de manicure sem saber por onde começar",
   "alt_foto2": "Manicure esmaltando unhas de vermelho na mesa do salão",
-  "legenda": "Manicure e pedicure do básico, para começar a atender em casa ou no salão."
+  "legenda": "Manicure e pedicure do básico, para começar a atender em casa ou no salão.",
+  "h2_dor": "Quer trabalhar com unhas, mas nunca atendeu cliente?",
+  "seo_texto": "Se você procura como ser manicure do zero, como fazer cutícula e esmaltação ou uma renda extra para fazer em casa, estas aulas começam pelo básico de manicure e pedicure."
  },
  {
   "slug": "treinos-funcionais-em-casa",
@@ -599,8 +611,8 @@
   "preco": "R$ 37",
   "parcela": "à vista, ou 5x de R$ 8,19",
   "valor": 37,
-  "seo_titulo": "Treinos Funcionais para Fazer em Casa: +500 Treinos | Afil",
-  "seo_desc": "Sem tempo ou dinheiro para academia? Mais de 500 treinos de funcional para montar a sua rotina em casa, por R$ 37 e com garantia de 7 dias.",
+  "seo_titulo": "Treino em casa sem academia: +500 treinos funcionais | Afil",
+  "seo_desc": "Sem tempo ou dinheiro para academia? Mais de 500 treinos funcionais para fazer em casa e variar a rotina, por R$ 37 com garantia de 7 dias.",
   "h1": "Sem tempo nem dinheiro para <span>academia</span>?",
   "lead": "Tenha mais de 500 treinos de funcional para variar a rotina e treinar onde estiver.",
   "cta": "Quero os treinos",
@@ -660,7 +672,9 @@
   "foto2": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/caxULmNgMGhq7NDngh79/image_1797219497848_2ec44b0e_1797219497896_65d548b0.png",
   "alt_hero": "Pessoa cansada chegando do trabalho ao lado do cartão da academia sem uso",
   "alt_foto2": "Pessoa fazendo agachamento com elástico na sala de casa",
-  "legenda": "Mais de 500 treinos de funcional para variar a rotina onde você estiver."
+  "legenda": "Mais de 500 treinos de funcional para variar a rotina onde você estiver.",
+  "h2_dor": "Sem tempo e sem dinheiro para academia?",
+  "seo_texto": "Para quem procura treino funcional em casa, exercícios para fazer em casa ou um jeito de treinar sem pagar mensalidade: são mais de 500 treinos para variar a rotina."
  },
  {
   "slug": "sistema-transformacao-corporal-stc",
@@ -671,8 +685,8 @@
   "preco": "12x de R$ 26,58",
   "parcela": "ou R$ 257 à vista",
   "valor": 257,
-  "seo_titulo": "STC Sistema de Transformação Corporal | Afil",
-  "seo_desc": "Já tentou mudar o corpo várias vezes e parou no meio do caminho? Conheça o STC – Sistema de Transformação Corporal, com garantia de 7 dias pela Hotmart.",
+  "seo_titulo": "Começa a dieta e para? STC Sistema de Transformação Corporal",
+  "seo_desc": "Já tentou mudar o corpo várias vezes e parou no meio do caminho? Conheça o STC, Sistema de Transformação Corporal, com garantia de 7 dias pela Hotmart.",
   "h1": "Já tentou mudar o corpo várias vezes e <span>parou no meio do caminho</span>?",
   "lead": "Conheça o STC – Sistema de Transformação Corporal e siga um sistema em vez de tentativas soltas.",
   "cta": "Quero conhecer o STC",
@@ -732,7 +746,9 @@
   "foto2": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/caxULmNgMGhq7NDngh79/image_1797219598777_9a02d125_1797219598935_c8c9ba96.png",
   "alt_hero": "Pessoa desanimada ao lado de halteres e tapete de exercício parados",
   "alt_foto2": "Pessoa seguindo um plano de treino semanal no tablet e treinando em casa",
-  "legenda": "Um sistema para seguir, em vez de tentativas soltas."
+  "legenda": "Um sistema para seguir, em vez de tentativas soltas.",
+  "h2_dor": "Começa a dieta e o treino e para no meio do caminho?",
+  "seo_texto": "Se você procura como emagrecer e definir sem desistir no meio, ou um método para seguir em vez de tentativas soltas, o STC organiza a transformação corporal em um sistema."
  },
  {
   "slug": "curso-de-resina-epoxi",
@@ -743,8 +759,8 @@
   "preco": "12x de R$ 10,03",
   "parcela": "ou R$ 97 à vista",
   "valor": 97,
-  "seo_titulo": "Curso de Resina Epóxi Completo: Escola do Epóxi 2.0 | Afil",
-  "seo_desc": "Quer uma renda extra fazendo peças em resina epóxi e não sabe por onde começar? Escola do Epóxi 2.0 por 12x de R$ 10,03 e garantia de 7 dias.",
+  "seo_titulo": "Curso de resina epóxi para iniciantes: renda extra com peças",
+  "seo_desc": "Quer renda extra com resina epóxi e não sabe por onde começar? Escola do Epóxi 2.0: aprenda a criar peças para vender ou decorar, 12x de R$ 10,03.",
   "h1": "Quer renda extra com resina epóxi e <span>não sabe por onde começar</span>?",
   "lead": "Aprenda a trabalhar com resina epóxi na Escola do Epóxi 2.0 e crie peças para vender ou decorar.",
   "cta": "Quero aprender resina epóxi",
@@ -807,7 +823,9 @@
   "foto2": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/caxULmNgMGhq7NDngh79/image_1797219601094_f23092fb_1797219602219_e89e7a2f.png",
   "alt_hero": "Peça de resina epóxi cheia de bolhas numa mesa de artesanato",
   "alt_foto2": "Artesão segurando uma mesa de resina epóxi azul com madeira",
-  "legenda": "Peças de resina epóxi para vender ou decorar, aprendendo o processo certo."
+  "legenda": "Peças de resina epóxi para vender ou decorar, aprendendo o processo certo.",
+  "h2_dor": "Medo de perder resina e a peça sair com bolha?",
+  "seo_texto": "Para quem procura como trabalhar com resina epóxi do zero, como evitar bolha na resina ou como ganhar dinheiro vendendo peças de epóxi."
  },
  {
   "slug": "curso-de-automaquiagem",
@@ -818,8 +836,8 @@
   "preco": "12x de R$ 15,20",
   "parcela": "ou R$ 147 à vista",
   "valor": 147,
-  "seo_titulo": "Curso de Automaquiagem Online: Maquiagem que Dura o Dia Todo | Afil",
-  "seo_desc": "Sua maquiagem derrete e a pele fica oleosa depois de poucas horas? Aprenda automaquiagem com a Samara Duarte: preparação de pele resistente, contorno, olhos e pincéis.",
+  "seo_titulo": "Curso de automaquiagem: maquiagem que dura na pele oleosa",
+  "seo_desc": "Sua maquiagem derrete e a pele fica oleosa em poucas horas? Automaquiagem com a Samara Duarte: preparação de pele que dura, contorno, olhos e pincéis.",
   "h1": "Sua maquiagem <span>não dura</span> e a pele fica oleosa em poucas horas?",
   "lead": "Aprenda a fazer em você mesma uma maquiagem com acabamento profissional, com pele preparada para durar e técnicas usadas no dia a dia da maquiadora Samara Duarte.",
   "cta": "Quero aprender automaquiagem",
@@ -889,8 +907,10 @@
   "ac2": "#f06d97",
   "rel": [
    "curso-de-manicure-e-pedicure",
-   "unhas"
-  ]
+   "curso-alongamento-de-unhas"
+  ],
+  "h2_dor": "Maquiagem derretendo em poucas horas?",
+  "seo_texto": "Se você procura como fazer a maquiagem durar o dia todo, maquiagem para pele oleosa ou como se maquiar sozinha passo a passo, o curso começa pela preparação de pele e segue para contorno, olhos e pincéis."
  },
  {
   "slug": "curso-manutencao-maquina-de-costura",
@@ -901,8 +921,8 @@
   "preco": "12x de R$ 30,72",
   "parcela": "ou R$ 297 à vista",
   "valor": 297,
-  "seo_titulo": "Curso de Manutenção de Máquina de Costura: Doméstica e Industrial | Afil",
-  "seo_desc": "Máquina de costura pulando ponto, embolando linha ou parada? Aprenda manutenção e regulagem de máquinas domésticas, industriais, eletrônicas e motores, com certificado e acesso vitalício.",
+  "seo_titulo": "Máquina de costura pulando ponto? Curso de manutenção | Afil",
+  "seo_desc": "Máquina de costura pulando ponto ou embolando linha? Aprenda manutenção e regulagem de máquinas domésticas, industriais e eletrônicas, com certificado.",
   "h1": "Máquina de costura <span>pulando ponto</span> ou embolando linha?",
   "lead": "Aprenda a fazer manutenção e regulagem de máquinas de costura e transforme isso em serviço: comece pela doméstica e avance para industriais, eletrônicas e motores.",
   "cta": "Quero aprender a consertar máquinas",
@@ -976,7 +996,9 @@
   "rel": [
    "curso-de-costura-do-zero",
    "curso-conserto-de-celular"
-  ]
+  ],
+  "h2_dor": "Máquina pulando ponto ou embolando linha?",
+  "seo_texto": "Para quem procura como regular máquina de costura, por que a máquina embola a linha ou como trabalhar consertando máquina de costura: do modelo doméstico ao industrial, eletrônico e motores."
  },
  {
   "slug": "curso-de-costura-do-zero",
@@ -987,8 +1009,8 @@
   "preco": "R$ 97",
   "parcela": "ou 3x de R$ 34,62",
   "valor": 97,
-  "seo_titulo": "Curso de Costura do Zero ao Profissional Online | Afil",
-  "seo_desc": "Quer aprender a costurar e não sabe nem passar a linha na máquina? Curso completo de costura da professora Terezinha Vieira, com mais de 120 aulas e acesso vitalício.",
+  "seo_titulo": "Curso de costura para iniciantes: aprenda a costurar do zero",
+  "seo_desc": "Quer aprender a costurar e não sabe nem passar a linha na máquina? Costura do zero ao profissional com Terezinha Vieira: +120 aulas e acesso vitalício.",
   "h1": "Quer costurar mas <span>não sabe nem por onde começar</span>?",
   "lead": "Aprenda costura do zero ao profissional com a professora Terezinha Vieira, em mais de 120 aulas, para fazer suas peças, consertar roupas ou ganhar dinheiro costurando.",
   "cta": "Quero aprender a costurar",
@@ -1051,7 +1073,9 @@
   "rel": [
    "curso-manutencao-maquina-de-costura",
    "curso-de-resina-epoxi"
-  ]
+  ],
+  "h2_dor": "Máquina de costura parada em casa?",
+  "seo_texto": "Se você procura como aprender a costurar sozinha, como consertar roupas em casa ou costura para ganhar dinheiro, são mais de 120 aulas do zero ao profissional."
  },
  {
   "slug": "curso-confeitaria-pet-petiscos-para-caes",
@@ -1062,8 +1086,8 @@
   "preco": "12x de R$ 30,72",
   "parcela": "ou R$ 297 à vista",
   "valor": 297,
-  "seo_titulo": "Curso de Confeitaria Pet: Bolos e Petiscos para Cães | Afil",
-  "seo_desc": "Quer uma renda extra no mercado pet e não sabe por onde começar? Conheça o Método Pet Chef AUcademy de confeitaria pet, da Karol Holanda, com garantia de 7 dias.",
+  "seo_titulo": "Confeitaria pet: curso de bolo e petisco para cachorro | Afil",
+  "seo_desc": "Quer renda extra no mercado pet? Método Pet Chef AUcademy, da Karol Holanda: aprenda confeitaria pet para vender bolos e petiscos para cães.",
   "h1": "Quer uma renda extra no <span>mercado pet</span> e não sabe por onde começar?",
   "lead": "Conheça o Método Pet Chef AUcademy, da Karol Holanda, e aprenda confeitaria pet para vender bolos e petiscos para cães.",
   "cta": "Quero conhecer o método",
@@ -1118,7 +1142,9 @@
   "ac2": "#ec4899",
   "rel": [
    "curso-de-costura-do-zero"
-  ]
+  ],
+  "h2_dor": "Ama pets e precisa de uma renda extra?",
+  "seo_texto": "Para quem procura como fazer bolo para cachorro, receita de petisco para cães ou como ganhar dinheiro no mercado pet: este é um curso de confeitaria pet para vender."
  },
  {
   "slug": "curso-de-drywall",
@@ -1129,8 +1155,8 @@
   "preco": "R$ 597",
   "parcela": "parcelado no cartão pela Kiwify",
   "valor": 597,
-  "seo_titulo": "Curso de Drywall Online: do Zero ao Profissional | Afil",
-  "seo_desc": "Quer uma profissão na construção que paga bem e não tem experiência? Aprenda instalação de drywall com o Aurélio Canadá: ferramentas, materiais e técnicas, inclusive os nomes em inglês.",
+  "seo_titulo": "Curso de drywall do zero: profissão na construção civil | Afil",
+  "seo_desc": "Quer uma profissão na construção e não tem experiência? Aprenda drywall com o Aurélio Canadá: ferramentas, materiais e técnicas, com termos em inglês.",
   "h1": "Quer trabalhar na construção mas <span>não tem experiência</span>?",
   "lead": "Aprenda instalação de drywall com o Aurélio Canadá, que trabalha no Canadá: das ferramentas essenciais às técnicas de instalação, com os nomes dos materiais também em inglês.",
   "cta": "Quero aprender drywall",
@@ -1195,9 +1221,11 @@
   "ac": "#ef4444",
   "ac2": "#dc2626",
   "rel": [
-   "mecanica-industrial",
-   "ar-condicionado"
-  ]
+   "curso-mecanica-industrial",
+   "curso-ar-condicionado-automotivo"
+  ],
+  "h2_dor": "Sem experiência e querendo uma profissão na obra?",
+  "seo_texto": "Se você procura como trabalhar com drywall, como instalar forro e divisória de gesso acartonado ou uma profissão para trabalhar no exterior, o curso vai das ferramentas às técnicas de instalação."
  },
  {
   "slug": "curso-design-de-sobrancelhas",
@@ -1208,8 +1236,8 @@
   "preco": "R$ 39,90",
   "parcela": "ou 9x de R$ 5,24",
   "valor": 39.9,
-  "seo_titulo": "Curso de Design de Sobrancelhas Online com Certificado | Afil",
-  "seo_desc": "Quer trabalhar com beleza e ter sua própria agenda? Curso de design de sobrancelhas do básico ao avançado: henna, epilação e cílios, +70 aulas e 10 certificados, por R$ 39,90.",
+  "seo_titulo": "Curso de design de sobrancelhas com henna e certificado | Afil",
+  "seo_desc": "Quer trabalhar com beleza e ter sua própria agenda? Design de sobrancelhas do básico ao avançado: henna, epilação e cílios, +70 aulas, por R$ 39,90.",
   "h1": "Quer ter <span>sua própria agenda</span> trabalhando com beleza?",
   "lead": "Aprenda design de sobrancelhas do básico ao avançado, com henna, epilação e cílios, em mais de 70 aulas práticas e diretas.",
   "cta": "Quero ser designer de sobrancelhas",
@@ -1287,7 +1315,9 @@
   "rel": [
    "curso-de-automaquiagem",
    "curso-de-manicure-e-pedicure"
-  ]
+  ],
+  "h2_dor": "Quer trabalhar com beleza sem depender de patrão?",
+  "seo_texto": "Para quem procura como ser designer de sobrancelhas, como fazer henna na sobrancelha ou um curso de sobrancelha barato com certificado: são mais de 70 aulas do básico ao avançado."
  },
  {
   "slug": "curso-de-barbeiro",
@@ -1298,8 +1328,8 @@
   "preco": "R$ 39,90",
   "parcela": "pagamento pela Kiwify",
   "valor": 39.9,
-  "seo_titulo": "Curso de Barbeiro Online: Degradê, Barba e Corte Social | Afil",
-  "seo_desc": "Quer virar barbeiro e não sabe por onde começar? Curso Barbearia Lucrativa 3.0: barba, degradê, social, bigode e cabelo, do básico ao avançado, por R$ 39,90.",
+  "seo_titulo": "Curso de barbeiro online: aprenda degradê e barba do zero",
+  "seo_desc": "Quer virar barbeiro e o degradê não fica bom? Barbearia Lucrativa 3.0: barba, degradê, corte social, bigode e cabelo, do básico ao avançado, por R$ 39,90.",
   "h1": "Quer virar barbeiro mas <span>não sabe fazer um degradê</span>?",
   "lead": "Aprenda barba, degradê, corte social, bigode e cabelo do básico ao avançado e comece a atender na barbearia.",
   "cta": "Quero aprender a ser barbeiro",
@@ -1368,7 +1398,9 @@
   "rel": [
    "curso-visagismo-barbearia",
    "curso-design-de-sobrancelhas"
-  ]
+  ],
+  "h2_dor": "Degradê marcado e barba torta?",
+  "seo_texto": "Se você procura como fazer degradê na máquina, como acertar a barba ou um curso de barbeiro barato para começar do zero, as aulas vão do básico ao avançado."
  },
  {
   "slug": "curso-visagismo-barbearia",
@@ -1379,8 +1411,8 @@
   "preco": "R$ 297",
   "parcela": "parcelado no cartão pela Kiwify",
   "valor": 297,
-  "seo_titulo": "Curso de Visagismo para Barbeiros – Eduardo Muller | Afil",
-  "seo_desc": "Corta bem mas o cliente não sai satisfeito? Visagismo na Barbearia, do Eduardo Muller: aprenda a indicar o corte e a barba que combinam com o rosto de cada cliente.",
+  "seo_titulo": "Visagismo para barbeiros: o corte certo para cada rosto | Afil",
+  "seo_desc": "Corta bem, mas o cliente não sai satisfeito? Visagismo na Barbearia, com Eduardo Muller: aprenda a indicar o corte e a barba certos para cada rosto.",
   "h1": "Você corta bem, mas o cliente <span>não sai satisfeito</span>?",
   "lead": "O curso Visagismo na Barbearia, do Eduardo Muller, é voltado a barbeiros que querem indicar o corte e a barba certos para cada rosto.",
   "cta": "Quero aprender visagismo",
@@ -1438,7 +1470,9 @@
   "ac2": "#60a5fa",
   "rel": [
    "curso-de-barbeiro"
-  ]
+  ],
+  "h2_dor": "Cliente indeciso ou que não sai satisfeito com o corte?",
+  "seo_texto": "Para barbeiros que procuram como escolher o corte ideal para cada formato de rosto, qual barba combina com o rosto ou como deixar de cobrar barato, o curso trata de visagismo aplicado à barbearia."
  },
  {
   "slug": "curso-de-ingles-online",
@@ -1449,8 +1483,8 @@
   "preco": "R$ 297",
   "parcela": "pagamento único, sem mensalidade",
   "valor": 297,
-  "seo_titulo": "Curso de Inglês Online do Zero: Método Talkers | Afil",
-  "seo_desc": "Estudou inglês anos e ainda trava para falar? Método Talkers: +100 aulas práticas, grupo com professor no Telegram e encontros ao vivo, por R$ 297 sem mensalidade.",
+  "seo_titulo": "Curso de inglês online do zero: destrave a conversação | Afil",
+  "seo_desc": "Estudou inglês anos e ainda trava para falar? Método Talkers: +100 aulas práticas, grupo com professor e encontros ao vivo, R$ 297 sem mensalidade.",
   "h1": "Estudou inglês anos e ainda <span>trava na hora de falar</span>?",
   "lead": "O Método Talkers trabalha leitura, escrita, audição e fala com aulas práticas e inglês da vida real. O produtor informa um plano de 12 semanas e 1 ano de acompanhamento.",
   "cta": "Quero aprender inglês",
@@ -1524,6 +1558,8 @@
   "rel": [
    "curso-pacote-office-completo",
    "curso-excel-power-bi"
-  ]
+  ],
+  "h2_dor": "Estudou anos e ainda trava na hora de falar inglês?",
+  "seo_texto": "Se você procura como perder o medo de falar inglês, inglês do zero para adultos ou um curso de inglês sem mensalidade, o Método Talkers trabalha leitura, escrita, audição e fala com inglês da vida real."
  }
 ]
