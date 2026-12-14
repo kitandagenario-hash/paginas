@@ -10,15 +10,10 @@
 - Fluxo: adicionar o curso em gerador/cursos.json -> `python3 gerador/gerar.py` -> enviar a pasta do curso + index.html + sitemap.xml pelo upload do GitHub (github.com/kitandagenario-hash/paginas/upload/main/<pasta>).
 
 ## Pendentes (afiliações já ativas, falta página)
-- Hotmart 374980 Violão Método Tríade (Heitor Castro) — checkout https://go.hotmart.com/D108818574U?ap=fe06 (conferir preço no checkout)
-- Hotmart 180527 Guitarra Intensiva 2.0 — checkout https://go.hotmart.com/A108810747D?ap=8fc5
-- Hotmart 166734 Manicure e Pedicure Iniciante (Faby Cardoso) — checkout https://go.hotmart.com/I51377236S?ap=c273
-- Hotmart 4025924 +500 Treinos de Funcional — checkout R$37 https://go.hotmart.com/T108918155X?ap=1e8c
-- Hotmart 928522 30 Dias Para Emagrecer 3.0 — checkout R$37 https://go.hotmart.com/N51788230D?ap=551c (cuidado com promessas de saúde)
-- Hotmart 531261 Receitas Para Secar em 30 Dias 2.0 — checkout R$37 https://go.hotmart.com/G50920086R?ap=7273 (cuidado com promessas de saúde)
-- Hotmart 262665 STC Sistema de Transformação Corporal — checkout R$257 https://go.hotmart.com/B74847263P?ap=8b97
-- Hotmart 174021 Escola do Epóxi 2.0 — página do produtor FORA DO AR em 14/12; testar de novo antes de publicar
-- Kiwify AutoMaquiagem (Samara Duarte, 40%, ativa) — pegar link em Produtos > Minhas afiliações
+- Kiwify AutoMaquiagem (Samara Duarte, 40%, ativa) — pegar link do checkout em Produtos > Minhas afiliações > Links
+- Conferir/cadastrar o pixel 2017930229642840 na Hotmart para: Violão 374980, Guitarra 180527, Manicure 166734, +500 Treinos 4025924, 30 Dias 928522, Receitas 531261, STC 262665, Epóxi 174021 (Ferramentas > Pixel de rastreamento > Página de pagamento e de produto Hotmart)
+- Publicados em 14/12: Celular, Pacote Office, Excel/Power BI, Violão, Guitarra, Manicure e Pedicure, +500 Treinos, 30 Dias, Receitas, STC, Epóxi (botões vão direto ao checkout)
+- Observação: Manicure e Pedicure (Faby) — checkout de afiliado R$ 149; a página da produtora mostra promoção de R$ 59 em outra oferta.
 
 ## Próximas buscas de cursos (Kiwify marketplace e Hotmart Mercado de afiliação)
 - Profissões e dores: eletricista, refrigeração/ar split, solda, energia solar, motos, funilaria, pintura automotiva, marcenaria, confeitaria, salgados, costura, barbeiro, cílios, sobrancelha, estética, drywall, CNC, AutoCAD, inglês para trabalho, concursos.
