@@ -8,7 +8,8 @@
 - Toda afiliação nova: cadastrar o pixel 2017930229642840 (Kiwify: afiliação > Pixels; Hotmart: Ferramentas > Pixel de rastreamento).
 - Comissão abaixo de ~R$ 150: só orgânico (site/Google). Acima: candidato a anúncio (decisão do Genario/coordenador).
 - Nunca digitar senha, nunca aceitar termos novos sem o Genario ter liberado, nunca mexer em orçamento.
-- Fluxo: adicionar o curso em gerador/cursos.json -> `python3 gerador/gerar.py` -> enviar a pasta do curso + index.html + sitemap.xml pelo upload do GitHub (github.com/kitandagenario-hash/paginas/upload/main/<pasta>).
+- Fotos (obrigatório, todo curso novo entra com foto): gerar 2 fotos no OpenArt (projeto Personal Project, modelo nano-banana-2, proporção 4:3, 1K, 20 créditos cada): (1) a DOR do cliente, (2) o RESULTADO/profissão em ação. Prompt em inglês, pessoas brasileiras, foto realista, e terminar com: "Photorealistic editorial photograph, Brazil, natural light, shallow depth of field, realistic skin and hands, no text, no letters, no logos, no watermark, no brand names." No cursos.json preencher: "hero" = URL do PNG da dor (cdn.openart.ai/openart-ai/...png), "foto2" = URL do PNG do resultado, "img" = thumbnailUrl (.webp) do resultado (capa 16:9 da vitrine), "alt_hero", "alt_foto2" (descrição curta em português do que aparece) e "legenda" (uma frase do que o curso entrega, sem prometer ganho). O gerar.py PARA e lista os cursos sem essas 3 fotos; não usar --sem-foto sem ok do coordenador. Conferir a página no ar com print.
+- Fluxo: adicionar o curso em gerador/cursos.json -> gerar as fotos (item acima) -> `python3 gerador/gerar.py` -> enviar a pasta do curso + index.html + sitemap.xml pelo upload do GitHub (github.com/kitandagenario-hash/paginas/upload/main/<pasta>).
 
 ## Pendentes (afiliações já ativas, falta página)
 - Kiwify AutoMaquiagem (Samara Duarte, 40%, ativa) — pegar link do checkout em Produtos > Minhas afiliações > Links

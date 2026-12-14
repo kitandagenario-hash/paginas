@@ -105,7 +105,19 @@ def sitemap():
     open(os.path.join(RAIZ, 'sitemap.xml'), 'w').write(xml)
 
 
+def sem_foto():
+    """Cursos que ainda não têm as 3 fotos obrigatórias (topo, resultado e capa da vitrine)."""
+    return [c['slug'] for c in cursos if not (c.get('hero') and c.get('foto2') and c.get('img'))]
+
+
 if __name__ == '__main__':
+    import sys
+    faltam = sem_foto()
+    if faltam and '--sem-foto' not in sys.argv:
+        print('PARADO: curso sem foto. Gere as fotos antes de publicar (passo "Fotos" em gerador/fila.md):')
+        for s_ in faltam:
+            print('  -', s_)
+        sys.exit(1)
     n = 0
     for c in cursos:
         if not c.get('manual'):
