@@ -12,6 +12,8 @@ por_slug = {c['slug']: c for c in cursos}
 head_t = open(os.path.join(G, 'molde_head.html'), encoding='utf-8').read()
 tail_t = open(os.path.join(G, 'molde_tail.html'), encoding='utf-8').read()
 e = lambda s: html.escape(str(s), quote=True)
+abs_img = lambda u: u if (not u or u.startswith('http')) else SITE + u
+rel_img = lambda u: u if (not u or u.startswith('http')) else '../' + u
 
 
 def card_rel(slug, origem):
@@ -27,13 +29,13 @@ def pagina(c):
     link = c['link'] + ('&' if '?' in c['link'] else '?') + 'src=' + c['slug'][:20]
     ld = {"@context": "https://schema.org", "@type": "Course", "name": c['titulo'], "description": c['seo_desc'],
           "inLanguage": "pt-BR", "provider": {"@type": "Organization", "name": c['produtor']},
-          "image": c.get('img', ''),
+          "image": abs_img(c.get('img', '')),
           "offers": {"@type": "Offer", "price": f"{c['valor']:.2f}", "priceCurrency": "BRL", "url": url, "category": "Paid"}}
     h = (head_t.replace('{{TITLE}}', e(c['seo_titulo'])).replace('{{DESC}}', e(c['seo_desc']))
-         .replace('{{URL}}', url).replace('{{OGT}}', e(c['titulo'])).replace('{{IMG}}', e(c.get('img', '')))
+         .replace('{{URL}}', url).replace('{{OGT}}', e(c['titulo'])).replace('{{IMG}}', e(abs_img(c.get('img', ''))))
          .replace('{{LD}}', '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + '</script>')
          .replace('{{DARK}}', c['cor']).replace('{{AC}}', c['ac']).replace('{{AC2}}', c['ac2']))
-    img = f'<img class="pi" src="{e(c["img"])}" alt="{e(c["titulo"])}" loading="eager" onerror="this.remove()">' if c.get('img') else ''
+    img = f'<img class="pi" src="{e(rel_img(c["img"]))}" alt="{e(c["titulo"])}" loading="eager" onerror="this.remove()">' if c.get('img') else ''
     dores = ''.join(f'<div><b>{e(a)}</b>{e(b)}</div>' for a, b in c['dores'])
     cols = ''.join(f'<div><h3>{e(t)}</h3><ol>' + ''.join(f'<li>{e(i)}</li>' for i in its) + '</ol></div>' for t, its in c['aprende'])
     inc = ''.join(f'<li>{e(i)}</li>' for i in c['inclui'])
