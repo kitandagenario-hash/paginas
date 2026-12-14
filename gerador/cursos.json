@@ -8,7 +8,12 @@
   "parcela": "à vista até 30/12 · ou 12x de R$ 72,09",
   "cor": "#13232e",
   "busca": "ar condicionado automotivo agricola caminhao mecanico oficina refrigeracao ar nao gela",
-  "img": "img/ar-condicionado.svg"
+  "img": "https://cdn.openart.ai/openart/thumbnail/production/2026-12/create-image/caxULmNgMGhq7NDngh79/image_1797217882514_1ccc1a83_1797217883016_2aed9f3a.webp",
+  "hero": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/caxULmNgMGhq7NDngh79/image_1797217881042_082596dd_1797217881107_105d6785.png",
+  "foto2": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/caxULmNgMGhq7NDngh79/image_1797217882514_1ccc1a83_1797217882822_7860f7e9.png",
+  "alt_hero": "Mecânico na oficina ao lado de um carro com o ar-condicionado que não gela",
+  "alt_foto2": "Técnico fazendo a recarga de gás do ar-condicionado automotivo com manifold",
+  "legenda": "Do diagnóstico à recarga de gás: o serviço de ar fica na sua oficina, e o dinheiro também."
  },
  {
   "slug": "curso-injecao-eletronica-moto",
@@ -19,7 +24,12 @@
   "parcela": "ou R$ 600 à vista",
   "cor": "#1c1a1d",
   "busca": "injecao eletronica moto motocicleta honda yamaha mecanico oficina scanner sensor luz fi falhando",
-  "img": "img/curso-injecao-eletronica-moto.svg"
+  "img": "https://cdn.openart.ai/openart/thumbnail/production/2026-12/create-image/caxULmNgMGhq7NDngh79/image_1797217884098_d28f7359_1797217884620_995fd440.webp",
+  "hero": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/caxULmNgMGhq7NDngh79/image_1797217882688_e793572e_1797217882844_08385e24.png",
+  "foto2": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/caxULmNgMGhq7NDngh79/image_1797217884098_d28f7359_1797217884428_f7dd4c17.png",
+  "alt_hero": "Mecânico olhando o painel de uma moto injetada com a luz da injeção eletrônica acesa",
+  "alt_foto2": "Mecânico testando o conector do bico injetor de moto injetada com multímetro",
+  "legenda": "Testar sensor, bico e central com método, em vez de trocar peça no chute."
  },
  {
   "slug": "mecanica-industrial",
@@ -30,7 +40,12 @@
   "parcela": "ou R$ 800 à vista",
   "cor": "#2a2f35",
   "busca": "mecanica industrial manutencao maquinas fabrica eletricista operador",
-  "img": "img/mecanica-industrial.svg"
+  "img": "https://cdn.openart.ai/openart/thumbnail/production/2026-12/create-image/caxULmNgMGhq7NDngh79/image_1797217886500_a07225cd_1797217886717_b4cef085.webp",
+  "hero": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/caxULmNgMGhq7NDngh79/image_1797217885287_ed4208a0_1797217885375_d6de6db9.png",
+  "foto2": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/caxULmNgMGhq7NDngh79/image_1797217886500_a07225cd_1797217886567_4f45ebac.png",
+  "alt_hero": "Operador olhando uma máquina industrial parada, com o alarme aceso na fábrica",
+  "alt_foto2": "Mecânico industrial alinhando o acoplamento de uma bomba com relógio comparador",
+  "legenda": "Entender a máquina por dentro para resolver a parada, e não só esperar quem resolve."
  },
  {
   "slug": "unhas",
@@ -41,7 +56,12 @@
   "parcela": "valor de referência",
   "cor": "#3b1d2c",
   "busca": "unhas alongamento gel fibra manicure beleza salao",
-  "img": "img/unhas.svg"
+  "img": "https://cdn.openart.ai/openart/thumbnail/production/2026-12/create-image/caxULmNgMGhq7NDngh79/image_1797217886167_3e020182_1797217886524_c0954e58.webp",
+  "hero": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/caxULmNgMGhq7NDngh79/image_1797217887243_7a7daaab_1797217887548_2f4ae7ae.png",
+  "foto2": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/caxULmNgMGhq7NDngh79/image_1797217886167_3e020182_1797217886343_bcea7b27.png",
+  "alt_hero": "Manicure olhando a agenda vazia no celular, com a mesa de unhas parada",
+  "alt_foto2": "Manicure modelando alongamento de unha em gel no formato amendoado",
+  "legenda": "Alongamento em fibra de vidro e em gel, passo a passo, para oferecer o serviço que a cliente pede."
  },
  {
   "slug": "curso-conserto-de-celular",
@@ -58,7 +78,7 @@
   "lead": "Todo mundo tem celular e todo celular um dia quebra. Aprenda manutenção de celular do zero, com aulas passo a passo, e comece a atender mesmo sem experiência.",
   "cta": "Quero aprender a consertar celular",
   "link": "https://go.hotmart.com/S51310608W",
-  "img": "https://d15k2d11r6t6rl.cloudfront.net/public/users/Integrators/7ba73aaa-3da9-4cf1-abf2-ccc85dea5875/bee-leadlovers-uid-36149/Curso%20Completo%20de%20Manuten%C3%A7%C3%A3o%20de%20Celular%205.0.png",
+  "img": "https://cdn.openart.ai/openart/thumbnail/production/2026-12/create-image/caxULmNgMGhq7NDngh79/image_1797219214054_3edf0dac_1797219214298_ad75b28b.webp",
   "dores": [
    [
     "Dinheiro curto todo mês",
@@ -130,7 +150,12 @@
   "rel": [
    "curso-pacote-office-completo",
    "curso-excel-power-bi"
-  ]
+  ],
+  "hero": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/caxULmNgMGhq7NDngh79/image_1797219211597_0ad32f27_1797219211691_560f8f44.png",
+  "foto2": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/caxULmNgMGhq7NDngh79/image_1797219214054_3edf0dac_1797219214121_e0939f1a.png",
+  "alt_hero": "Rapaz preocupado com as contas do mês ao lado de um celular de tela quebrada",
+  "alt_foto2": "Técnico trocando a tela de um celular na bancada de manutenção",
+  "legenda": "Todo celular um dia quebra: quem sabe consertar tem serviço o ano inteiro."
  },
  {
   "slug": "curso-pacote-office-completo",
@@ -147,7 +172,7 @@
   "lead": "Quase toda vaga de escritório pede Pacote Office. Aprenda do básico ao avançado, no seu ritmo, e coloque o certificado no currículo.",
   "cta": "Quero dominar o Pacote Office",
   "link": "https://go.hotmart.com/B90067358R?ap=4d62",
-  "img": "https://static-media.hotmart.com/OzkinPvE3xlu3EiI6uyLlHuCt9Q=/filters:quality(100):format(webp)/klickart-prod/uploads/media/file/9870920/group_1707487849.png",
+  "img": "https://cdn.openart.ai/openart/thumbnail/production/2026-12/create-image/caxULmNgMGhq7NDngh79/image_1797219214551_58974227_1797219214832_500899f9.webp",
   "dores": [
    [
     "Currículo sem Office",
@@ -219,7 +244,12 @@
   "rel": [
    "curso-excel-power-bi",
    "curso-conserto-de-celular"
-  ]
+  ],
+  "hero": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/caxULmNgMGhq7NDngh79/image_1797219214186_a5c5519d_1797219214258_203996c4.png",
+  "foto2": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/caxULmNgMGhq7NDngh79/image_1797219214551_58974227_1797219214627_a9a89077.png",
+  "alt_hero": "Candidata insegura em entrevista de emprego segurando o currículo",
+  "alt_foto2": "Profissional de escritório trabalhando com planilha, documento e apresentação no computador",
+  "legenda": "Excel, Word e PowerPoint no currículo, do básico ao avançado."
  },
  {
   "slug": "curso-excel-power-bi",
@@ -236,7 +266,7 @@
   "lead": "Aprenda a montar planilhas, fórmulas e painéis no Excel e no Power BI e entregue em minutos o que hoje leva a tarde inteira.",
   "cta": "Quero dominar Excel e Power BI",
   "link": "https://go.hotmart.com/S92302552X?ap=2867",
-  "img": "https://static-media.hotmart.com/Z5BXMbJII00QnIDBmUsMGHPUkd0=/filters:quality(100):format(webp)/klickart-prod/uploads/media/file/9871010/group_1707487848.png",
+  "img": "https://cdn.openart.ai/openart/thumbnail/production/2026-12/create-image/caxULmNgMGhq7NDngh79/image_1797219216588_e67b3517_1797219216794_75eea038.webp",
   "dores": [
    [
     "Planilha que não fecha",
@@ -308,7 +338,12 @@
   "rel": [
    "curso-pacote-office-completo",
    "curso-conserto-de-celular"
-  ]
+  ],
+  "hero": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/caxULmNgMGhq7NDngh79/image_1797219215533_244c315a_1797219215662_18abb45d.png",
+  "foto2": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/caxULmNgMGhq7NDngh79/image_1797219216588_e67b3517_1797219216645_b026d2c2.png",
+  "alt_hero": "Analista cansado à noite diante de uma planilha bagunçada no notebook",
+  "alt_foto2": "Analista apresentando um painel de indicadores com gráficos para a equipe",
+  "legenda": "Da planilha que não fecha ao painel pronto para a reunião."
  },
  {
   "slug": "curso-de-violao-online",
@@ -325,7 +360,7 @@
   "lead": "Aprenda violão do zero com aulas passo a passo, saindo das primeiras músicas até a pestana, no seu ritmo.",
   "cta": "Quero aprender violão",
   "link": "https://go.hotmart.com/D108818574U?ap=fe06",
-  "img": "https://static-media.hotmart.com/zW_nJOHqSQhbfcqbX_u73taoRSA=/1024x512/filters:quality(100):format(webp)/hotmart/checkout_custom/82887d6f-b1a4-4ac0-a7bd-e08f5d349fa6/1ouij.jpg",
+  "img": "https://cdn.openart.ai/openart/thumbnail/production/2026-12/create-image/caxULmNgMGhq7NDngh79/image_1797219494146_0ae139b0_1797219494519_cb9d3d47.webp",
   "dores": [
    [
     "Desistiu outras vezes",
@@ -390,7 +425,12 @@
   "ac2": "#d98d10",
   "rel": [
    "curso-de-guitarra-online"
-  ]
+  ],
+  "hero": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/caxULmNgMGhq7NDngh79/image_1797219492278_b3c72997_1797219492370_87e0903c.png",
+  "foto2": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/caxULmNgMGhq7NDngh79/image_1797219494146_0ae139b0_1797219494377_f12c3427.png",
+  "alt_hero": "Violão parado no canto da sala enquanto a pessoa olha o celular",
+  "alt_foto2": "Pessoa tocando violão com pestana no sofá de casa",
+  "legenda": "Das primeiras notas à pestana, com aulas em sequência no seu ritmo."
  },
  {
   "slug": "curso-de-guitarra-online",
@@ -407,7 +447,7 @@
   "lead": "Pare de pular de vídeo em vídeo. Siga um método com começo, meio e fim: 300 aulas do zero absoluto ao avançado.",
   "cta": "Quero aprender guitarra",
   "link": "https://go.hotmart.com/A108810747D?ap=8fc5",
-  "img": "img/curso-de-guitarra-online.svg",
+  "img": "https://cdn.openart.ai/openart/thumbnail/production/2026-12/create-image/caxULmNgMGhq7NDngh79/image_1797219494969_5884b6b1_1797219495459_39e80547.webp",
   "dores": [
    [
     "Vídeo solto não ensina",
@@ -465,7 +505,12 @@
   "ac2": "#e8542a",
   "rel": [
    "curso-de-violao-online"
-  ]
+  ],
+  "hero": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/caxULmNgMGhq7NDngh79/image_1797219494425_ad15bf67_1797219494483_12a17006.png",
+  "foto2": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/caxULmNgMGhq7NDngh79/image_1797219494969_5884b6b1_1797219495196_5148c7aa.png",
+  "alt_hero": "Iniciante com guitarra perdido entre vários vídeos no notebook",
+  "alt_foto2": "Guitarrista tocando guitarra elétrica com confiança no estúdio de casa",
+  "legenda": "Um método com começo, meio e fim, em vez de pular de vídeo em vídeo."
  },
  {
   "slug": "curso-de-manicure-e-pedicure",
@@ -482,7 +527,7 @@
   "lead": "Aprenda manicure e pedicure do básico, com a Faby Cardoso, e comece a atender em casa ou no salão.",
   "cta": "Quero aprender manicure",
   "link": "https://go.hotmart.com/I51377236S?ap=c273",
-  "img": "https://static-media.hotmart.com/fbo4HJyt3fizZJnCRBZNfdNbbwY=/1024x1601/filters:quality(100):format(webp)/hotmart/checkout_custom/72ddf3b6-1573-4d8d-80e8-3c8446030972/bfy3512ot.png",
+  "img": "https://cdn.openart.ai/openart/thumbnail/production/2026-12/create-image/caxULmNgMGhq7NDngh79/image_1797219496086_d1774f19_1797219496376_9b55864f.webp",
   "dores": [
    [
     "Precisa de renda",
@@ -538,7 +583,12 @@
   "ac2": "#f06d97",
   "rel": [
    "unhas"
-  ]
+  ],
+  "hero": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/caxULmNgMGhq7NDngh79/image_1797219494527_e86c7afd_1797219494575_e14077f8.png",
+  "foto2": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/caxULmNgMGhq7NDngh79/image_1797219496086_d1774f19_1797219496183_908485d7.png",
+  "alt_hero": "Iniciante olhando um kit de manicure sem saber por onde começar",
+  "alt_foto2": "Manicure esmaltando unhas de vermelho na mesa do salão",
+  "legenda": "Manicure e pedicure do básico, para começar a atender em casa ou no salão."
  },
  {
   "slug": "treinos-funcionais-em-casa",
@@ -555,7 +605,7 @@
   "lead": "Tenha mais de 500 treinos de funcional para variar a rotina e treinar onde estiver.",
   "cta": "Quero os treinos",
   "link": "https://go.hotmart.com/T108918155X?ap=1e8c",
-  "img": "https://static-media.hotmart.com/fm8_OMzIU_KlUOoYkRwk1aPggXI=/295x165/smart/filters:quality(100)/hotmart/product_pictures/34770356-80dd-4ebe-9d69-0c2101471adf/fitnesspeople.jpg",
+  "img": "https://cdn.openart.ai/openart/thumbnail/production/2026-12/create-image/caxULmNgMGhq7NDngh79/image_1797219497848_2ec44b0e_1797219498052_4b5d7503.webp",
   "dores": [
    [
     "Mensalidade pesa",
@@ -605,7 +655,12 @@
   "ac2": "#0ea5e9",
   "rel": [
    "sistema-transformacao-corporal-stc"
-  ]
+  ],
+  "hero": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/caxULmNgMGhq7NDngh79/image_1797219496076_a5e4dbe7_1797219496399_3c531f69.png",
+  "foto2": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/caxULmNgMGhq7NDngh79/image_1797219497848_2ec44b0e_1797219497896_65d548b0.png",
+  "alt_hero": "Pessoa cansada chegando do trabalho ao lado do cartão da academia sem uso",
+  "alt_foto2": "Pessoa fazendo agachamento com elástico na sala de casa",
+  "legenda": "Mais de 500 treinos de funcional para variar a rotina onde você estiver."
  },
  {
   "slug": "30-dias-para-emagrecer",
@@ -622,7 +677,7 @@
   "lead": "Conheça o programa 30 Dias Para Emagrecer 3.0 e tenha um plano organizado para os próximos 30 dias.",
   "cta": "Quero conhecer o programa",
   "link": "https://go.hotmart.com/N51788230D?ap=551c",
-  "img": "img/30-dias-para-emagrecer.svg",
+  "img": "https://cdn.openart.ai/openart/thumbnail/production/2026-12/create-image/caxULmNgMGhq7NDngh79/image_1797219596436_ad6848dd_1797219596920_51cfa97b.webp",
   "dores": [
    [
     "Sem saber por onde começar",
@@ -674,7 +729,12 @@
   "rel": [
    "receitas-para-secar-em-30-dias",
    "treinos-funcionais-em-casa"
-  ]
+  ],
+  "hero": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/caxULmNgMGhq7NDngh79/image_1797219594342_10a69e6d_1797219594623_d40c86a8.png",
+  "foto2": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/caxULmNgMGhq7NDngh79/image_1797219596436_ad6848dd_1797219596658_b7db6c5b.png",
+  "alt_hero": "Pessoa riscando no calendário mais uma dieta abandonada",
+  "alt_foto2": "Pessoa marcando mais um dia no plano de 30 dias na geladeira",
+  "legenda": "Um plano organizado para os próximos 30 dias, um dia de cada vez."
  },
  {
   "slug": "receitas-para-secar-em-30-dias",
@@ -691,7 +751,7 @@
   "lead": "Tenha um cardápio de receitas para os próximos 30 dias e pare de improvisar na cozinha.",
   "cta": "Quero as receitas",
   "link": "https://go.hotmart.com/G50920086R?ap=7273",
-  "img": "https://static-media.hotmart.com/Y4DNcYiLAA0mmKts8zHcKFW3z3o=/295x165/smart/filters:quality(100)/hotmart/product_pictures/1d5ff60d-fb96-40f1-b5fd-ea03a770a229/LOGORECEITAS1.png",
+  "img": "https://cdn.openart.ai/openart/thumbnail/production/2026-12/create-image/caxULmNgMGhq7NDngh79/image_1797219597496_4ac8733c_1797219598006_fb8a1129.webp",
   "dores": [
    [
     "Comida sem graça",
@@ -742,7 +802,12 @@
   "ac2": "#22c55e",
   "rel": [
    "30-dias-para-emagrecer"
-  ]
+  ],
+  "hero": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/caxULmNgMGhq7NDngh79/image_1797219598300_8ae92900_1797219598462_3a74ff2f.png",
+  "foto2": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/caxULmNgMGhq7NDngh79/image_1797219597496_4ac8733c_1797219597792_7693fa2c.png",
+  "alt_hero": "Pessoa diante da geladeira aberta sem saber o que cozinhar",
+  "alt_foto2": "Marmitas coloridas com frango, legumes, arroz e feijão",
+  "legenda": "Um cardápio de receitas para 30 dias, para parar de improvisar na cozinha."
  },
  {
   "slug": "sistema-transformacao-corporal-stc",
@@ -759,7 +824,7 @@
   "lead": "Conheça o STC – Sistema de Transformação Corporal e siga um sistema em vez de tentativas soltas.",
   "cta": "Quero conhecer o STC",
   "link": "https://go.hotmart.com/B74847263P?ap=8b97",
-  "img": "https://static-media.hotmart.com/bjq9Xdebi03-OoHwx8wJ6w3Zkio=/295x165/smart/filters:quality(100)/hotmart/product_pictures/65259dc0-3022-4080-9a27-7257f5c7972c/CAPAHOTMARTSTC.png",
+  "img": "https://cdn.openart.ai/openart/thumbnail/production/2026-12/create-image/caxULmNgMGhq7NDngh79/image_1797219598777_9a02d125_1797219599189_f68a41d5.webp",
   "dores": [
    [
     "Começa e para",
@@ -809,7 +874,12 @@
   "ac2": "#8b5cf6",
   "rel": [
    "treinos-funcionais-em-casa"
-  ]
+  ],
+  "hero": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/caxULmNgMGhq7NDngh79/image_1797219598555_a5cecb02_1797219598626_b4a1b1b0.png",
+  "foto2": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/caxULmNgMGhq7NDngh79/image_1797219598777_9a02d125_1797219598935_c8c9ba96.png",
+  "alt_hero": "Pessoa desanimada ao lado de halteres e tapete de exercício parados",
+  "alt_foto2": "Pessoa seguindo um plano de treino semanal no tablet e treinando em casa",
+  "legenda": "Um sistema para seguir, em vez de tentativas soltas."
  },
  {
   "slug": "curso-de-resina-epoxi",
@@ -826,7 +896,7 @@
   "lead": "Aprenda a trabalhar com resina epóxi na Escola do Epóxi 2.0 e crie peças para vender ou decorar.",
   "cta": "Quero aprender resina epóxi",
   "link": "https://go.hotmart.com/D51403846U?ap=cb83",
-  "img": "https://static-media.hotmart.com/u4F6iBh1c8vCakvPbQHBBIMG4Us=/295x165/smart/filters:quality(100)/hotmart/product_pictures/b25571bd-164b-4cf9-bb1c-2092d6c756f0/CURSOAVANADODERESINAEPXI.png",
+  "img": "https://cdn.openart.ai/openart/thumbnail/production/2026-12/create-image/caxULmNgMGhq7NDngh79/image_1797219601094_f23092fb_1797219602520_8a91ed4f.webp",
   "dores": [
    [
     "Medo de desperdiçar material",
@@ -879,6 +949,11 @@
   "cor": "#0f2430",
   "ac": "#22d3ee",
   "ac2": "#06b6d4",
-  "rel": []
+  "rel": [],
+  "hero": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/caxULmNgMGhq7NDngh79/image_1797219600176_74b16efb_1797219600394_99cc012f.png",
+  "foto2": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/caxULmNgMGhq7NDngh79/image_1797219601094_f23092fb_1797219602219_e89e7a2f.png",
+  "alt_hero": "Peça de resina epóxi cheia de bolhas numa mesa de artesanato",
+  "alt_foto2": "Artesão segurando uma mesa de resina epóxi azul com madeira",
+  "legenda": "Peças de resina epóxi para vender ou decorar, aprendendo o processo certo."
  }
 ]

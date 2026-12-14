@@ -29,13 +29,20 @@ def pagina(c):
     link = c['link'] + ('&' if '?' in c['link'] else '?') + 'src=' + c['slug'][:20]
     ld = {"@context": "https://schema.org", "@type": "Course", "name": c['titulo'], "description": c['seo_desc'],
           "inLanguage": "pt-BR", "provider": {"@type": "Organization", "name": c['produtor']},
-          "image": abs_img(c.get('img', '')),
+          "image": ([x for x in (c.get('hero'), c.get('foto2')) if x] or abs_img(c.get('img', ''))),
           "offers": {"@type": "Offer", "price": f"{c['valor']:.2f}", "priceCurrency": "BRL", "url": url, "category": "Paid"}}
     h = (head_t.replace('{{TITLE}}', e(c['seo_titulo'])).replace('{{DESC}}', e(c['seo_desc']))
-         .replace('{{URL}}', url).replace('{{OGT}}', e(c['titulo'])).replace('{{IMG}}', e(abs_img(c.get('img', ''))))
+         .replace('{{URL}}', url).replace('{{OGT}}', e(c['titulo'])).replace('{{IMG}}', e(c.get('hero') or abs_img(c.get('img', ''))))
          .replace('{{LD}}', '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + '</script>')
          .replace('{{DARK}}', c['cor']).replace('{{AC}}', c['ac']).replace('{{AC2}}', c['ac2']))
-    img = f'<img class="pi" src="{e(rel_img(c["img"]))}" alt="{e(c["titulo"])}" loading="eager" onerror="this.remove()">' if c.get('img') else ''
+    if c.get('hero'):
+        img = f'<img class="ph" src="{e(c["hero"])}" alt="{e(c.get("alt_hero", c["titulo"]))}" width="1200" height="896" fetchpriority="high" decoding="async">'
+    else:
+        img = f'<img class="pi" src="{e(rel_img(c["img"]))}" alt="{e(c["titulo"])}" loading="eager" onerror="this.remove()">' if c.get('img') else ''
+    shot = ''
+    if c.get('foto2'):
+        shot = (f'<section class="shot"><div class="wrap"><figure><img src="{e(c["foto2"])}" alt="{e(c.get("alt_foto2", c["titulo"]))}" width="1200" height="896" loading="lazy" decoding="async">'
+                f'<figcaption>{e(c.get("legenda", ""))}</figcaption></figure></div></section>')
     dores = ''.join(f'<div><b>{e(a)}</b>{e(b)}</div>' for a, b in c['dores'])
     cols = ''.join(f'<div><h3>{e(t)}</h3><ol>' + ''.join(f'<li>{e(i)}</li>' for i in its) + '</ol></div>' for t, its in c['aprende'])
     inc = ''.join(f'<li>{e(i)}</li>' for i in c['inclui'])
@@ -48,13 +55,13 @@ def pagina(c):
 <h1>{c['h1']}</h1>
 <p>{e(c['lead'])}</p>
 <a class="btn" href="{e(link)}_topo">{e(c['cta'])}</a>
-<small>Pagamento seguro pela {plat} · Garantia de 7 dias</small><div class="trust"><span>Compra segura {plat}</span><span>Garantia de 7 dias</span><span>Acesso pelo celular</span></div>
+<small>Pagamento seguro pela {plat} · Garantia de 7 dias</small>
 </div>{img}</div></header>
 <section><div class="wrap"><h2>Você se reconhece em alguma destas?</h2><div class="cards">{dores}</div></div></section>
 <section class="dk"><div class="wrap"><h2>O que você vai aprender</h2><div class="cols">{cols}</div>{gal}</div></section>
 <section><div class="wrap"><h2>O que vem com a inscrição</h2><ul class="ck">{inc}</ul></div></section>
 <section class="dk"><div class="wrap" style="max-width:860px"><h2>Quem ensina</h2><p style="font-size:19px">{e(c['quem'])}</p></div></section>
-<section class="price"><div class="wrap">
+{shot}<section class="price"><div class="wrap">
 <div class="box"><div style="font-size:18px">Inscrição</div><div class="big">{e(c['preco'])}</div><p>{e(c['parcela'])}</p><a class="btn" href="{e(link)}_preco">Quero me inscrever agora</a></div>
 <div class="seal"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="46" fill="var(--ac)"/><circle cx="50" cy="50" r="36" fill="none" stroke="#111" stroke-width="3"/><text x="50" y="47" text-anchor="middle" font-size="26" font-weight="800" fill="#111" font-family="Archivo,sans-serif">7</text><text x="50" y="66" text-anchor="middle" font-size="12" font-weight="800" fill="#111" font-family="Archivo,sans-serif">DIAS</text></svg>
 <div><h2 style="font-size:28px;margin-bottom:.3em">Garantia de 7 dias</h2>Pediu o reembolso dentro de 7 dias pela própria {plat}, recebe o valor de volta, sem precisar explicar o motivo.</div></div>
