@@ -1,0 +1,98 @@
+#!/usr/bin/env python3
+"""Gerador da Afil: lê cursos.json e monta as páginas de curso, a vitrine e o sitemap.
+Uso: python3 gerador/gerar.py   (rodar na raiz do repositório)
+Entradas com "manual": true já têm página feita à mão; entram só na vitrine e no sitemap."""
+import json, html, os, re, datetime
+
+RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+G = os.path.join(RAIZ, 'gerador')
+SITE = 'https://afillink.com.br/'
+cursos = json.load(open(os.path.join(G, 'cursos.json'), encoding='utf-8'))
+por_slug = {c['slug']: c for c in cursos}
+head_t = open(os.path.join(G, 'molde_head.html'), encoding='utf-8').read()
+tail_t = open(os.path.join(G, 'molde_tail.html'), encoding='utf-8').read()
+e = lambda s: html.escape(str(s), quote=True)
+
+
+def card_rel(slug, origem):
+    c = por_slug.get(slug)
+    if not c:
+        return ''
+    return (f'<a class="rc" href="../{slug}/?utm_source=relacionado_{origem}"><small>{e(c["cat"])}</small>'
+            f'<b>{e(c["titulo"])}</b><span>{e(c["preco"])}</span></a>')
+
+
+def pagina(c):
+    url = SITE + c['slug'] + '/'
+    link = c['link'] + ('&' if '?' in c['link'] else '?') + 'src=' + c['slug'][:20]
+    ld = {"@context": "https://schema.org", "@type": "Course", "name": c['titulo'], "description": c['seo_desc'],
+          "inLanguage": "pt-BR", "provider": {"@type": "Organization", "name": c['produtor']},
+          "image": c.get('img', ''),
+          "offers": {"@type": "Offer", "price": f"{c['valor']:.2f}", "priceCurrency": "BRL", "url": url, "category": "Paid"}}
+    h = (head_t.replace('{{TITLE}}', e(c['seo_titulo'])).replace('{{DESC}}', e(c['seo_desc']))
+         .replace('{{URL}}', url).replace('{{OGT}}', e(c['titulo'])).replace('{{IMG}}', e(c.get('img', '')))
+         .replace('{{LD}}', '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + '</script>')
+         .replace('{{DARK}}', c['cor']).replace('{{AC}}', c['ac']).replace('{{AC2}}', c['ac2']))
+    img = f'<img class="pi" src="{e(c["img"])}" alt="{e(c["titulo"])}" loading="eager" onerror="this.remove()">' if c.get('img') else ''
+    dores = ''.join(f'<div><b>{e(a)}</b>{e(b)}</div>' for a, b in c['dores'])
+    cols = ''.join(f'<div><h3>{e(t)}</h3><ol>' + ''.join(f'<li>{e(i)}</li>' for i in its) + '</ol></div>' for t, its in c['aprende'])
+    inc = ''.join(f'<li>{e(i)}</li>' for i in c['inclui'])
+    faq = ''.join(f'<details><summary>{e(q)}</summary><p>{e(a)}</p></details>' for q, a in c['faq'])
+    gal = ''
+    if c.get('galeria'):
+        gal = '<div class="gal">' + ''.join(f'<img src="{e(u)}" alt="{e(c["titulo"])}" loading="lazy">' for u in c['galeria']) + '</div>'
+    plat = c['plat']
+    corpo = f'''<header class="hero"><div class="wrap"><div>
+<h1>{c['h1']}</h1>
+<p>{e(c['lead'])}</p>
+<a class="btn" href="{e(link)}_topo">{e(c['cta'])}</a>
+<small>Pagamento seguro pela {plat} · Garantia de 7 dias</small><div class="trust"><span>Compra segura {plat}</span><span>Garantia de 7 dias</span><span>Acesso pelo celular</span></div>
+</div>{img}</div></header>
+<section><div class="wrap"><h2>Você se reconhece em alguma destas?</h2><div class="cards">{dores}</div></div></section>
+<section class="dk"><div class="wrap"><h2>O que você vai aprender</h2><div class="cols">{cols}</div>{gal}</div></section>
+<section><div class="wrap"><h2>O que vem com a inscrição</h2><ul class="ck">{inc}</ul></div></section>
+<section class="dk"><div class="wrap" style="max-width:860px"><h2>Quem ensina</h2><p style="font-size:19px">{e(c['quem'])}</p></div></section>
+<section class="price"><div class="wrap">
+<div class="box"><div style="font-size:18px">Inscrição</div><div class="big">{e(c['preco'])}</div><p>{e(c['parcela'])}</p><a class="btn" href="{e(link)}_preco">Quero me inscrever agora</a></div>
+<div class="seal"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="46" fill="var(--ac)"/><circle cx="50" cy="50" r="36" fill="none" stroke="#111" stroke-width="3"/><text x="50" y="47" text-anchor="middle" font-size="26" font-weight="800" fill="#111" font-family="Archivo,sans-serif">7</text><text x="50" y="66" text-anchor="middle" font-size="12" font-weight="800" fill="#111" font-family="Archivo,sans-serif">DIAS</text></svg>
+<div><h2 style="font-size:28px;margin-bottom:.3em">Garantia de 7 dias</h2>Pediu o reembolso dentro de 7 dias pela própria {plat}, recebe o valor de volta, sem precisar explicar o motivo.</div></div>
+</div></section>
+<section class="faq"><div class="wrap" style="max-width:820px"><h2>Perguntas frequentes</h2>{faq}</div></section>
+<section class="end"><div class="wrap"><h2>{e(c['fim'])}</h2><a class="btn" href="{e(link)}_fim">Garantir minha vaga</a></div></section>
+'''
+    rels = ''.join(card_rel(s, c['slug']) for s in c.get('rel', []))
+    rel = ('<section class="rel"><div class="wrap"><h2 style="font-size:clamp(24px,3.5vw,34px)">Quem se interessa por isto também viu</h2>'
+           f'<div class="rg">{rels}</div></div></section>') if rels else ''
+    t = tail_t.replace('{{PRODUTOR}}', e(c['produtor'])).replace('{{PLAT}}', plat).replace('{{SLUG}}', c['slug']).replace('{{VAL}}', str(c['valor']))
+    os.makedirs(os.path.join(RAIZ, c['slug']), exist_ok=True)
+    open(os.path.join(RAIZ, c['slug'], 'index.html'), 'w', encoding='utf-8').write(h + corpo + rel + t)
+
+
+def vitrine():
+    p = os.path.join(RAIZ, 'index.html')
+    s = open(p, encoding='utf-8').read()
+    itens = []
+    for c in cursos:
+        it = {"s": c['slug'], "c": c['cat'], "t": c['titulo'], "pr": c['preco'], "in": c['parcela'], "col": c['cor'],
+              "k": c.get('busca', ''), "img": c.get('img', '')}
+        itens.append(it)
+    novo = 'const P=' + json.dumps(itens, ensure_ascii=False) + ';'
+    s = re.sub(r'const P=\[.*?\n\];|const P=\[.*?\];', lambda m: novo, s, count=1, flags=re.S)
+    open(p, 'w', encoding='utf-8').write(s)
+
+
+def sitemap():
+    hoje = datetime.date.today().isoformat()
+    urls = [''] + [c['slug'] + '/' for c in cursos] + ['privacidade/']
+    xml = ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
+           ''.join(f'<url><loc>{SITE}{u}</loc><lastmod>{hoje}</lastmod></url>\n' for u in urls) + '</urlset>\n')
+    open(os.path.join(RAIZ, 'sitemap.xml'), 'w').write(xml)
+
+
+if __name__ == '__main__':
+    n = 0
+    for c in cursos:
+        if not c.get('manual'):
+            pagina(c); n += 1
+    vitrine(); sitemap()
+    print(f'{n} páginas geradas, vitrine com {len(cursos)} cursos')

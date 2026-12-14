@@ -1,0 +1,313 @@
+[
+ {
+  "slug": "ar-condicionado",
+  "manual": true,
+  "cat": "Mecânica",
+  "titulo": "Ar-condicionado Automotivo e Agrícola",
+  "preco": "R$ 697",
+  "parcela": "à vista até 30/12 · ou 12x de R$ 72,09",
+  "cor": "#13232e",
+  "busca": "ar condicionado automotivo agricola caminhao mecanico oficina refrigeracao ar nao gela",
+  "img": "img/ar-condicionado.svg"
+ },
+ {
+  "slug": "curso-injecao-eletronica-moto",
+  "manual": true,
+  "cat": "Mecânica",
+  "titulo": "Injeção Eletrônica de Motos Honda e Yamaha",
+  "preco": "12x de R$ 62,05",
+  "parcela": "ou R$ 600 à vista",
+  "cor": "#1c1a1d",
+  "busca": "injecao eletronica moto motocicleta honda yamaha mecanico oficina scanner sensor luz fi falhando",
+  "img": "img/curso-injecao-eletronica-moto.svg"
+ },
+ {
+  "slug": "mecanica-industrial",
+  "manual": true,
+  "cat": "Indústria",
+  "titulo": "Curso Completo de Mecânica Industrial",
+  "preco": "12x de R$ 82,74",
+  "parcela": "ou R$ 800 à vista",
+  "cor": "#2a2f35",
+  "busca": "mecanica industrial manutencao maquinas fabrica eletricista operador",
+  "img": "img/mecanica-industrial.svg"
+ },
+ {
+  "slug": "unhas",
+  "manual": true,
+  "cat": "Beleza",
+  "titulo": "Alongamento de Unhas: Fibra de Vidro e Gel",
+  "preco": "R$ 49",
+  "parcela": "valor de referência",
+  "cor": "#3b1d2c",
+  "busca": "unhas alongamento gel fibra manicure beleza salao",
+  "img": "img/unhas.svg"
+ },
+ {
+  "slug": "curso-conserto-de-celular",
+  "cat": "Tecnologia",
+  "plat": "Hotmart",
+  "produtor": "o produtor do Curso Manutenção de Celulares 5.0",
+  "titulo": "Curso Completo de Manutenção e Conserto de Celular",
+  "preco": "12x de R$ 20,37",
+  "parcela": "ou R$ 197 à vista",
+  "valor": 197,
+  "seo_titulo": "Curso de Conserto de Celular do Zero com Certificado | Afil",
+  "seo_desc": "Cansado de viver apertado e sem uma profissão? Aprenda a consertar celular do zero: troca de tela, conectores e placa. Mais de 230 videoaulas, 4 certificados e acesso vitalício.",
+  "h1": "Cansado de viver apertado e <span>sem uma profissão</span>?",
+  "lead": "Todo mundo tem celular e todo celular um dia quebra. Aprenda manutenção de celular do zero, com aulas passo a passo, e comece a atender mesmo sem experiência.",
+  "cta": "Quero aprender a consertar celular",
+  "link": "https://go.hotmart.com/S51310608W",
+  "img": "https://d15k2d11r6t6rl.cloudfront.net/public/users/Integrators/7ba73aaa-3da9-4cf1-abf2-ccc85dea5875/bee-leadlovers-uid-36149/Curso%20Completo%20de%20Manuten%C3%A7%C3%A3o%20de%20Celular%205.0.png",
+  "dores": [
+   [
+    "Dinheiro curto todo mês",
+    "O salário não fecha a conta e você quer uma renda que dependa das suas mãos."
+   ],
+   [
+    "Sem profissão definida",
+    "Quer aprender um ofício que tem procura em qualquer bairro e cidade."
+   ],
+   [
+    "Medo de começar do zero",
+    "Nunca abriu um celular e precisa de aulas que expliquem o básico antes do avançado."
+   ],
+   [
+    "Quer trabalhar em casa",
+    "Prefere montar uma bancada no próprio espaço em vez de depender de patrão."
+   ]
+  ],
+  "aprende": [
+   [
+    "Serviços que você aprende",
+    [
+     "Consertos simples",
+     "Troca de tela",
+     "Reparo de placa"
+    ]
+   ],
+   [
+    "Material de apoio",
+    [
+     "Apostila",
+     "Checklist de atendimento",
+     "Modelo de ordem de serviço"
+    ]
+   ]
+  ],
+  "inclui": [
+   "Mais de 230 videoaulas passo a passo",
+   "4 certificados de conclusão",
+   "Apostila, checklist e modelo de ordem de serviço",
+   "Acesso vitalício e atualizações",
+   "Acesso pelo celular ou computador",
+   "Garantia de 7 dias pela Hotmart"
+  ],
+  "quem": "O produtor informa mais de 20 anos de experiência em manutenção de celulares e mais de 30 mil alunos.",
+  "faq": [
+   [
+    "Preciso ter experiência?",
+    "Não. O curso foi feito para quem começa do zero."
+   ],
+   [
+    "Tem certificado?",
+    "Sim, o produtor informa 4 certificados de conclusão."
+   ],
+   [
+    "Por quanto tempo tenho acesso?",
+    "O acesso é vitalício."
+   ],
+   [
+    "E se eu não gostar?",
+    "Você tem 7 dias de garantia para pedir o reembolso pela Hotmart."
+   ]
+  ],
+  "fim": "Comece hoje a sua nova profissão",
+  "busca": "conserto de celular manutencao celular troca de tela placa tecnico renda extra profissao",
+  "cor": "#14202b",
+  "ac": "#3ddc97",
+  "ac2": "#2bbf80",
+  "rel": [
+   "curso-pacote-office-completo",
+   "curso-excel-power-bi"
+  ]
+ },
+ {
+  "slug": "curso-pacote-office-completo",
+  "cat": "Carreira",
+  "plat": "Hotmart",
+  "produtor": "Expertt Cursos",
+  "titulo": "Formação Pacote Office com Certificado",
+  "preco": "12x de R$ 20,37",
+  "parcela": "ou R$ 197 à vista",
+  "valor": 197,
+  "seo_titulo": "Curso de Pacote Office Completo com Certificado | Afil",
+  "seo_desc": "Vaga pedindo Excel e Word e você trava na hora? Curso de Pacote Office completo, 90 horas com certificado e acesso vitalício. 12x de R$ 20,37.",
+  "h1": "A vaga pede Excel e Word e você <span>trava na hora</span>?",
+  "lead": "Quase toda vaga de escritório pede Pacote Office. Aprenda do básico ao avançado, no seu ritmo, e coloque o certificado no currículo.",
+  "cta": "Quero dominar o Pacote Office",
+  "link": "https://go.hotmart.com/B90067358R?ap=4d62",
+  "img": "https://static-media.hotmart.com/OzkinPvE3xlu3EiI6uyLlHuCt9Q=/filters:quality(100):format(webp)/klickart-prod/uploads/media/file/9870920/group_1707487849.png",
+  "dores": [
+   [
+    "Currículo sem Office",
+    "As vagas pedem Excel, Word e PowerPoint e você não tem como comprovar."
+   ],
+   [
+    "Trava no computador",
+    "Leva horas para fazer uma planilha ou um documento que deveria sair rápido."
+   ],
+   [
+    "Medo da entrevista",
+    "Teme o teste prático de informática no processo seletivo."
+   ],
+   [
+    "Parado no mesmo cargo",
+    "Quer crescer no trabalho e sabe que o computador faz falta."
+   ]
+  ],
+  "aprende": [
+   [
+    "Módulos de Excel",
+    [
+     "Introdução e apresentação do Excel",
+     "Área de trabalho e funcionalidades",
+     "Planilhas, tabelas e atalhos"
+    ]
+   ],
+   [
+    "Continuação",
+    [
+     "Validações e formatação condicional",
+     "Gráficos",
+     "Funções",
+     "E os demais módulos da formação"
+    ]
+   ]
+  ],
+  "inclui": [
+   "90 horas de carga horária",
+   "Certificado de conclusão",
+   "Acesso vitalício",
+   "Aulas no seu ritmo, pelo computador",
+   "Garantia de 7 dias pela Hotmart"
+  ],
+  "quem": "Curso da Expertt Cursos, com módulos do básico ao avançado.",
+  "faq": [
+   [
+    "Serve para iniciantes?",
+    "Sim, começa pela introdução e apresentação de cada programa."
+   ],
+   [
+    "Tem certificado?",
+    "Sim, certificado de conclusão de 90 horas."
+   ],
+   [
+    "Por quanto tempo tenho acesso?",
+    "O acesso é vitalício."
+   ],
+   [
+    "E se eu não gostar?",
+    "Você tem 7 dias de garantia para pedir o reembolso pela Hotmart."
+   ]
+  ],
+  "fim": "Coloque o Pacote Office no seu currículo",
+  "busca": "pacote office excel word powerpoint informatica curriculo emprego escritorio certificado",
+  "cor": "#1d2433",
+  "ac": "#ffb224",
+  "ac2": "#e69c10",
+  "rel": [
+   "curso-excel-power-bi",
+   "curso-conserto-de-celular"
+  ]
+ },
+ {
+  "slug": "curso-excel-power-bi",
+  "cat": "Carreira",
+  "plat": "Hotmart",
+  "produtor": "Expertt Cursos",
+  "titulo": "Excel e Power BI na Prática",
+  "preco": "12x de R$ 20,37",
+  "parcela": "ou R$ 197 à vista",
+  "valor": 197,
+  "seo_titulo": "Curso de Excel e Power BI com Certificado | Afil",
+  "seo_desc": "Perde horas em planilha e o chefe quer o relatório para ontem? Aprenda Excel e Power BI na prática, 60 horas com certificado e acesso vitalício. 12x de R$ 20,37.",
+  "h1": "Perde horas em planilha e o chefe quer o relatório <span>para ontem</span>?",
+  "lead": "Aprenda a montar planilhas, fórmulas e painéis no Excel e no Power BI e entregue em minutos o que hoje leva a tarde inteira.",
+  "cta": "Quero dominar Excel e Power BI",
+  "link": "https://go.hotmart.com/S92302552X?ap=2867",
+  "img": "https://static-media.hotmart.com/Z5BXMbJII00QnIDBmUsMGHPUkd0=/filters:quality(100):format(webp)/klickart-prod/uploads/media/file/9871010/group_1707487848.png",
+  "dores": [
+   [
+    "Planilha que não fecha",
+    "Fórmula dá erro e você não sabe onde está o problema."
+   ],
+   [
+    "Relatório manual",
+    "Copia e cola números toda semana em vez de deixar a planilha trabalhar."
+   ],
+   [
+    "Vaga pede Power BI",
+    "As melhores vagas de escritório pedem análise de dados e painéis."
+   ],
+   [
+    "Sem destaque no trabalho",
+    "Quer ser a pessoa que resolve os números da equipe."
+   ]
+  ],
+  "aprende": [
+   [
+    "Primeiros módulos",
+    [
+     "Introdução e apresentação do Excel",
+     "Área de trabalho e funcionalidades",
+     "Planilhas, tabelas e atalhos"
+    ]
+   ],
+   [
+    "Na sequência",
+    [
+     "Validações e formatação condicional",
+     "Gráficos",
+     "Funções",
+     "E os módulos de Power BI"
+    ]
+   ]
+  ],
+  "inclui": [
+   "60 horas de carga horária",
+   "Certificado de conclusão",
+   "Acesso vitalício",
+   "Aulas práticas no seu ritmo",
+   "Garantia de 7 dias pela Hotmart"
+  ],
+  "quem": "Curso da Expertt Cursos, do Excel básico até painéis no Power BI.",
+  "faq": [
+   [
+    "Preciso saber Excel antes?",
+    "Não, o curso começa pela introdução ao Excel."
+   ],
+   [
+    "Tem certificado?",
+    "Sim, certificado de conclusão de 60 horas."
+   ],
+   [
+    "Por quanto tempo tenho acesso?",
+    "O acesso é vitalício."
+   ],
+   [
+    "E se eu não gostar?",
+    "Você tem 7 dias de garantia para pedir o reembolso pela Hotmart."
+   ]
+  ],
+  "fim": "Pare de perder horas com planilha",
+  "busca": "excel power bi planilha dashboard relatorio dados escritorio emprego certificado",
+  "cor": "#13261c",
+  "ac": "#4ade80",
+  "ac2": "#22c55e",
+  "rel": [
+   "curso-pacote-office-completo",
+   "curso-conserto-de-celular"
+  ]
+ }
+]
