@@ -808,5 +808,316 @@
   "alt_hero": "Peça de resina epóxi cheia de bolhas numa mesa de artesanato",
   "alt_foto2": "Artesão segurando uma mesa de resina epóxi azul com madeira",
   "legenda": "Peças de resina epóxi para vender ou decorar, aprendendo o processo certo."
+ },
+ {
+  "slug": "curso-de-automaquiagem",
+  "cat": "Beleza",
+  "plat": "Kiwify",
+  "produtor": "Samara Duarte",
+  "titulo": "Curso de AutoMaquiagem – Samara Duarte",
+  "preco": "12x de R$ 15,20",
+  "parcela": "ou R$ 147 à vista",
+  "valor": 147,
+  "seo_titulo": "Curso de Automaquiagem Online: Maquiagem que Dura o Dia Todo | Afil",
+  "seo_desc": "Sua maquiagem derrete e a pele fica oleosa depois de poucas horas? Aprenda automaquiagem com a Samara Duarte: preparação de pele resistente, contorno, olhos e pincéis.",
+  "h1": "Sua maquiagem <span>não dura</span> e a pele fica oleosa em poucas horas?",
+  "lead": "Aprenda a fazer em você mesma uma maquiagem com acabamento profissional, com pele preparada para durar e técnicas usadas no dia a dia da maquiadora Samara Duarte.",
+  "cta": "Quero aprender automaquiagem",
+  "link": "https://pay.kiwify.com.br/2Tqyr5C?afid=bbrtYYhZ",
+  "img": "https://static-media.hotmart.com/Bdggl2r3To1d_BtheuoxkBd79uY=/filters:quality(100):format(webp)/klickart-prod/uploads/media/file/9072347/design_sem_nome_(63).png",
+  "dores": [
+   [
+    "Maquiagem que derrete",
+    "Depois de algumas horas a base some e a pele brilha."
+   ],
+   [
+    "Insegurança no espelho",
+    "Não sabe onde aplicar contorno e blush para valorizar o rosto."
+   ],
+   [
+    "Produtos parados",
+    "Comprou pincéis e maquiagens e não sabe usar direito."
+   ],
+   [
+    "Gasto com maquiadora",
+    "Paga caro toda vez que tem um evento."
+   ]
+  ],
+  "aprende": [
+   [
+    "Pele",
+    [
+     "Preparação e técnicas de pele resistente",
+     "Colorimetria básica",
+     "Aplicação de base"
+    ]
+   ],
+   [
+    "Acabamento",
+    [
+     "Contorno e blush",
+     "Olhos, sobrancelhas e delineado",
+     "Cílios postiços",
+     "Guia de pincéis e esponjas"
+    ]
+   ]
+  ],
+  "inclui": [
+   "Acesso pela plataforma da Kiwify, no celular ou computador",
+   "Pagamento seguro pela Kiwify",
+   "Garantia de 7 dias pela Kiwify"
+  ],
+  "quem": "Curso da maquiadora Samara Duarte, com as técnicas que ela usa no dia a dia.",
+  "faq": [
+   [
+    "Serve para iniciantes?",
+    "Sim, o curso começa pela preparação de pele e pelos conceitos básicos."
+   ],
+   [
+    "Como recebo o acesso?",
+    "No Pix e no cartão, o acesso chega no e-mail da compra logo após o pagamento."
+   ],
+   [
+    "E se eu não gostar?",
+    "Você tem 7 dias de garantia para pedir o reembolso pela Kiwify."
+   ]
+  ],
+  "fim": "Faça uma maquiagem que dura o dia inteiro",
+  "busca": "automaquiagem maquiagem curso de maquiagem pele oleosa contorno delineado iniciante",
+  "cor": "#3b1d2c",
+  "ac": "#ff8fb3",
+  "ac2": "#f06d97",
+  "rel": [
+   "curso-de-manicure-e-pedicure",
+   "unhas"
+  ]
+ },
+ {
+  "slug": "curso-manutencao-maquina-de-costura",
+  "cat": "Mecânica",
+  "plat": "Kiwify",
+  "produtor": "Rodrigo Godoy (Universo da Costura)",
+  "titulo": "Manutenção de Máquina de Costura – Pacote Completo",
+  "preco": "12x de R$ 30,72",
+  "parcela": "ou R$ 297 à vista",
+  "valor": 297,
+  "seo_titulo": "Curso de Manutenção de Máquina de Costura: Doméstica e Industrial | Afil",
+  "seo_desc": "Máquina de costura pulando ponto, embolando linha ou parada? Aprenda manutenção e regulagem de máquinas domésticas, industriais, eletrônicas e motores, com certificado e acesso vitalício.",
+  "h1": "Máquina de costura <span>pulando ponto</span> ou embolando linha?",
+  "lead": "Aprenda a fazer manutenção e regulagem de máquinas de costura e transforme isso em serviço: comece pela doméstica e avance para industriais, eletrônicas e motores.",
+  "cta": "Quero aprender a consertar máquinas",
+  "link": "https://pay.kiwify.com.br/VNBYn3O?afid=Q1D0npdu",
+  "img": "https://img.youtube.com/vi/a338YZHO3sQ/maxresdefault.jpg",
+  "dores": [
+   [
+    "Conserto caro e demorado",
+    "Toda vez que a máquina para, fica dias na assistência."
+   ],
+   [
+    "Ponto falhando",
+    "A linha embola, quebra ou o ponto sai frouxo e você não sabe regular."
+   ],
+   [
+    "Ateliê parado",
+    "Máquina parada é encomenda atrasada."
+   ],
+   [
+    "Quer uma profissão",
+    "Técnico de máquina de costura atende confecções, ateliês e costureiras da região."
+   ]
+  ],
+  "aprende": [
+   [
+    "Máquinas",
+    [
+     "Máquina doméstica",
+     "Máquinas industriais",
+     "Máquinas eletrônicas",
+     "Motores"
+    ]
+   ],
+   [
+    "Na prática",
+    [
+     "Manutenção",
+     "Regulagens",
+     "Grupo de alunos para tirar dúvidas"
+    ]
+   ]
+  ],
+  "inclui": [
+   "Certificado",
+   "Acesso vitalício",
+   "Grupo exclusivo de alunos",
+   "Acesso pela plataforma da Kiwify, no celular ou computador",
+   "Pagamento seguro pela Kiwify",
+   "Garantia de 7 dias pela Kiwify"
+  ],
+  "quem": "Curso do Rodrigo Godoy, do Universo da Costura.",
+  "faq": [
+   [
+    "Preciso ter experiência?",
+    "Não. Você pode começar pela máquina doméstica e avançar para as industriais."
+   ],
+   [
+    "Como recebo o acesso?",
+    "No Pix e no cartão, o acesso chega no e-mail da compra logo após o pagamento."
+   ],
+   [
+    "E se eu não gostar?",
+    "Você tem 7 dias de garantia para pedir o reembolso pela Kiwify."
+   ]
+  ],
+  "fim": "Pare de depender da assistência técnica",
+  "busca": "manutencao maquina de costura conserto maquina de costura industrial domestica tecnico regulagem",
+  "cor": "#14202b",
+  "ac": "#38bdf8",
+  "ac2": "#0ea5e9",
+  "rel": [
+   "curso-de-costura-do-zero",
+   "curso-conserto-de-celular"
+  ]
+ },
+ {
+  "slug": "curso-de-costura-do-zero",
+  "cat": "Artesanato",
+  "plat": "Kiwify",
+  "produtor": "Terezinha Vieira",
+  "titulo": "Costura Direto ao Ponto: do Zero ao Profissional",
+  "preco": "R$ 97",
+  "parcela": "ou 3x de R$ 34,62",
+  "valor": 97,
+  "seo_titulo": "Curso de Costura do Zero ao Profissional Online | Afil",
+  "seo_desc": "Quer aprender a costurar e não sabe nem passar a linha na máquina? Curso completo de costura da professora Terezinha Vieira, com mais de 120 aulas e acesso vitalício.",
+  "h1": "Quer costurar mas <span>não sabe nem por onde começar</span>?",
+  "lead": "Aprenda costura do zero ao profissional com a professora Terezinha Vieira, em mais de 120 aulas, para fazer suas peças, consertar roupas ou ganhar dinheiro costurando.",
+  "cta": "Quero aprender a costurar",
+  "link": "https://pay.kiwify.com.br/KQejO6y?afid=gMizYysZ",
+  "img": "https://terezinhavieira.com/_assets/media/0336562892d35197ba72d0d4da398490.png",
+  "dores": [
+   [
+    "Máquina parada em casa",
+    "Comprou a máquina e ela está pegando poeira."
+   ],
+   [
+    "Pagando costureira",
+    "Gasta toda vez que precisa de um ajuste ou barra."
+   ],
+   [
+    "Medo de errar",
+    "Acha que costura é difícil demais para aprender sozinha."
+   ],
+   [
+    "Renda extra",
+    "Quer costurar para fora e ganhar dinheiro em casa."
+   ]
+  ],
+  "aprende": [
+   [
+    "Curso completo",
+    [
+     "Mais de 120 aulas",
+     "Do zero ao profissional"
+    ]
+   ]
+  ],
+  "inclui": [
+   "Mais de 120 aulas",
+   "Acesso vitalício",
+   "Acesso pela plataforma da Kiwify, no celular ou computador",
+   "Pagamento seguro pela Kiwify",
+   "Garantia de 7 dias pela Kiwify"
+  ],
+  "quem": "Curso da professora Terezinha Vieira.",
+  "faq": [
+   [
+    "Serve para quem nunca costurou?",
+    "Sim, o curso é para quem quer aprender a costurar do zero."
+   ],
+   [
+    "Como recebo o acesso?",
+    "No Pix e no cartão, o acesso chega no e-mail da compra logo após o pagamento."
+   ],
+   [
+    "E se eu não gostar?",
+    "Você tem 7 dias de garantia para pedir o reembolso pela Kiwify."
+   ]
+  ],
+  "fim": "Tire a máquina de costura da caixa",
+  "busca": "curso de costura costura iniciante aprender a costurar maquina de costura renda extra ajuste de roupa",
+  "cor": "#2a1d14",
+  "ac": "#f5a524",
+  "ac2": "#d98d10",
+  "rel": [
+   "curso-manutencao-maquina-de-costura",
+   "curso-de-resina-epoxi"
+  ]
+ },
+ {
+  "slug": "curso-confeitaria-pet-petiscos-para-caes",
+  "cat": "Renda extra",
+  "plat": "Kiwify",
+  "produtor": "Karol Holanda",
+  "titulo": "Confeitaria Pet Lucrativa – Método Pet Chef AUcademy",
+  "preco": "12x de R$ 30,72",
+  "parcela": "ou R$ 297 à vista",
+  "valor": 297,
+  "seo_titulo": "Curso de Confeitaria Pet: Bolos e Petiscos para Cães | Afil",
+  "seo_desc": "Quer uma renda extra no mercado pet e não sabe por onde começar? Conheça o Método Pet Chef AUcademy de confeitaria pet, da Karol Holanda, com garantia de 7 dias.",
+  "h1": "Quer uma renda extra no <span>mercado pet</span> e não sabe por onde começar?",
+  "lead": "Conheça o Método Pet Chef AUcademy, da Karol Holanda, e aprenda confeitaria pet para vender bolos e petiscos para cães.",
+  "cta": "Quero conhecer o método",
+  "link": "https://pay.kiwify.com.br/mdbHCZv?afid=NeF6h0HF",
+  "dores": [
+   [
+    "Renda curta",
+    "Precisa de um dinheiro a mais sem largar tudo."
+   ],
+   [
+    "Ama pets",
+    "Quer trabalhar com algo de que gosta."
+   ],
+   [
+    "Mercado novo",
+    "Tutores procuram bolos e petiscos para aniversário de pet."
+   ],
+   [
+    "Sem saber por onde começar",
+    "Precisa de um método com passo a passo."
+   ]
+  ],
+  "aprende": [
+   [
+    "Método",
+    [
+     "Confeitaria pet",
+     "Método Pet Chef AUcademy"
+    ]
+   ]
+  ],
+  "inclui": [
+   "Acesso pela plataforma da Kiwify, no celular ou computador",
+   "Pagamento seguro pela Kiwify",
+   "Garantia de 7 dias pela Kiwify"
+  ],
+  "quem": "Curso da Karol Holanda.",
+  "faq": [
+   [
+    "Como recebo o acesso?",
+    "No Pix e no cartão, o acesso chega no e-mail da compra logo após o pagamento."
+   ],
+   [
+    "E se eu não gostar?",
+    "Você tem 7 dias de garantia para pedir o reembolso pela Kiwify."
+   ]
+  ],
+  "fim": "Comece na confeitaria pet",
+  "busca": "confeitaria pet bolo para cachorro petiscos para caes renda extra pet",
+  "cor": "#3a1630",
+  "ac": "#f472b6",
+  "ac2": "#ec4899",
+  "rel": [
+   "curso-de-costura-do-zero"
+  ]
  }
 ]
