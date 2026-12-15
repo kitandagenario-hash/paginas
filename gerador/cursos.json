@@ -1224,6 +1224,10 @@
   "quem": "Curso do Aurélio Canadá, profissional de drywall no Canadá.",
   "faq": [
    [
+    "Dá para aprender drywall do zero e instalar você mesmo?",
+    "O curso começa pelas ferramentas e pelos materiais e segue para as técnicas de instalação, para quem nunca instalou."
+   ],
+   [
     "Preciso ter experiência?",
     "Não. O curso começa pelas ferramentas e pelos materiais."
    ],
@@ -1246,7 +1250,7 @@
    "curso-ar-condicionado-automotivo"
   ],
   "h2_dor": "Sem experiência e querendo uma profissão na obra?",
-  "seo_texto": "Se você procura como trabalhar com drywall, como instalar forro e divisória de gesso acartonado ou uma profissão para trabalhar no exterior, o curso vai das ferramentas às técnicas de instalação.",
+  "seo_texto": "Se você procura como aprender drywall e instalar você mesmo, como fazer parede, forro e divisória de gesso acartonado ou uma profissão para trabalhar no exterior, o curso vai das ferramentas às técnicas de instalação.",
   "hero": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/caxULmNgMGhq7NDngh79/image_1797254953070_2d79ff79_1797254953325_9d7545a6.png",
   "foto2": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/caxULmNgMGhq7NDngh79/image_1797255109174_7736158f_1797255109485_58d9f086.png",
   "img": "https://cdn.openart.ai/openart/thumbnail/production/2026-12/create-image/caxULmNgMGhq7NDngh79/image_1797255109174_7736158f_1797255109664_e834bb14.webp",
@@ -2122,6 +2126,14 @@
   "quem": "Curso da Rafaela Mendes, graduada em Engenharia Elétrica pela PUC Minas, segundo a página do curso.",
   "faq": [
    [
+    "Este curso é o NR 10?",
+    "Não. É um curso livre de eletricista baseado na norma NBR 5410; o NR 10 é um treinamento de segurança separado."
+   ],
+   [
+    "Quanto custa o curso de eletricista?",
+    "12x de R$ 23,78 ou R$ 229,95 à vista, com pagamento pela Hotmart."
+   ],
+   [
     "Tem certificado?",
     "Sim, o produtor informa certificado de 80h ao final do curso."
    ],
@@ -2142,7 +2154,9 @@
   "rel": [
    "curso-de-eletricista-residencial",
    "curso-instalador-solar-e-eletricista"
-  ]
+  ],
+  "h2_dor": "Disjuntor desarmando, tomada falhando e você sem saber resolver?",
+  "seo_texto": "Se você procura como aprender elétrica do zero, como ser eletricista ou como resolver problemas de instalação elétrica residencial com segurança, o curso ensina montagem e manutenção com base na NBR 5410."
  },
  {
   "slug": "curso-ar-condicionado-split",
@@ -2299,6 +2313,10 @@
   "quem": "Curso da Tesla Treinamentos.",
   "faq": [
    [
+    "Dá para aprender AutoCAD sozinho, do zero?",
+    "O curso vai do básico ao avançado com aulas gravadas, e o produtor informa suporte com engenheiros pelo WhatsApp."
+   ],
+   [
     "Tem certificado?",
     "Sim, o produtor informa certificado de 60h de curso livre."
    ],
@@ -2323,7 +2341,9 @@
   "rel": [
    "curso-pacote-office-completo",
    "curso-excel-power-bi"
-  ]
+  ],
+  "h2_dor": "Não sabe usar AutoCAD e está perdendo vaga por isso?",
+  "seo_texto": "Se você procura como aprender AutoCAD do zero, como desenhar planta baixa no computador ou um curso de AutoCAD online com certificado, as aulas vão do básico ao avançado, no seu ritmo."
  },
  {
   "slug": "receitas-de-salgados-para-vender",
