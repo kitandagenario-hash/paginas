@@ -62,3 +62,9 @@
 - Candidatos vistos, sem pedido de afiliação (aprovação automática não confirmada): Curso de Pintura Residencial Profissional (qBGbrekm, oferta R$97, comissão R$67,90), Curso de Micro Pintura automotiva (XHBPF2Or, ofertas de R$17 a R$147, 75%), Aprenda Funilaria – O Solda Man (F9oPZCHX, R$247,90, só 10%).
 - Continuam pendentes do produtor: Bella Brow, Inglês sem Escala, Desprogressiva Fácil, Marcenaria 4.0, La Liberté, Domine a Fotografia, Manutenções em Roçadeiras e Motosserras. Clube da Artesã: bloqueado.
 - Molde tem a tag de conversão do Google Ads (AW-996847413), mas cerca de 30 páginas publicadas antes dela ainda estão sem a tag no ar; basta gerar e subir todas as pastas.
+
+## SEO e artigos (16/12, Genario deixou o SEO do afillink com o Claude)
+- Artigos (dicas): gerador/artigos.json -> páginas na raiz (/<slug>/) e a lista /dicas/, montados pelo gerar.py (chama artigos.py no fim). Cada artigo responde uma busca real pela DOR do leitor, sem promessa de ganho, e oferece o produto ligado ("produto" e, se quiser, "produtos_extra"). O botão da oferta vai para a página do produto e usa a classe "oft" (nunca "btn", que conta como clique de compra nos anúncios).
+- Produto com artigo ganha o bloco "Leia também" (inclusive páginas manuais, entre <!--dicas--> e <!--/dicas-->). A home lista os artigos no bloco "Dicas e tutoriais". O sitemap inclui /dicas/ e os artigos.
+- Limites: seo_titulo até 62 caracteres, seo_desc até 158 (o artigos.py para se passar). Ebooks (slug ebook-*) saem com dados de Produto; cursos com dados de Curso; todas as páginas com breadcrumb.
+- Ícone da aba: favicon.ico, favicon.svg, apple-touch-icon.png e icon-192/512.png na raiz; os moldes já têm as tags. Página manual nova: copiar as 3 tags <link rel="icon"...> do molde_head.html.

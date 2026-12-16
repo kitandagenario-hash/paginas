@@ -14,6 +14,31 @@ tail_t = open(os.path.join(G, 'molde_tail.html'), encoding='utf-8').read()
 e = lambda s: html.escape(str(s), quote=True)
 abs_img = lambda u: u if (not u or u.startswith('http')) else SITE + u
 rel_img = lambda u: u if (not u or u.startswith('http')) else '../' + u
+AP = os.path.join(G, 'artigos.json')
+artigos = json.load(open(AP, encoding='utf-8')) if os.path.exists(AP) else []
+eh_ebook = lambda c: c.get('tipo') == 'ebook' or c['slug'].startswith('ebook-')
+
+
+def migalha(nome, url):
+    """BreadcrumbList (Início > página) para o Google mostrar o caminho no resultado."""
+    ld = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Afil", "item": SITE},
+        {"@type": "ListItem", "position": 2, "name": nome, "item": url}]}
+    return '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + '</script>'
+
+
+def dicas_de(slug):
+    return [a for a in artigos if slug in ([a['produto']] + a.get('produtos_extra', []))]
+
+
+def bloco_dicas(slug):
+    """Links das páginas de produto para os artigos que falam do mesmo assunto (link interno para SEO)."""
+    ds = dicas_de(slug)
+    if not ds:
+        return ''
+    links = ''.join(f'<a class="rc" href="../{a["slug"]}/"><small>Dica</small><b>{e(a["titulo"])}</b><span>Ler o artigo</span></a>' for a in ds)
+    return ('<section class="rel"><div class="wrap"><h2 style="font-size:clamp(24px,3.5vw,34px)">Leia também</h2>'
+            f'<div class="rg">{links}</div></div></section>')
 
 
 def card_rel(slug, origem):
@@ -27,14 +52,21 @@ def card_rel(slug, origem):
 def pagina(c):
     url = SITE + c['slug'] + '/'
     link = c['link'] + ('&' if '?' in c['link'] else '?') + 'src=' + c['slug'][:20]
-    ld = {"@context": "https://schema.org", "@type": "Course", "name": c['titulo'], "description": c['seo_desc'],
-          "inLanguage": "pt-BR", "provider": {"@type": "Organization", "name": c['produtor']},
-          "image": ([x for x in (c.get('hero'), c.get('foto2')) if x] or abs_img(c.get('img', ''))),
-          "offers": {"@type": "Offer", "price": f"{c['valor']:.2f}", "priceCurrency": "BRL", "url": url, "category": "Paid"}}
+    imgs = ([x for x in (c.get('hero'), c.get('foto2')) if x] or abs_img(c.get('img', '')))
+    if eh_ebook(c):
+        # ebook próprio: Product (dados de produto para a busca do Google)
+        ld = {"@context": "https://schema.org", "@type": "Product", "name": c['titulo'], "description": c['seo_desc'],
+              "image": imgs, "brand": {"@type": "Brand", "name": "Afil"}, "category": "Ebook",
+              "offers": {"@type": "Offer", "price": f"{c['valor']:.2f}", "priceCurrency": "BRL", "url": url,
+                         "availability": "https://schema.org/InStock", "itemCondition": "https://schema.org/NewCondition"}}
+    else:
+        ld = {"@context": "https://schema.org", "@type": "Course", "name": c['titulo'], "description": c['seo_desc'],
+              "inLanguage": "pt-BR", "provider": {"@type": "Organization", "name": c['produtor']}, "image": imgs,
+              "offers": {"@type": "Offer", "price": f"{c['valor']:.2f}", "priceCurrency": "BRL", "url": url, "category": "Paid"}}
     fq = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in c['faq']]}
     h = (head_t.replace('{{TITLE}}', e(c['seo_titulo'])).replace('{{DESC}}', e(c['seo_desc']))
          .replace('{{URL}}', url).replace('{{OGT}}', e(c['titulo'])).replace('{{IMG}}', e(c.get('hero') or abs_img(c.get('img', ''))))
-         .replace('{{LD}}', '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + '</script>' + ('<script type="application/ld+json">' + json.dumps(fq, ensure_ascii=False) + '</script>' if c.get('faq') else ''))
+         .replace('{{LD}}', '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + '</script>' + ('<script type="application/ld+json">' + json.dumps(fq, ensure_ascii=False) + '</script>' if c.get('faq') else '') + migalha(c['titulo'], url))
          .replace('{{DARK}}', c['cor']).replace('{{AC}}', c['ac']).replace('{{AC2}}', c['ac2']))
     if c.get('hero'):
         img = f'<img class="ph" src="{e(c["hero"])}" alt="{e(c.get("alt_hero", c["titulo"]))}" width="1200" height="896" fetchpriority="high" decoding="async">'
@@ -71,11 +103,12 @@ def pagina(c):
 <section class="end"><div class="wrap"><h2>{e(c['fim'])}</h2><a class="btn" href="{e(link)}_fim">Garantir minha vaga</a></div></section>
 '''
     rels = ''.join(card_rel(s, c['slug']) for s in c.get('rel', []))
+    rel_dicas = bloco_dicas(c['slug'])
     rel = ('<section class="rel"><div class="wrap"><h2 style="font-size:clamp(24px,3.5vw,34px)">Quem se interessa por isto também viu</h2>'
            f'<div class="rg">{rels}</div></div></section>') if rels else ''
     t = tail_t.replace('{{PRODUTOR}}', e(c['produtor'])).replace('{{PLAT}}', plat).replace('{{SLUG}}', c['slug']).replace('{{VAL}}', str(c['valor']))
     os.makedirs(os.path.join(RAIZ, c['slug']), exist_ok=True)
-    open(os.path.join(RAIZ, c['slug'], 'index.html'), 'w', encoding='utf-8').write(h + corpo + rel + t)
+    open(os.path.join(RAIZ, c['slug'], 'index.html'), 'w', encoding='utf-8').write(h + corpo + rel + rel_dicas + t)
 
 
 HOME_FOTO = 'https://cdn.openart.ai/openart-ai/production/2026-12/create-image/caxULmNgMGhq7NDngh79/image_1797217908542_06284795_1797217908778_96d6a103.png'
@@ -137,6 +170,10 @@ def vitrine():
             links = ''.join(f'<a href="{p["slug"]}/">{e(re.sub(r"<[^>]+>", "", p["h1"]))}</a>' for p in prats)
             obj = (f'<section class="obj"><div class="wrap"><h2>Procurando por objetivo?</h2>'
                    f'<p class="sub">Listas de cursos separadas pelo que você quer resolver.</p><div class="og">{links}</div></div></section>')
+    if artigos:
+        links = ''.join(f'<a href="{a["slug"]}/">{e(a["titulo"])}</a>' for a in artigos)
+        obj += (f'<section class="obj"><div class="wrap"><h2>Dicas e tutoriais</h2>'
+                f'<p class="sub">Respostas para o que mais se procura, com o passo a passo. <a href="dicas/">Ver todas as dicas</a></p><div class="og">{links}</div></div></section>')
     h = (molde.replace('{{HERO_IMG}}', HOME_FOTO).replace('{{N_CURSOS}}', str(len(itens))).replace('{{N_AREAS}}', str(len(lista)))
          .replace('{{CATBAR}}', catbar).replace('{{AREAS}}', areas).replace('{{SECOES}}', secs).replace('{{OBJ}}', obj)
          .replace('{{P}}', json.dumps(itens, ensure_ascii=False).replace('</', '<\\/')))
@@ -147,10 +184,29 @@ def sitemap():
     hoje = datetime.date.today().isoformat()
     pp = os.path.join(G, 'prateleiras.json')
     prats = [p['slug'] + '/' for p in json.load(open(pp, encoding='utf-8'))] if os.path.exists(pp) else []
-    urls = [''] + [c['slug'] + '/' for c in cursos] + prats + ['privacidade/']
+    urls = [''] + [c['slug'] + '/' for c in cursos] + prats + (['dicas/'] + [a['slug'] + '/' for a in artigos] if artigos else []) + ['privacidade/']
     xml = ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
            ''.join(f'<url><loc>{SITE}{u}</loc><lastmod>{hoje}</lastmod></url>\n' for u in urls) + '</urlset>\n')
     open(os.path.join(RAIZ, 'sitemap.xml'), 'w').write(xml)
+
+
+def dicas_manuais():
+    """Páginas feitas à mão ("manual": true) também ganham o bloco "Leia também" (entre marcadores, refeito a cada rodada)."""
+    for c in cursos:
+        if not c.get('manual'):
+            continue
+        f = os.path.join(RAIZ, c['slug'], 'index.html')
+        if not os.path.exists(f):
+            continue
+        s_ = open(f, encoding='utf-8').read()
+        s_ = re.sub(r'<!--dicas-->.*?<!--/dicas-->', '', s_, flags=re.S)
+        b = bloco_dicas(c['slug'])
+        if b and '<footer' in s_:
+            i = s_.index('<footer')
+            css = ('<style>.rg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px}.rc{display:flex;flex-direction:column;gap:6px;'
+                   'background:var(--card,#fff);border:1px solid var(--line,#ddd);border-radius:12px;padding:18px;text-decoration:none;color:inherit}.rc b{font-size:19px}.rc span{font-weight:600}</style>')
+            s_ = s_[:i] + '<!--dicas-->' + css + b + '<!--/dicas-->' + s_[i:]
+        open(f, 'w', encoding='utf-8').write(s_)
 
 
 def sem_foto():
@@ -171,4 +227,8 @@ if __name__ == '__main__':
         if not c.get('manual'):
             pagina(c); n += 1
     vitrine(); sitemap()
+    if artigos:
+        import artigos as art_mod
+        art_mod.gerar_todos()
+    dicas_manuais()
     print(f'{n} páginas geradas, vitrine com {len(cursos)} cursos')
