@@ -68,3 +68,13 @@
 - Produto com artigo ganha o bloco "Leia também" (inclusive páginas manuais, entre <!--dicas--> e <!--/dicas-->). A home lista os artigos no bloco "Dicas e tutoriais". O sitemap inclui /dicas/ e os artigos.
 - Limites: seo_titulo até 62 caracteres, seo_desc até 158 (o artigos.py para se passar). Ebooks (slug ebook-*) saem com dados de Produto; cursos com dados de Curso; todas as páginas com breadcrumb.
 - Ícone da aba: favicon.ico, favicon.svg, apple-touch-icon.png e icon-192/512.png na raiz; os moldes já têm as tags. Página manual nova: copiar as 3 tags <link rel="icon"...> do molde_head.html.
+
+## 16/12 tarde – rodada sem curso novo (links testados, 1 página corrigida)
+- Links de compra: os 37 cursos abriram no checkout certo, com a nossa marcação de afiliado. Nenhum quebrado, nenhuma afiliação cancelada.
+- Corrigido: curso-de-ingles-online (Talkers) dizia "pagamento único, sem mensalidade", mas o checkout cobra R$ 297 POR ANO (cartão ou Pix Automático). Ao publicar curso, olhar se o checkout mostra "/ ano" ou "/ mês".
+- Kiwify: 150 produtos checados (mecânica, pintura, solda, motos, confeitaria, excel, inglês, cabelo, concurso etc.) e todos aparecem como "precisa de aprovação do produtor", até os que aprovaram na hora (Monevo, FCA). Não existe filtro de aprovação automática; o que vale é o histórico do produtor. Monevo: todos os cursos já estão na Afil.
+- FCA: restam 2 cursos de barbeiro (xjnvCsyQ, ofertas de R$ 37,90 a R$ 147,90; AZ8resx4, R$ 71,90), sem pedido: a página de vendas (cursobarbeiro.fcacursos.com) está fora do ar e já temos curso de barbeiro.
+- Candidato bom, aprovação manual (depende de ok do Genario para pedir): Curso Completo Calheiro Profissional (XMupazdy, R$ 395, comissão R$ 118,50).
+- Continuam pendentes do produtor: Bella Brow e Inglês sem Escala (vistos como "Pendente"); nenhuma afiliação nova foi ativada.
+- Hotmart: não deu para usar nesta rodada (Browser 1 e 2 deslogados; o computador da rodada com a conexão caindo).
+- Sem a tag do Google Ads (AW-996847413): curso-alongamento-de-unhas, curso-injecao-eletronica-moto e curso-mecanica-industrial. São páginas manuais, o gerar.py não coloca a tag nelas.
