@@ -101,6 +101,106 @@
   ]
  },
  {
+  "slug": "ebook-como-criar-vender-skills-ia",
+  "cat": "Carreira",
+  "plat": "Hotmart",
+  "produtor": "Genario Santos",
+  "titulo": "Ebook Como Criar e Vender Skills de IA: Produto Digital, Serviço de Instalação e Pacote com Curso",
+  "preco": "R$ 19,90",
+  "parcela": "à vista, ou em até 6x no cartão",
+  "valor": 19.9,
+  "seo_titulo": "Como criar e vender skills de IA: guia passo a passo sem programar | Afil",
+  "seo_desc": "Todo mundo fala de skills de IA e você não sabe por onde começar? Aprenda o que é uma skill, como criar a primeira sem programar e três jeitos de vender: produto digital, serviço de instalação e pacote com curso.",
+  "h1": "Você conhece um assunto, mas <span>não sabe transformar em skill</span>?",
+  "lead": "Um guia em português claro para criar a sua primeira skill de IA, sem programar, e escolher como vender: como arquivo digital, como serviço sob medida para negócios ou junto com um curso.",
+  "cta": "Quero aprender a criar skills",
+  "link": "https://pay.hotmart.com/C108996331X",
+  "img": "img/ebook-skills-ia-card.webp",
+  "hero": "https://afillink.com.br/img/ebook-skills-ia-hero.jpg",
+  "foto2": "https://afillink.com.br/img/ebook-skills-ia-paginas.jpg",
+  "alt_hero": "Capa e páginas do ebook Como Criar e Vender Skills de IA",
+  "alt_foto2": "Páginas do ebook com os modelos de venda de skills",
+  "legenda": "Modelos prontos de SKILL.md e de proposta, explicados passo a passo para quem não programa.",
+  "h2_dor": "Vê todo mundo falando de skills e não sabe por onde começar?",
+  "seo_texto": "Se você procura como criar uma skill de IA, o que é um arquivo SKILL.md ou como ganhar dinheiro vendendo skills, este ebook explica o padrão aberto adotado por ferramentas como Claude, ChatGPT e Codex, mostra a criação passo a passo e compara os jeitos de vender, com fontes conferidas em dezembro de 2026.",
+  "dores": [
+   [
+    "Não entende o que é uma skill",
+    "Todo vídeo fala em skills, agentes e SKILL.md, mas ninguém explica em português claro."
+   ],
+   [
+    "Acha que precisa programar",
+    "Você conhece bem a sua profissão, mas trava achando que isso é coisa de programador."
+   ],
+   [
+    "Promessa de dinheiro fácil",
+    "Só encontra vídeo prometendo renda alta sem mostrar onde vender nem como funciona."
+   ],
+   [
+    "Não sabe o que cobrar nem de quem",
+    "Mesmo criando, não sabe se vende o arquivo, o serviço ou um curso."
+   ]
+  ],
+  "aprende": [
+   [
+    "Criar a sua skill",
+    [
+     "O que é uma skill e onde ela funciona",
+     "Sua primeira skill passo a passo",
+     "Modelo pronto de SKILL.md",
+     "Como testar antes de vender",
+     "20 ideias de skills por nicho"
+    ]
+   ],
+   [
+    "Vender com segurança",
+    [
+     "Modelo 1: produto digital",
+     "Modelo 2: criação e instalação para negócios",
+     "Modelo 3: pacote com curso ou ebook",
+     "Divulgar sem gastar com anúncio",
+     "Segurança, ética e plano de 7 dias"
+    ]
+   ]
+  ],
+  "inclui": [
+   "Ebook em PDF com 20 páginas",
+   "Modelo de SKILL.md e de proposta",
+   "20 ideias de skills por nicho",
+   "Comparação de onde vender hoje",
+   "Leitura no celular ou computador",
+   "Garantia de 7 dias pela Hotmart"
+  ],
+  "quem": "Material feito para quem já usa inteligência artificial e conhece bem uma profissão ou um assunto. Conteúdo conferido na documentação oficial e nas plataformas de venda em dezembro de 2026, sem promessa de renda.",
+  "faq": [
+   [
+    "Preciso saber programar?",
+    "Não. Uma skill é uma pasta com arquivos de texto, e o ebook mostra cada passo com um modelo pronto."
+   ],
+   [
+    "Vou ganhar quanto vendendo skills?",
+    "O ebook não promete renda. Ele mostra os caminhos que existem hoje, o que funciona melhor em cada um e os cuidados para começar."
+   ],
+   [
+    "Preciso pagar alguma ferramenta?",
+    "Para usar skills personalizadas no aplicativo Claude é preciso um plano pago. O ebook explica onde cada formato funciona."
+   ],
+   [
+    "E se eu não gostar?",
+    "Você tem 7 dias de garantia para pedir o reembolso pela Hotmart."
+   ]
+  ],
+  "fim": "Comece hoje a sua primeira skill",
+  "busca": "skills de ia como criar skill claude skill.md vender skills ganhar dinheiro com ia agent skills skill chatgpt codex ebook",
+  "cor": "#0f2a3d",
+  "ac": "#ffd166",
+  "ac2": "#f4b942",
+  "rel": [
+   "curso-pacote-office-completo",
+   "curso-excel-power-bi"
+  ]
+ },
+ {
   "slug": "ebook-prompts-foto-ia-anos-80-caricatura",
   "cat": "Carreira",
   "plat": "Hotmart",
