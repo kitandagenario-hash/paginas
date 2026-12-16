@@ -55,3 +55,10 @@
 - Checkout Hotmart de afiliado: pay.hotmart.com/<código>?off=<oferta>&checkoutMode=10&ref=<hotlink> (código/oferta pelo botão "Comprar agora" do Mercado; hotlink em app.hotmart.com/hotlinks/<ID>).
 - Kiwify ainda pendentes (14h): HH6SThEg, XWb2FZtI, EKioZGc5, IUCchahw. No PC de casa a Kiwify logada é dashboard.kiwify.com (sem .br).
 - 14/12 17h: Hotmart ordenado por "Mais quentes" + nota ≥4: publicados receitas-de-salgados-para-vender (ID 783427, R$97) e curso-de-maquiagem-profissional (ID 1397486, R$39,90). Pedido pendente: Kit Festa Lucrativo (ID 1479497, R$997, comissão até R$359). Fora: Flores Realísticas (exige 3 conquistas de vendas). Sobrancelhas Perfeitas (ID 92138, 4,9★ com 3.077 avaliações) deu "você já é afiliado" mas sem hotlink/pixel — revisar.
+
+## 16/12 madrugada – 2 Kiwify publicados (pixel salvo, aprovação na hora)
+- curso-extensao-de-cilios (Escola dos Cílios 3.0, Monevo, KLMXmrH1, checkout R$39,90, comissão R$29,93) e curso-nail-designer-unhas-em-gel (Nail Designer, Monevo, rDTmsDD5, checkout R$39,90, comissão R$29,93). Só orgânico.
+- O marketplace da Kiwify não mostra antes do pedido se a aprovação é automática. Com histórico de aprovar na hora: Monevo (monevobr.com / JS Marketing) e FCA Cursos.
+- Candidatos vistos, sem pedido de afiliação (aprovação automática não confirmada): Curso de Pintura Residencial Profissional (qBGbrekm, oferta R$97, comissão R$67,90), Curso de Micro Pintura automotiva (XHBPF2Or, ofertas de R$17 a R$147, 75%), Aprenda Funilaria – O Solda Man (F9oPZCHX, R$247,90, só 10%).
+- Continuam pendentes do produtor: Bella Brow, Inglês sem Escala, Desprogressiva Fácil, Marcenaria 4.0, La Liberté, Domine a Fotografia, Manutenções em Roçadeiras e Motosserras. Clube da Artesã: bloqueado.
+- Molde tem a tag de conversão do Google Ads (AW-996847413), mas cerca de 30 páginas publicadas antes dela ainda estão sem a tag no ar; basta gerar e subir todas as pastas.
