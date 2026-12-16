@@ -1,5 +1,106 @@
 [
  {
+  "slug": "ebook-morango-cravejado-receitas-virais",
+  "cat": "Renda extra",
+  "plat": "Hotmart",
+  "produtor": "Genario Santos",
+  "titulo": "Ebook Doces que Viralizaram em 2026: Morango Cravejado e Mais",
+  "preco": "R$ 19,90",
+  "parcela": "à vista, ou em até 6x no cartão",
+  "valor": 19.9,
+  "seo_titulo": "Morango cravejado não fica crocante? Receita e como vender | Afil",
+  "seo_desc": "Seu morango cravejado não fica crocante? Ebook com o passo a passo do morango cravejado, bolo chocolatudo super recheado e pão caseiro rápido, os erros que estragam a receita e como calcular o preço para vender.",
+  "h1": "Seu morango cravejado <span>não fica crocante</span>?",
+  "lead": "As receitas mais buscadas do ano num ebook direto ao ponto: morango cravejado, bolo chocolatudo super recheado e pão caseiro rápido, com o ponto certo da calda, os erros que estragam tudo e a conta para vender sem prejuízo.",
+  "cta": "Quero o ebook agora",
+  "link": "https://pay.hotmart.com/S108994971T",
+  "img": "img/ebook-doces-virais-card.webp",
+  "hero": "https://afillink.com.br/img/ebook-doces-virais-hero.jpg",
+  "foto2": "https://afillink.com.br/img/ebook-doces-virais-paginas.jpg",
+  "alt_hero": "Capa e páginas do ebook Doces que Viralizaram em 2026, com a receita do morango cravejado",
+  "alt_foto2": "Páginas do ebook com a receita do bolo chocolatudo super recheado",
+  "legenda": "Medidas caseiras, tempos de geladeira e o passo a passo de cada receita, para fazer em casa e vender.",
+  "h2_dor": "Quer fazer doce que vende, mas a receita não dá certo?",
+  "seo_texto": "Se você procura a receita do morango cravejado que fica crocante, um bolo de chocolate molhadinho e super recheado ou um pão caseiro rápido para fazer em casa e vender, este ebook junta tudo num só lugar, com os erros mais comuns explicados e a conta do preço.",
+  "dores": [
+   [
+    "Calda que gruda nos dentes",
+    "Você faz a calda e ela fica puxa-puxa em vez de quebrar como vidro."
+   ],
+   [
+    "Brigadeiro que não segura",
+    "A massa escorrega do morango e o doce desmonta antes de chegar ao cliente."
+   ],
+   [
+    "Bolo seco por dentro",
+    "O bolo de chocolate sai bonito, mas a fatia fica seca e sem graça."
+   ],
+   [
+    "Vende e não sabe se lucra",
+    "Cobra o mesmo que a vizinha e no fim do mês o dinheiro não aparece."
+   ]
+  ],
+  "aprende": [
+   [
+    "Receitas passo a passo",
+    [
+     "Morango cravejado clássico",
+     "Morango cravejado na travessa e no copo",
+     "Bolo chocolatudo super recheado",
+     "Fatia no pote",
+     "Pão caseiro rápido e versões recheadas",
+     "Bônus: pudim de panela e coquinho caramelizado"
+    ]
+   ],
+   [
+    "Para vender",
+    [
+     "Os 7 erros que estragam o morango cravejado",
+     "Quanto cobrar: a conta em 4 passos",
+     "Embalagem, validade e entrega",
+     "Como divulgar sem gastar",
+     "Checklist do primeiro lote"
+    ]
+   ]
+  ],
+  "inclui": [
+   "Ebook em PDF com 22 páginas",
+   "Ponto da calda com e sem termômetro",
+   "Tabela de validade de cada doce",
+   "Exemplo de cálculo de preço",
+   "Leitura no celular, tablet ou computador",
+   "Garantia de 7 dias pela Hotmart"
+  ],
+  "quem": "Material feito a partir das receitas que o Brasil mais procurou no Google em 2026, pensado para quem quer fazer em casa e vender: medidas caseiras, tempos de geladeira e os erros mais comuns explicados.",
+  "faq": [
+   [
+    "Como recebo o ebook?",
+    "Depois da compra, a Hotmart libera o acesso ao PDF e envia os dados para o seu e-mail."
+   ],
+   [
+    "Preciso de equipamento profissional?",
+    "Não. As receitas usam panela, espátula e forma comuns. O termômetro culinário ajuda, mas o ebook ensina o teste do copo de água para fazer sem ele."
+   ],
+   [
+    "Serve para quem nunca vendeu doce?",
+    "Sim. Tem a conta do preço, a tabela de validade, a embalagem e um checklist para o primeiro lote."
+   ],
+   [
+    "E se eu não gostar?",
+    "Você tem 7 dias de garantia para pedir o reembolso pela Hotmart."
+   ]
+  ],
+  "fim": "Faça o doce mais buscado do ano ainda esta semana",
+  "busca": "morango cravejado morango do amor bolo de chocolate recheado bolo matilda pao caseiro rapido receita doces para vender renda extra confeitaria ebook",
+  "cor": "#7a0f22",
+  "ac": "#ffd166",
+  "ac2": "#f4b942",
+  "rel": [
+   "curso-confeitaria-pet-petiscos-para-caes",
+   "curso-de-costura-do-zero"
+  ]
+ },
+ {
   "slug": "curso-ar-condicionado-automotivo",
   "manual": true,
   "cat": "Mecânica",
