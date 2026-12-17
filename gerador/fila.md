@@ -64,6 +64,7 @@
 - Molde tem a tag de conversão do Google Ads (AW-996847413), mas cerca de 30 páginas publicadas antes dela ainda estão sem a tag no ar; basta gerar e subir todas as pastas.
 
 ## SEO e artigos (16/12, Genario deixou o SEO do afillink com o Claude)
+- Home mostra no máximo 4 artigos (pedido do Genario 17/12); o resto só em /dicas/ e no sitemap.
 - Artigos (dicas): gerador/artigos.json -> páginas na raiz (/<slug>/) e a lista /dicas/, montados pelo gerar.py (chama artigos.py no fim). Cada artigo responde uma busca real pela DOR do leitor, sem promessa de ganho, e oferece o produto ligado ("produto" e, se quiser, "produtos_extra"). O botão da oferta vai para a página do produto e usa a classe "oft" (nunca "btn", que conta como clique de compra nos anúncios).
 - Produto com artigo ganha o bloco "Leia também" (inclusive páginas manuais, entre <!--dicas--> e <!--/dicas-->). A home lista os artigos no bloco "Dicas e tutoriais". O sitemap inclui /dicas/ e os artigos.
 - Limites: seo_titulo até 62 caracteres, seo_desc até 158 (o artigos.py para se passar). Ebooks (slug ebook-*) saem com dados de Produto; cursos com dados de Curso; todas as páginas com breadcrumb.

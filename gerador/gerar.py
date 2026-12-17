@@ -171,7 +171,8 @@ def vitrine():
             obj = (f'<section class="obj"><div class="wrap"><h2>Procurando por objetivo?</h2>'
                    f'<p class="sub">Listas de cursos separadas pelo que você quer resolver.</p><div class="og">{links}</div></div></section>')
     if artigos:
-        links = ''.join(f'<a href="{a["slug"]}/">{e(a["titulo"])}</a>' for a in artigos)
+        # Home: no máximo 4 artigos (pedido do Genario, 17/12). Os outros ficam só em /dicas/ e no sitemap, para a busca orgânica.
+        links = ''.join(f'<a href="{a["slug"]}/">{e(a["titulo"])}</a>' for a in artigos[:4])
         obj += (f'<section class="obj"><div class="wrap"><h2>Dicas e tutoriais</h2>'
                 f'<p class="sub">Respostas para o que mais se procura, com o passo a passo. <a href="dicas/">Ver todas as dicas</a></p><div class="og">{links}</div></div></section>')
     h = (molde.replace('{{HERO_IMG}}', HOME_FOTO).replace('{{N_CURSOS}}', str(len(itens))).replace('{{N_AREAS}}', str(len(lista)))
