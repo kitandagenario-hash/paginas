@@ -35,6 +35,7 @@ def img_abs(u):
 
 
 def oferta(c, texto):
+    c.setdefault('plat', 'plataforma do produtor')
     img = img_abs(c.get('img') or c.get('hero', ''))
     tipo = 'o ebook' if c['slug'].startswith('ebook-') else 'o curso'
     tag = (f'<img src="{e(img)}" alt="{e(c["titulo"])}" width="640" height="360" loading="lazy" decoding="async">' if img else '')
@@ -77,6 +78,7 @@ def pagina(a, cursos, head_t, tail_t):
     url = SITE + a['slug'] + '/'
     img = img_abs(a.get('img') or prod.get('hero') or prod.get('img', ''))
     prod.setdefault('ac', '#f28c00'); prod.setdefault('ac2', '#d97a00'); prod.setdefault('cor', '#111827')
+    prod.setdefault('plat', 'plataforma do produtor'); prod.setdefault('produtor', 'o produtor indicado na página do curso')
     ld = [{"@context": "https://schema.org", "@type": "Article", "headline": a['titulo'], "description": a['seo_desc'],
            "image": [img], "datePublished": a['data'], "dateModified": a.get('atualizado', a['data']), "inLanguage": "pt-BR",
            "author": {"@type": "Organization", "name": "Afil", "url": SITE},

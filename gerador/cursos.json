@@ -335,7 +335,11 @@
   "foto2": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/caxULmNgMGhq7NDngh79/image_1797217884098_d28f7359_1797217884428_f7dd4c17.png",
   "alt_hero": "Mecânico olhando o painel de uma moto injetada com a luz da injeção eletrônica acesa",
   "alt_foto2": "Mecânico testando o conector do bico injetor de moto injetada com multímetro",
-  "legenda": "Testar sensor, bico e central com método, em vez de trocar peça no chute."
+  "legenda": "Testar sensor, bico e central com método, em vez de trocar peça no chute.",
+  "plat": "Kiwify",
+  "produtor": "Iebis Apollo",
+  "ac": "#ff6a3d",
+  "ac2": "#e8542a"
  },
  {
   "slug": "curso-mecanica-industrial",
@@ -351,7 +355,11 @@
   "foto2": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/caxULmNgMGhq7NDngh79/image_1797217886500_a07225cd_1797217886567_4f45ebac.png",
   "alt_hero": "Operador olhando uma máquina industrial parada, com o alarme aceso na fábrica",
   "alt_foto2": "Mecânico industrial alinhando o acoplamento de uma bomba com relógio comparador",
-  "legenda": "Entender a máquina por dentro para resolver a parada, e não só esperar quem resolve."
+  "legenda": "Entender a máquina por dentro para resolver a parada, e não só esperar quem resolve.",
+  "plat": "Kiwify",
+  "produtor": "Luiz Fernandes (Kebook)",
+  "ac": "#f5a524",
+  "ac2": "#d98d10"
  },
  {
   "slug": "curso-alongamento-de-unhas",
@@ -367,7 +375,11 @@
   "foto2": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/caxULmNgMGhq7NDngh79/image_1797217886167_3e020182_1797217886343_bcea7b27.png",
   "alt_hero": "Manicure olhando a agenda vazia no celular, com a mesa de unhas parada",
   "alt_foto2": "Manicure modelando alongamento de unha em gel no formato amendoado",
-  "legenda": "Alongamento em fibra de vidro e em gel, passo a passo, para oferecer o serviço que a cliente pede."
+  "legenda": "Alongamento em fibra de vidro e em gel, passo a passo, para oferecer o serviço que a cliente pede.",
+  "plat": "Hotmart",
+  "produtor": "Escola Manicure",
+  "ac": "#ff8fb3",
+  "ac2": "#ff6b9c"
  },
  {
   "slug": "curso-conserto-de-celular",

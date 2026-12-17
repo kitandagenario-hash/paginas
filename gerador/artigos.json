@@ -624,5 +624,4062 @@
     "A melhor é uma que você goste e consiga assistir várias vezes. Comédias com conversas do dia a dia são um bom começo."
    ]
   ]
+ },
+ {
+  "slug": "luz-da-injecao-acesa-na-moto",
+  "produto": "curso-injecao-eletronica-moto",
+  "data": "2026-12-17",
+  "titulo": "Luz da injeção acesa na moto: o que pode ser e como achar o defeito",
+  "seo_titulo": "Luz da injeção acesa na moto: o que pode ser | Afil",
+  "seo_desc": "A luz FI da moto acendeu ou fica piscando? Veja o que é normal, as causas mais comuns e como achar o defeito sem trocar peça no chute.",
+  "h1": "A luz da injeção da moto <span>acendeu e não apaga</span>?",
+  "lead": "A luz FI no painel é a central da moto avisando que algum sensor ou atuador saiu do normal. Veja o que pode ser, o que olhar primeiro e quando a moto precisa de diagnóstico.",
+  "oferta_texto": "Curso de injeção eletrônica de motos Honda e Yamaha, de Iebis Apollo: do multímetro aos sensores (CKP, TPS, MAP, IAT, EOT, sonda lambda) e atuadores, com mais de 100 aulas, 3 apostilas de bônus, certificado e acesso vitalício.",
+  "corpo": [
+   [
+    "p",
+    "Quase toda moto injetada tem no painel uma luz de aviso da injeção, chamada de FI ou MIL, com o desenho de um motor. Ela é a forma que a central eletrônica tem de dizer que leu um valor fora do esperado em algum sensor ou atuador. A luz não diz qual é a peça. Ela só avisa que existe uma falha registrada."
+   ],
+   [
+    "p",
+    "Antes de se assustar, vale entender o que é normal e o que não é. Muita gente troca sensor, bico e até a central sem necessidade, e a moto continua do mesmo jeito."
+   ],
+   [
+    "h2",
+    "Quando a luz acesa é normal"
+   ],
+   [
+    "p",
+    "Ao ligar a chave, a luz da injeção acende por alguns segundos e apaga. É um autoteste: a central confere a lâmpada e o sistema. Se ela apaga logo depois que o motor pega, está tudo certo. O problema é quando ela fica acesa com o motor funcionando, acende no meio do caminho ou fica piscando."
+   ],
+   [
+    "h2",
+    "As causas mais comuns da luz FI acesa"
+   ],
+   [
+    "ul",
+    [
+     [
+      "Conector solto ou oxidado.",
+      "Lavagem com jato forte, chuva e vibração deixam terminais com mau contato. É a causa mais simples e uma das mais frequentes."
+     ],
+     [
+      "Bateria fraca.",
+      "Tensão baixa atrapalha a leitura dos sensores e pode gerar falhas que somem depois de trocar ou carregar a bateria."
+     ],
+     [
+      "Sensor com defeito.",
+      "TPS (posição da borboleta), MAP (pressão do coletor), sensores de temperatura do ar e do motor e a sonda lambda estão entre os que mais aparecem."
+     ],
+     [
+      "Bico injetor sujo ou travado.",
+      "Gera falha, marcha lenta irregular e perda de força."
+     ],
+     [
+      "Bomba de combustível fraca.",
+      "A moto pode até pegar, mas falha em aceleração ou morre."
+     ],
+     [
+      "Combustível ruim ou entrada de ar falsa.",
+      "Mangueira rachada ou abraçadeira solta mudam a mistura e a central registra a diferença."
+     ]
+    ]
+   ],
+   [
+    "dica",
+    "Antes de mexer na parte elétrica, desligue a chave. Não fure fios com ponta de prova para medir: isso abre caminho para oxidação e cria um defeito novo. Meça pelo conector, com o multímetro na escala certa."
+   ],
+   [
+    "h2",
+    "Como achar o defeito sem trocar peça no chute"
+   ],
+   [
+    "ol",
+    [
+     [
+      "Leia a falha.",
+      "Muitas motos mostram o código de defeito pelas piscadas da luz FI, seguindo o procedimento do manual de serviço do modelo. Outras precisam de scanner ligado ao conector de diagnóstico."
+     ],
+     [
+      "Confira o básico.",
+      "Tensão da bateria, aterramentos, fusíveis e conectores limpos e bem encaixados."
+     ],
+     [
+      "Teste o componente indicado.",
+      "Com o multímetro, confira alimentação, sinal e aterramento do sensor apontado pelo código, comparando com os valores do manual."
+     ],
+     [
+      "Olhe a fiação até a central.",
+      "Um fio rompido dentro do chicote dá o mesmo código que um sensor queimado."
+     ],
+     [
+      "Apague e teste de novo.",
+      "Depois do reparo, apague a falha e rode com a moto. Se a luz voltar, o defeito não foi resolvido."
+     ]
+    ]
+   ],
+   [
+    "oferta"
+   ],
+   [
+    "h2",
+    "Luz piscando ou moto falhando: posso continuar rodando?"
+   ],
+   [
+    "p",
+    "Depende do sintoma. Se a luz acendeu e a moto anda normal, dá para ir com calma até a oficina. Se ela falha, perde força, morre em marcha lenta ou cheira a combustível, o melhor é parar e verificar, porque rodar assim pode piorar o problema e deixar você na mão. Em várias motos a central entra em um modo de emergência quando detecta uma falha séria, e a moto fica sem força justamente para se proteger."
+   ],
+   [
+    "h2",
+    "Erros comuns de quem tenta resolver em casa"
+   ],
+   [
+    "ul",
+    [
+     "Desligar a bateria para apagar a luz e achar que resolveu. A falha volta se a causa continuar.",
+     "Trocar o sensor mais caro primeiro, sem testar.",
+     "Comprar sensor paralelo de qualidade duvidosa, que já sai de fábrica com leitura fora do padrão.",
+     "Ignorar conectores e aterramentos, que são baratos de conferir.",
+     "Usar lâmpada de teste em circuitos da central, que podem ser danificados por corrente alta."
+    ]
+   ],
+   [
+    "h2",
+    "Para quem trabalha com moto"
+   ],
+   [
+    "p",
+    "As motos de hoje são quase todas injetadas, e a oficina que sabe diagnosticar com multímetro e scanner deixa de perder serviço para a concessionária. O caminho é sempre o mesmo: entender as grandezas elétricas, saber como cada sensor e atuador funciona e ler os parâmetros da central com método. Quem domina isso para de depender de tentativa e erro e explica ao cliente o que foi feito."
+   ]
+  ],
+  "faq": [
+   [
+    "A luz da injeção acesa pode ser só a bateria?",
+    "Pode. Bateria fraca ou com terminal oxidado derruba a tensão e gera falhas em vários sensores. Vale medir a bateria antes de trocar qualquer peça."
+   ],
+   [
+    "Dá para ler o código da luz FI sem scanner?",
+    "Em muitos modelos, sim, pelas piscadas da luz, seguindo o procedimento do manual de serviço da moto. Em outros, só com scanner."
+   ],
+   [
+    "Apagar a luz desligando a bateria resolve?",
+    "Não. Isso só apaga a memória. Se a causa continuar, a central registra a falha de novo e a luz volta a acender."
+   ]
+  ]
+ },
+ {
+  "slug": "como-fazer-dashboard-no-excel",
+  "produto": "curso-excel-power-bi",
+  "data": "2026-12-17",
+  "titulo": "Como fazer um dashboard no Excel e parar de montar relatório na mão",
+  "seo_titulo": "Como fazer dashboard no Excel, passo a passo | Afil",
+  "seo_desc": "Perde horas copiando e colando números para o relatório? Veja como montar um dashboard no Excel com tabela dinâmica, gráfico e filtros que se atualizam.",
+  "h1": "Perde horas montando relatório <span>que podia se atualizar sozinho</span>?",
+  "lead": "Um dashboard no Excel junta os números mais importantes em uma tela só, com gráficos e filtros. Veja como montar o seu com recursos que já vêm no programa.",
+  "oferta_texto": "Curso Excel e Power BI na Prática, da Expertt Cursos: começa na introdução ao Excel, passa por tabelas, formatação condicional, gráficos e funções e chega aos painéis no Power BI. São 60 horas, com certificado e acesso vitalício.",
+  "corpo": [
+   [
+    "p",
+    "Dashboard é um painel: uma tela que mostra os números que importam, como vendas do mês, ranking de produtos ou gastos por setor, em gráficos e indicadores fáceis de ler. No Excel, o segredo é não digitar nada no painel. Ele só lê uma base de dados organizada, e quando a base muda, o painel acompanha."
+   ],
+   [
+    "p",
+    "Se hoje você copia e cola números toda semana, o problema quase nunca é falta de fórmula. É a base que está desorganizada."
+   ],
+   [
+    "h2",
+    "Passo 1: organize a base de dados"
+   ],
+   [
+    "ul",
+    [
+     [
+      "Uma linha por registro.",
+      "Cada venda, pedido ou lançamento ocupa uma linha."
+     ],
+     [
+      "Um cabeçalho por coluna.",
+      "Data, Produto, Vendedor, Valor. Nada de títulos em duas linhas."
+     ],
+     [
+      "Sem células mescladas.",
+      "Elas quebram filtros e tabelas dinâmicas."
+     ],
+     [
+      "Sem linhas em branco nem totais no meio.",
+      "Total se calcula depois, no painel."
+     ],
+     [
+      "Datas como data.",
+      "Se a data está alinhada à esquerda, provavelmente virou texto e não vai agrupar por mês."
+     ]
+    ]
+   ],
+   [
+    "p",
+    "Com a base pronta, selecione qualquer célula dela e use Inserir > Tabela. A tabela cresce sozinha quando você acrescenta linhas, e tudo o que depende dela enxerga os dados novos."
+   ],
+   [
+    "h2",
+    "Passo 2: resuma com tabela dinâmica"
+   ],
+   [
+    "ol",
+    [
+     "Clique dentro da tabela e vá em Inserir > Tabela Dinâmica. Escolha criar em uma nova planilha.",
+     "Arraste os campos: por exemplo, Produto em Linhas e Valor em Valores.",
+     "Confira se o valor está somando. Se aparecer Contagem, troque para Soma nas configurações do campo.",
+     "Crie outras tabelas dinâmicas para cada visão que o painel vai ter: por mês, por vendedor, por região."
+    ]
+   ],
+   [
+    "dica",
+    "Renomeie a aba da base como Dados e a do painel como Painel. Quando o arquivo cresce, nomes claros evitam que alguém edite o lugar errado."
+   ],
+   [
+    "oferta"
+   ],
+   [
+    "h2",
+    "Passo 3: transforme em gráficos e filtros"
+   ],
+   [
+    "p",
+    "Com a tabela dinâmica selecionada, use Inserir > Gráfico Dinâmico. Prefira gráfico de colunas para comparar itens, de linha para evolução no tempo e evite pizza com muitas fatias. Depois, insira uma Segmentação de Dados (fica na guia da tabela dinâmica). Ela cria botões de filtro, como Vendedor ou Região, e com a opção Conexões de Relatório um mesmo botão filtra todas as tabelas dinâmicas de uma vez. Para datas, a Linha do Tempo faz o mesmo papel, filtrando por mês, trimestre ou ano."
+   ],
+   [
+    "h2",
+    "Passo 4: monte a tela do painel"
+   ],
+   [
+    "p",
+    "Pense em quem vai ler o painel. Um gestor quer ver em poucos segundos se o mês está bom ou ruim, então os números principais vêm primeiro e os detalhes ficam embaixo. Se o painel vai ser impresso ou enviado em PDF, confira antes como ele fica na página."
+   ],
+   [
+    "ul",
+    [
+     "Leve os gráficos e as segmentações para a aba Painel.",
+     "Coloque no topo os indicadores principais, como total do mês e comparação com o mês anterior.",
+     "Alinhe tudo, use poucas cores e deixe espaço em branco.",
+     "Esconda as linhas de grade em Exibir para o painel ficar limpo."
+    ]
+   ],
+   [
+    "p",
+    "Quando entrarem dados novos, basta ir em Dados > Atualizar Tudo. Os resumos, gráficos e filtros se refazem com a base atual."
+   ],
+   [
+    "h2",
+    "Erros que deixam o dashboard errado"
+   ],
+   [
+    "ol",
+    [
+     "Base com texto onde devia ter número: a soma ignora essas células.",
+     "Esquecer de atualizar: a tabela dinâmica não se atualiza sozinha a cada digitação.",
+     "Painel com gráfico demais: se tudo chama atenção, nada chama.",
+     "Fórmulas apontando para intervalos fixos, que não pegam as linhas novas. A tabela resolve isso.",
+     "Misturar meses em abas diferentes. Uma base única com a coluna Data é mais fácil de filtrar."
+    ]
+   ],
+   [
+    "h2",
+    "E quando o Excel não dá mais conta?"
+   ],
+   [
+    "p",
+    "Quando os dados vêm de vários arquivos ou sistemas e o volume cresce, o Power BI é o passo seguinte. Ele usa a mesma lógica de base organizada, resumo e visual, mas foi feito para painéis que se conectam às fontes e se compartilham com a equipe. Muitas vagas de escritório já pedem as duas ferramentas, e quem aprende o Excel bem chega ao Power BI com metade do caminho andado."
+   ]
+  ],
+  "faq": [
+   [
+    "Preciso de fórmulas avançadas para fazer um dashboard no Excel?",
+    "Não. Com uma base bem organizada, tabela dinâmica, gráfico dinâmico e segmentação de dados já resolvem a maior parte dos painéis."
+   ],
+   [
+    "Por que meu dashboard não mostra os dados novos?",
+    "Porque a tabela dinâmica precisa ser atualizada. Use Dados > Atualizar Tudo. Se os dados novos estão fora do intervalo, transforme a base em tabela."
+   ],
+   [
+    "Qual a diferença entre dashboard no Excel e no Power BI?",
+    "O Excel atende bem painéis de uma base só. O Power BI foi feito para juntar várias fontes, lidar com mais dados e compartilhar painéis com a equipe."
+   ]
+  ]
+ },
+ {
+  "slug": "como-nao-desistir-da-dieta-e-do-treino",
+  "produto": "sistema-transformacao-corporal-stc",
+  "data": "2026-12-17",
+  "titulo": "Como não desistir da dieta e do treino depois das primeiras semanas",
+  "seo_titulo": "Como não desistir da dieta e do treino no meio | Afil",
+  "seo_desc": "Começa a dieta e o treino animado e para depois de umas semanas? Veja por que isso acontece e hábitos simples para ter constância sem depender de motivação.",
+  "h1": "Começa a dieta e o treino <span>e para no meio do caminho</span>?",
+  "lead": "Não é falta de força de vontade. Quase sempre o plano é que não cabe na sua rotina. Veja por que a gente desiste e o que ajuda a manter a constância.",
+  "oferta_texto": "O STC, Sistema de Transformação Corporal, organiza a transformação corporal em um sistema para seguir, em vez de juntar dicas soltas. Acesso pela Hotmart, no celular ou computador, com 7 dias de garantia.",
+  "corpo": [
+   [
+    "p",
+    "Segunda-feira você começa com tudo: academia todo dia, prato perfeito, nada de doce. Na terceira semana aparece um imprevisto, você falta um treino, come fora do plano e sente que estragou tudo. Pronto, a dieta acabou. Esse ciclo é muito comum, e entender por que ele acontece é o primeiro passo para quebrá-lo."
+   ],
+   [
+    "h2",
+    "Por que a gente desiste"
+   ],
+   [
+    "ul",
+    [
+     [
+      "Plano grande demais.",
+      "Mudar treino, alimentação, sono e horários de uma vez exige uma energia que ninguém mantém por muito tempo."
+     ],
+     [
+      "Pensamento tudo ou nada.",
+      "Um dia fora do plano vira motivo para largar tudo, quando na verdade é só um dia."
+     ],
+     [
+      "Depender de motivação.",
+      "A motivação sobe e desce. Quem só treina quando está animado treina pouco."
+     ],
+     [
+      "Expectativa de resultado rápido.",
+      "O corpo muda devagar. Quem mede o sucesso só pelo espelho na primeira semana se frustra."
+     ],
+     [
+      "Dicas soltas.",
+      "Cada vídeo diz uma coisa. Sem um caminho, você troca de estratégia toda semana e não sai do lugar."
+     ]
+    ]
+   ],
+   [
+    "h2",
+    "Comece menor do que você acha que precisa"
+   ],
+   [
+    "p",
+    "Um treino curto que você faz é melhor que um treino longo que você pula. Escolha um começo que pareça fácil até demais e aumente só quando ele virar rotina. Na alimentação vale o mesmo: em vez de cortar tudo de uma vez, mude uma coisa por vez, como incluir uma fruta no lanche ou trocar o refrigerante do dia a dia por água."
+   ],
+   [
+    "p",
+    "Também ajuda escolher uma atividade de que você goste. Musculação, caminhada, dança, natação ou funcional: o melhor exercício é o que você consegue repetir por meses. Se a academia não combina com você, teste outra opção antes de concluir que não leva jeito para treinar."
+   ],
+   [
+    "dica",
+    "Antes de mudar a alimentação ou começar a treinar, principalmente se você tem alguma condição de saúde, converse com um médico, um nutricionista ou um profissional de educação física. Cada corpo responde de um jeito."
+   ],
+   [
+    "oferta"
+   ],
+   [
+    "h2",
+    "Hábitos que seguram a constância"
+   ],
+   [
+    "p",
+    "Constância vem mais do ambiente do que da vontade. Quanto menos coisas você precisa decidir na hora, maior a chance de cumprir o combinado. Estes hábitos ajudam justamente nisso:"
+   ],
+   [
+    "ol",
+    [
+     [
+      "Horário fixo.",
+      "Treino marcado na agenda, como um compromisso, sai muito mais do que treino \"quando der\"."
+     ],
+     [
+      "Deixe pronto na véspera.",
+      "Roupa separada, marmita feita, garrafa de água cheia. Menos decisões, menos desculpas."
+     ],
+     [
+      "Regra de não falhar duas vezes.",
+      "Perdeu um dia? Tudo bem. O combinado é não deixar virar dois."
+     ],
+     [
+      "Registre o que fez.",
+      "Marcar os treinos em um calendário mostra o progresso que o espelho ainda não mostra."
+     ],
+     [
+      "Durma bem.",
+      "Sono ruim aumenta a fome e tira a disposição para treinar."
+     ],
+     [
+      "Tenha um método.",
+      "Seguir um plano organizado evita recomeçar do zero cada vez que aparece uma dica nova."
+     ]
+    ]
+   ],
+   [
+    "h2",
+    "O que fazer quando escorregar"
+   ],
+   [
+    "p",
+    "Todo mundo escorrega: aniversário, viagem, semana corrida no trabalho. O que separa quem chega lá de quem desiste não é nunca errar, é voltar rápido. Depois de um dia fora do plano, não tente compensar com dias de restrição pesada ou treinos exagerados. Isso cansa e aumenta a chance de largar de novo. Volte para a próxima refeição normal e para o próximo treino marcado, como se nada tivesse acontecido."
+   ],
+   [
+    "h2",
+    "Meça o que você controla"
+   ],
+   [
+    "p",
+    "Em vez de olhar só para a balança, acompanhe o que depende de você: quantos treinos fez na semana, quantos dias seguiu o plano de alimentação, quantas horas dormiu. Essas metas de comportamento estão nas suas mãos e, mantidas por meses, são o que traz mudança. A balança oscila por muitos motivos, como água e intestino, e olhar para ela todo dia costuma desanimar."
+   ],
+   [
+    "p",
+    "Constância não é ser perfeito. É fazer o básico na maior parte dos dias, por bastante tempo. Com um plano simples e um sistema para seguir, isso fica muito mais fácil do que depender da força de vontade de cada manhã."
+   ]
+  ],
+  "faq": [
+   [
+    "Por que eu sempre desisto da dieta?",
+    "Na maioria das vezes porque o plano é rígido demais para a rotina ou porque um dia fora do plano vira motivo para largar tudo. Começar menor e voltar logo depois de um escorregão ajuda muito."
+   ],
+   [
+    "Preciso de motivação para treinar todo dia?",
+    "Não. Motivação vai e vem. Horário fixo, roupa separada e um plano claro fazem você treinar mesmo nos dias sem vontade."
+   ],
+   [
+    "Saí da dieta no fim de semana, perdi tudo?",
+    "Não. Um fim de semana não apaga semanas de constância. Volte para a próxima refeição e o próximo treino normalmente, sem tentar compensar com exageros."
+   ]
+  ]
+ },
+ {
+  "slug": "bolo-de-aniversario-para-cachorro",
+  "produto": "curso-confeitaria-pet-petiscos-para-caes",
+  "data": "2026-12-17",
+  "titulo": "Bolo de aniversário para cachorro: o que pode e o que não pode na receita",
+  "seo_titulo": "Bolo para cachorro: o que pode e o que não pode | Afil",
+  "seo_desc": "Quer fazer bolo de aniversário para o seu cachorro e tem medo de fazer mal? Veja ingredientes seguros, os proibidos e os cuidados no preparo.",
+  "h1": "Quer fazer bolo para o seu cachorro <span>sem fazer mal a ele</span>?",
+  "lead": "Bolo de aniversário para cachorro é diferente de bolo de gente. Veja os ingredientes que costumam ser seguros, os que nunca podem entrar e como montar e conservar.",
+  "oferta_texto": "Curso de confeitaria pet da Karol Holanda, pelo Método Pet Chef AUcademy, para aprender a fazer bolos e petiscos para cães e vender. Acesso pela Kiwify, no celular ou computador, com 7 dias de garantia.",
+  "corpo": [
+   [
+    "p",
+    "Festa de aniversário de pet virou costume, e o bolo é a estrela. Só que receita de bolo comum leva açúcar, chocolate, fermento, cobertura cremosa e outros ingredientes que não combinam com o organismo do cachorro. Alguns são tóxicos de verdade. A boa notícia é que dá para fazer um bolo bonito e seguro com ingredientes simples."
+   ],
+   [
+    "h2",
+    "Ingredientes que nunca podem entrar"
+   ],
+   [
+    "ul",
+    [
+     [
+      "Chocolate e cacau.",
+      "Têm teobromina, que é tóxica para cães. Quanto mais escuro o chocolate, pior."
+     ],
+     [
+      "Xilitol.",
+      "Adoçante presente em produtos diet, gomas e algumas pastas de amendoim. É muito perigoso para cães. Leia sempre o rótulo."
+     ],
+     [
+      "Uva e uva-passa.",
+      "Podem causar problema nos rins, mesmo em pouca quantidade."
+     ],
+     [
+      "Cebola e alho.",
+      "Fazem mal ao sangue do cão, crus, cozidos ou em pó."
+     ],
+     [
+      "Noz-macadâmia, café e álcool.",
+      "Fora da cozinha pet, sem exceção."
+     ],
+     [
+      "Açúcar e sal em excesso.",
+      "Não são necessários e não fazem bem."
+     ]
+    ]
+   ],
+   [
+    "p",
+    "Cuidado também com o que vem escondido em produtos prontos: granulado, confeitos, creme de leite com açúcar, achocolatado e caldos de tempero. Na confeitaria pet, a regra é usar ingrediente simples e ler todo rótulo."
+   ],
+   [
+    "dica",
+    "Se o seu cachorro comer algum desses ingredientes, procure um veterinário na hora, mesmo que ele pareça bem. Não espere os sintomas aparecerem e não tente provocar vômito por conta própria."
+   ],
+   [
+    "h2",
+    "Ingredientes que costumam ser seguros"
+   ],
+   [
+    "p",
+    "As receitas pet costumam usar alimentos simples e sem tempero. Entre os mais comuns estão:"
+   ],
+   [
+    "ul",
+    [
+     "Farinha de aveia ou de arroz.",
+     "Ovos.",
+     "Cenoura, abóbora e batata-doce cozida.",
+     "Banana e maçã sem sementes.",
+     "Frango ou carne cozidos, sem sal e sem tempero.",
+     "Pasta de amendoim sem açúcar, sem sal e sem xilitol.",
+     "Iogurte natural sem açúcar, em pequena quantidade."
+    ]
+   ],
+   [
+    "p",
+    "Cada cão é um caso. Cachorros com alergia, diabetes, sobrepeso ou problemas digestivos podem não tolerar alguns desses alimentos, e alguns não digerem bem a lactose. Na dúvida, pergunte ao veterinário antes da festa."
+   ],
+   [
+    "oferta"
+   ],
+   [
+    "h2",
+    "Como montar o bolo, passo a passo"
+   ],
+   [
+    "ol",
+    [
+     "Escolha uma base: farinha, ovo e um legume ou fruta amassado dão liga e sabor.",
+     "Asse em forma pequena. Bolo de pet não precisa ser grande, e porção menor evita exagero.",
+     "Espere esfriar totalmente antes de cobrir.",
+     "Para a cobertura, use purê de batata-doce, abóbora ou inhame bem liso, que dá um efeito de chantili e pode ser colorido com beterraba ou cenoura cozida.",
+     "Decore com petiscos caseiros, como biscoitinhos de aveia em formato de osso.",
+     "Sirva uma fatia pequena, como um agrado, e não como refeição."
+    ]
+   ],
+   [
+    "h2",
+    "Conservação e porção"
+   ],
+   [
+    "p",
+    "Como não leva conservantes, o bolo pet estraga mais rápido. Guarde na geladeira em pote fechado e ofereça nos dias seguintes. Para durar mais, congele fatias separadas. Lembre que o bolo é um extra: a alimentação do dia a dia continua sendo a ração ou a dieta indicada pelo veterinário. Se o cão nunca comeu um ingrediente, ofereça um pedacinho antes e observe se ele passa bem."
+   ],
+   [
+    "p",
+    "Na festa, cuidado com a mesa dos humanos. É comum o cachorro ganhar escondido um pedaço de bolo de chocolate, salgadinho com cebola ou uva da sobremesa. Avise os convidados e deixe os petiscos pet separados, para todo mundo saber o que pode ser oferecido."
+   ],
+   [
+    "h2",
+    "Bolo pet também é um trabalho"
+   ],
+   [
+    "p",
+    "Muitos tutores procuram bolo e petiscos prontos para o aniversário do pet e não têm tempo ou segurança para fazer em casa. Por isso a confeitaria pet virou um serviço que dá para oferecer a partir da cozinha de casa, desde que com higiene, ingredientes seguros e informação clara sobre o que vai em cada receita. Quem já gosta de cozinhar e de animais costuma se dar bem começando por um cardápio pequeno e bem feito."
+   ],
+   [
+    "p",
+    "Para vender, capriche na apresentação, informe os ingredientes de cada produto e a validade, e siga as regras de higiene de qualquer cozinha: mãos limpas, utensílios separados e alimentos bem armazenados."
+   ]
+  ],
+  "faq": [
+   [
+    "Cachorro pode comer bolo comum?",
+    "Não é recomendado. Bolo comum leva açúcar, fermento, às vezes chocolate e outros ingredientes que fazem mal ao cão. Prefira uma receita pet."
+   ],
+   [
+    "Pasta de amendoim faz mal para cachorro?",
+    "A pasta sem açúcar, sem sal e sem xilitol costuma ser usada em receitas pet. O perigo é o xilitol, por isso leia sempre o rótulo."
+   ],
+   [
+    "Quanto tempo dura bolo de cachorro?",
+    "Por não ter conservantes, dura pouco. Guarde na geladeira em pote fechado e consuma em poucos dias, ou congele em fatias."
+   ]
+  ]
+ },
+ {
+  "slug": "disjuntor-desarma-quando-liga-o-chuveiro",
+  "produto": "curso-de-eletricista-residencial",
+  "data": "2026-12-17",
+  "titulo": "Disjuntor desarma quando liga o chuveiro: causas e o que fazer",
+  "seo_titulo": "Disjuntor desarma quando liga o chuveiro? | Afil",
+  "seo_desc": "O disjuntor cai toda vez que você liga o chuveiro? Veja as causas mais comuns, por que trocar por um maior é perigoso e o que verificar com segurança.",
+  "h1": "O disjuntor <span>cai toda vez que você liga o chuveiro</span>?",
+  "lead": "O disjuntor desarmando é um aviso, não um defeito a ser contornado. Veja o que pode estar acontecendo e por que a solução rápida costuma ser a mais perigosa.",
+  "oferta_texto": "Curso Eletricista Expert-Pro de elétrica residencial do zero: fundamentos, segurança e NR-10, dispositivos de proteção, chuveiro elétrico, multímetro e quadro de distribuição. São 30 videoaulas, apostila em PDF, certificado digital e acesso vitalício.",
+  "corpo": [
+   [
+    "p",
+    "O chuveiro elétrico é o aparelho que mais puxa corrente na maioria das casas. Por isso ele é o primeiro a mostrar quando algo na instalação não vai bem. Quando o disjuntor desarma ao ligar o chuveiro, ele está fazendo o trabalho dele: cortando a energia antes que o fio esquente demais ou alguém leve um choque."
+   ],
+   [
+    "dica",
+    "Segurança primeiro: antes de abrir o chuveiro, mexer em fios ou no quadro, desligue o disjuntor do circuito e confirme que não há energia. Se você não tem prática, não improvise. Serviço no quadro e troca de fiação devem ser feitos por um eletricista habilitado."
+   ],
+   [
+    "h2",
+    "Primeiro descubra qual dispositivo está desarmando"
+   ],
+   [
+    "ul",
+    [
+     [
+      "Disjuntor comum.",
+      "Protege contra sobrecarga e curto-circuito. Cai quando passa mais corrente do que o circuito aguenta."
+     ],
+     [
+      "DR (diferencial residual).",
+      "Tem um botão de teste e protege contra choque. Cai quando percebe corrente escapando do circuito, a chamada fuga de corrente."
+     ]
+    ]
+   ],
+   [
+    "p",
+    "Essa diferença muda tudo. Disjuntor comum caindo aponta para excesso de corrente. DR caindo aponta para fuga, geralmente no próprio chuveiro ou em alguma emenda úmida."
+   ],
+   [
+    "h2",
+    "Causas mais comuns"
+   ],
+   [
+    "ol",
+    [
+     [
+      "Chuveiro mais potente que o circuito.",
+      "Trocou o chuveiro por um modelo mais forte e não conferiu se o fio e o disjuntor foram dimensionados para ele."
+     ],
+     [
+      "Posição inverno.",
+      "Na posição mais quente o chuveiro puxa mais corrente. Se só cai no inverno, o circuito está no limite."
+     ],
+     [
+      "Conexão frouxa ou emenda mal feita.",
+      "Mau contato aquece, derrete a isolação e pode chegar a curto. Fio escurecido ou cheiro de queimado são sinais claros."
+     ],
+     [
+      "Resistência danificada.",
+      "Resistência rompida ou encostando na carcaça pode causar curto ou fuga."
+     ],
+     [
+      "Disjuntor velho ou com defeito.",
+      "Com o tempo o disjuntor pode passar a desarmar abaixo da corrente para a qual foi feito."
+     ],
+     [
+      "Umidade e fuga para o terra.",
+      "Água na caixa de ligação ou chuveiro antigo fazem o DR desarmar."
+     ]
+    ]
+   ],
+   [
+    "oferta"
+   ],
+   [
+    "h2",
+    "Por que não trocar por um disjuntor maior"
+   ],
+   [
+    "p",
+    "É a \"solução\" mais comum e a mais perigosa. O disjuntor é escolhido para proteger o fio. Se você coloca um disjuntor maior em um fio que não aguenta a corrente, o disjuntor para de cair, mas o fio passa a esquentar dentro da parede, sem ninguém ver. É assim que começam muitos incêndios residenciais. Antes de trocar o disjuntor, é preciso conferir a bitola do fio, a potência do chuveiro e a tensão da casa."
+   ],
+   [
+    "p",
+    "Também não adianta trocar o chuveiro por um mais fraco sem olhar a instalação, se a causa for uma emenda aquecendo ou uma conexão frouxa no quadro. O defeito continua lá, só demora mais para aparecer."
+   ],
+   [
+    "h2",
+    "O que você pode verificar com segurança"
+   ],
+   [
+    "ul",
+    [
+     "Leia a potência e a tensão na etiqueta do chuveiro e compare com o que está escrito no disjuntor do circuito.",
+     "Veja se o problema acontece só na posição mais quente.",
+     "Com o disjuntor desligado, observe se há sinais de aquecimento: fios escurecidos, plástico derretido, cheiro de queimado.",
+     "Confira se o chuveiro tem um circuito só dele no quadro. Dividir o circuito com tomadas sobrecarrega a linha.",
+     "Repare se é o DR que desarma. Se for, o caminho é procurar a fuga, e não desligar o DR."
+    ]
+   ],
+   [
+    "p",
+    "Nunca desligue ou retire o DR para o chuveiro parar de desarmar. A norma brasileira de instalações elétricas, a NBR 5410, pede proteção DR em circuitos de áreas molhadas como o banheiro, justamente pelo risco de choque."
+   ],
+   [
+    "h2",
+    "Quando chamar um profissional"
+   ],
+   [
+    "p",
+    "Se houver sinal de aquecimento, se o fio parece fino para o chuveiro, se é preciso trocar fiação ou mexer no quadro, chame um eletricista habilitado. Esse é um dos serviços mais procurados em elétrica residencial justamente porque mistura potência alta, água e risco de choque. Quem aprende a dimensionar e instalar o circuito do chuveiro do jeito certo resolve o problema de vez, em vez de só fazer o disjuntor parar de cair."
+   ],
+   [
+    "p",
+    "Também é bom chamar um profissional quando o disjuntor desarma sem motivo aparente, com o chuveiro desligado, ou quando outros pontos da casa também esquentam e desligam. Pode ser sinal de um problema maior no quadro ou na entrada de energia, que precisa de medição com instrumentos e conhecimento de norma."
+   ]
+  ],
+  "faq": [
+   [
+    "Posso colocar um disjuntor maior para o chuveiro parar de cair?",
+    "Não sem conferir o fio. O disjuntor protege a fiação. Um disjuntor maior em fio fino deixa o fio esquentar sem desligar, com risco de incêndio."
+   ],
+   [
+    "Por que o disjuntor só cai no modo inverno?",
+    "Na posição mais quente o chuveiro puxa mais corrente. Se só desarma no inverno, o circuito provavelmente está no limite ou com alguma conexão aquecendo."
+   ],
+   [
+    "É o DR que desarma, o que pode ser?",
+    "O DR desarma quando percebe fuga de corrente. Pode ser resistência danificada, umidade na ligação ou o próprio chuveiro. Não desligue o DR: procure a causa."
+   ]
+  ]
+ },
+ {
+  "slug": "como-fazer-planta-baixa-no-autocad",
+  "produto": "curso-de-autocad",
+  "data": "2026-12-17",
+  "titulo": "Como fazer planta baixa no AutoCAD: passo a passo para iniciantes",
+  "seo_titulo": "Como fazer planta baixa no AutoCAD, do zero | Afil",
+  "seo_desc": "Abriu o AutoCAD e travou na tela preta? Veja o passo a passo para desenhar sua primeira planta baixa: unidades, layers, paredes, portas, cotas e impressão.",
+  "h1": "Abriu o AutoCAD e <span>travou na tela preta</span>?",
+  "lead": "Desenhar uma planta baixa no AutoCAD é mais simples do que parece quando você segue uma ordem. Veja os comandos básicos e a sequência que evita retrabalho.",
+  "oferta_texto": "Curso de AutoCAD do básico ao avançado da Tesla Treinamentos, 100% online e no seu ritmo, com aulas gravadas direto ao ponto, suporte com engenheiros pelo WhatsApp, certificado de 60h de curso livre e acesso vitalício.",
+  "corpo": [
+   [
+    "p",
+    "Planta baixa é o desenho de um imóvel visto de cima, como se ele fosse cortado a mais ou menos um metro e meio do chão. Mostra paredes, portas, janelas, nomes dos cômodos e medidas. É o desenho mais pedido em vagas de projeto, obra e reforma, e é o melhor exercício para aprender AutoCAD."
+   ],
+   [
+    "h2",
+    "Antes de desenhar: prepare o arquivo"
+   ],
+   [
+    "ul",
+    [
+     [
+      "Defina a unidade.",
+      "Digite UNITS e escolha a unidade em que vai trabalhar, como metros ou centímetros. Desenhe sempre em tamanho real e deixe a escala para a impressão."
+     ],
+     [
+      "Crie os layers.",
+      "Com o comando LAYER (ou LA), crie camadas separadas: Paredes, Portas, Janelas, Cotas, Textos e Mobiliário. Cada uma com sua cor e espessura de linha."
+     ],
+     [
+      "Ligue os auxílios.",
+      "F8 liga o modo ortogonal, que trava as linhas na horizontal e na vertical. F3 liga o Object Snap, que prende o cursor em pontas, meios e interseções."
+     ]
+    ]
+   ],
+   [
+    "p",
+    "Se você vai desenhar a partir de um croqui feito à mão ou de medidas tiradas na obra, deixe essas medidas organizadas no papel antes de começar. Conferir uma medida no meio do desenho atrasa mais do que parece."
+   ],
+   [
+    "h2",
+    "Passo a passo da planta baixa"
+   ],
+   [
+    "ol",
+    [
+     [
+      "Contorno externo.",
+      "No layer Paredes, use LINE (L) ou POLYLINE (PL) e digite as medidas em vez de clicar no olho. Ex.: comece a linha, aponte a direção e digite o comprimento."
+     ],
+     [
+      "Espessura das paredes.",
+      "Use OFFSET (O) para criar a linha paralela na distância da espessura da parede do projeto."
+     ],
+     [
+      "Paredes internas.",
+      "Repita o OFFSET a partir das paredes existentes para dividir os cômodos."
+     ],
+     [
+      "Limpeza dos cantos.",
+      "TRIM (TR) corta as sobras nos encontros de parede, e EXTEND (EX) estende linhas curtas até a parede seguinte. FILLET com raio zero fecha cantos rapidamente."
+     ],
+     [
+      "Vãos de portas e janelas.",
+      "Marque os vãos com OFFSET e corte com TRIM."
+     ],
+     [
+      "Portas e janelas.",
+      "Desenhe a porta com uma linha e um ARC para a abertura. Transforme em bloco com BLOCK para reaproveitar em toda a planta."
+     ]
+    ]
+   ],
+   [
+    "oferta"
+   ],
+   [
+    "h2",
+    "Cotas e textos"
+   ],
+   [
+    "p",
+    "No layer Cotas, use DIMLINEAR para medidas horizontais e verticais e DIMCONTINUE para seguir a mesma linha de cotas. Antes, ajuste o estilo de cota (DIMSTYLE) para que o tamanho do texto e das setas fique legível na escala de impressão. No layer Textos, coloque o nome e a área de cada cômodo com TEXT ou MTEXT."
+   ],
+   [
+    "dica",
+    "Salve com frequência e guarde versões com nomes diferentes, como planta_v1 e planta_v2. Se algo der errado, você volta para a versão anterior em vez de refazer tudo. O comando U desfaz a última ação."
+   ],
+   [
+    "p",
+    "Confira as cotas no fim: se uma medida não fecha com a soma das outras, alguma parede ficou fora do lugar. É melhor achar isso na tela do que na obra."
+   ],
+   [
+    "h2",
+    "Imprimir em escala"
+   ],
+   [
+    "p",
+    "O desenho fica no Model em tamanho real. Para imprimir, use a aba Layout: crie uma viewport, defina a escala da janela (as plantas residenciais costumam sair em 1:50 ou 1:100) e trave a viewport para não mudar a escala sem querer. Configure a folha e a espessura das penas em PLOT e gere um PDF antes de mandar para a gráfica."
+   ],
+   [
+    "h2",
+    "Erros comuns de quem está começando"
+   ],
+   [
+    "ul",
+    [
+     "Desenhar tudo no layer 0 e depois não conseguir separar paredes de cotas.",
+     "Clicar no olho em vez de digitar as medidas, o que deixa paredes tortas e medidas quebradas.",
+     "Desenhar em escala reduzida no Model, o que bagunça as cotas.",
+     "Copiar porta por porta em vez de usar blocos.",
+     "Esquecer o Object Snap e deixar linhas que quase se encontram, mas não fecham."
+    ]
+   ],
+   [
+    "h2",
+    "Do primeiro desenho ao uso profissional"
+   ],
+   [
+    "p",
+    "Com esses comandos você já desenha uma planta simples. O próximo passo é ganhar velocidade com atalhos, trabalhar com blocos e referências externas, montar pranchas completas e entender cortes e fachadas. Muitas vagas de obra, arquitetura e engenharia pedem AutoCAD, e praticar com um caminho organizado, do básico ao avançado, encurta bastante esse aprendizado."
+   ]
+  ],
+  "faq": [
+   [
+    "Preciso saber desenho técnico para fazer planta baixa no AutoCAD?",
+    "Ajuda, mas não é obrigatório para começar. Dá para aprender os comandos e as convenções do desenho ao mesmo tempo, praticando com plantas simples."
+   ],
+   [
+    "Desenho a planta em metros ou centímetros?",
+    "Tanto faz, desde que você escolha uma unidade e use sempre a mesma, em tamanho real. A escala entra só na hora de imprimir, pelo Layout."
+   ],
+   [
+    "Qual escala usar para imprimir uma planta baixa?",
+    "Plantas residenciais costumam sair em 1:50 ou 1:100, dependendo do tamanho do imóvel e da folha. O importante é a escala estar indicada na prancha."
+   ]
+  ]
+ },
+ {
+  "slug": "rolamento-esquentando-causas",
+  "produto": "curso-mecanica-industrial",
+  "data": "2026-12-17",
+  "titulo": "Rolamento esquentando ou fazendo barulho: causas e o que checar na máquina",
+  "seo_titulo": "Rolamento esquentando ou com barulho? Causas | Afil",
+  "seo_desc": "Rolamento da máquina esquentando ou fazendo barulho? Veja as causas mais comuns, o que checar antes de trocar e os erros que fazem ele quebrar de novo.",
+  "h1": "O rolamento da máquina está <span>esquentando ou fazendo barulho</span>?",
+  "lead": "Rolamento quente ou barulhento é aviso de que algo está errado. Trocar a peça sem achar a causa costuma levar à mesma parada semanas depois.",
+  "oferta_texto": "Para mecânico, eletricista de manutenção e operador que quer entender a máquina por dentro: aulas práticas e explicadas, material de apoio, suporte para dúvidas e certificado, com 365 dias de acesso.",
+  "corpo": [
+   [
+    "p",
+    "Rolamento é uma das peças que mais param máquina na fábrica. Motor, bomba, redutor, ventilador, esteira: quase tudo que gira tem rolamento. Quando ele começa a esquentar, chiar ou roncar, ainda dá tempo de agir. Se esperar, ele trava, danifica o eixo ou o alojamento e a parada fica bem maior."
+   ],
+   [
+    "p",
+    "A boa notícia é que as causas se repetem. Fabricantes de rolamentos apontam quase sempre os mesmos culpados: lubrificação errada, desalinhamento, sujeira, montagem mal feita e carga além do previsto."
+   ],
+   [
+    "p",
+    "Por isso, antes de pedir um rolamento novo no almoxarifado, vale gastar alguns minutos investigando. A peça trocada sem corrigir a causa vai sofrer exatamente do mesmo jeito."
+   ],
+   [
+    "h2",
+    "Por que o rolamento esquenta"
+   ],
+   [
+    "ul",
+    [
+     [
+      "Graxa em excesso.",
+      "Parece cuidado, mas encher o rolamento de graxa aumenta o atrito interno e a temperatura sobe. Use a quantidade e o intervalo que o fabricante da máquina indica."
+     ],
+     [
+      "Graxa de menos ou vencida.",
+      "Sem película de lubrificante, metal encosta em metal. Graxa velha, endurecida ou misturada com outra incompatível também perde a função."
+     ],
+     [
+      "Montagem incorreta.",
+      "Rolamento montado a marteladas, torto ou com ajuste apertado demais no eixo perde a folga interna e trabalha forçado."
+     ],
+     [
+      "Vedação raspando.",
+      "Retentor ou vedação apertando demais gera atrito e calor logo no início do funcionamento."
+     ],
+     [
+      "Carga acima do normal.",
+      "Correia esticada demais, acoplamento forçado ou peso fora do previsto empurram o rolamento além do que ele aguenta."
+     ]
+    ]
+   ],
+   [
+    "h2",
+    "Por que o rolamento faz barulho"
+   ],
+   [
+    "ul",
+    [
+     [
+      "Sujeira dentro.",
+      "Poeira, cavaco, areia ou água que entram pela vedação marcam as pistas e geram ronco ou estalos."
+     ],
+     [
+      "Desalinhamento.",
+      "Eixo e mancal fora de linha fazem o rolamento trabalhar torto. O barulho costuma vir junto com vibração."
+     ],
+     [
+      "Lubrificação inadequada.",
+      "Falta de graxa costuma dar chiado agudo e metálico."
+     ],
+     [
+      "Desgaste avançado.",
+      "Quando as pistas já estão descascando, o ruído fica irregular e aumenta com o tempo."
+     ]
+    ]
+   ],
+   [
+    "dica",
+    "Segurança primeiro: antes de pôr a mão, desligue a máquina, bloqueie a energia e sinalize que há manutenção em andamento. Nunca encoste a mão em rolamento ou eixo girando para sentir temperatura ou vibração."
+   ],
+   [
+    "h2",
+    "O que checar antes de trocar a peça"
+   ],
+   [
+    "ol",
+    [
+     "Compare a temperatura com a de um mancal igual que está bom. Um termômetro infravermelho ajuda muito.",
+     "Veja quando e como foi a última lubrificação: tipo de graxa, quantidade e quem fez.",
+     "Confira a tensão da correia ou o alinhamento do acoplamento.",
+     "Olhe a vedação e o entorno: tem graxa escorrendo, pó acumulado, sinal de água?",
+     "Escute o ruído com a máquina em funcionamento normal e anote se ele muda com a carga ou com a velocidade.",
+     "Se trocar o rolamento, guarde o velho e observe as marcas nas pistas. Elas mostram se o problema foi sujeira, falta de graxa ou desalinhamento."
+    ]
+   ],
+   [
+    "oferta"
+   ],
+   [
+    "h2",
+    "Erros que fazem o rolamento novo quebrar de novo"
+   ],
+   [
+    "ul",
+    [
+     "Montar com martelo batendo direto no anel ou na gaiola.",
+     "Não corrigir o alinhamento ou a tensão da correia que causou a falha.",
+     "Completar com graxa diferente sem saber se é compatível com a que já está lá.",
+     "Deixar o rolamento novo aberto em bancada suja antes de montar.",
+     "Trocar só a peça e não anotar nada, sem histórico para a próxima vez."
+    ]
+   ],
+   [
+    "h2",
+    "Da troca na correria para a manutenção que evita parada"
+   ],
+   [
+    "p",
+    "Quem só troca peça quando a máquina para vive apagando incêndio. A manutenção preventiva muda o jogo: rota de lubrificação com graxa e quantidade certas, inspeção de temperatura e ruído em dia, alinhamento conferido na montagem e histórico de cada equipamento. Com isso, o rolamento avisa antes, e a troca é feita na hora planejada, não no meio da produção."
+   ],
+   [
+    "p",
+    "Para chegar nesse nível, o caminho é entender como a máquina funciona por dentro: como os esforços passam pelo eixo, por que a folga importa, como cada componente se desgasta. É o que separa quem espera alguém resolver de quem resolve a parada."
+   ]
+  ],
+  "faq": [
+   [
+    "Rolamento quente é sempre defeito?",
+    "Não. Todo rolamento trabalha um pouco aquecido. O sinal de alerta é a temperatura subir acima do normal daquele equipamento ou de um mancal igual, ou continuar subindo com o tempo."
+   ],
+   [
+    "Colocar mais graxa resolve o barulho?",
+    "Só se o problema for falta de graxa. Excesso também causa aquecimento. Siga a quantidade e o intervalo indicados pelo fabricante da máquina."
+   ],
+   [
+    "Dá para reaproveitar rolamento depois de desmontar?",
+    "Rolamento removido à força ou com marcas nas pistas deve ser trocado. Na dúvida, troque e corrija a causa."
+   ]
+  ]
+ },
+ {
+  "slug": "como-fazer-pestana-no-violao",
+  "produto": "curso-de-violao-online",
+  "data": "2026-12-17",
+  "titulo": "Como fazer pestana no violão sem o som sair abafado",
+  "seo_titulo": "Como fazer pestana no violão sem som abafado | Afil",
+  "seo_desc": "A pestana sai abafada, dói o dedo e você trava no Fá? Veja a posição certa do indicador e do polegar, os erros mais comuns e exercícios para limpar o som.",
+  "h1": "A pestana no violão <span>sai abafada e dói o dedo</span>?",
+  "lead": "Quase todo mundo trava na pestana. O problema raramente é falta de força: é posição. Veja como ajustar o dedo, o polegar e o braço.",
+  "oferta_texto": "Para quem já desistiu do violão ou travou nos acordes: o Método Tríade começa do zero, com as primeiras músicas logo no início, e segue passo a passo até a pestana, em mais de 70 horas de aulas.",
+  "corpo": [
+   [
+    "p",
+    "Pestana é quando o dedo indicador prende várias cordas ao mesmo tempo na mesma casa. É ela que permite tocar acordes como Fá, Si menor e muitos outros. Também é o ponto em que muita gente desiste do violão, porque as cordas zumbem, o som sai abafado e a mão dói."
+   ],
+   [
+    "p",
+    "A boa notícia: a pestana depende muito mais de técnica do que de força. Ajustando alguns detalhes, ela começa a sair limpa."
+   ],
+   [
+    "p",
+    "Antes de culpar a sua mão, confira cada um dos pontos abaixo. Em geral é um detalhe só que está abafando uma ou duas cordas."
+   ],
+   [
+    "h2",
+    "Por que a pestana sai abafada"
+   ],
+   [
+    "ul",
+    [
+     [
+      "Dedo longe do traste.",
+      "Quanto mais longe do traste (a barrinha de metal), mais força você precisa e mais as cordas zumbem."
+     ],
+     [
+      "Parte carnuda do dedo.",
+      "A parte macia do indicador, e as dobras das articulações, abafam algumas cordas."
+     ],
+     [
+      "Polegar apertando como pinça.",
+      "Espremer o braço do violão cansa a mão e não aumenta a pressão onde importa."
+     ],
+     [
+      "Outros dedos encostando.",
+      "Às vezes o problema não é a pestana, é o dedo médio ou anelar deitado tocando a corda de baixo."
+     ],
+     [
+      "Cordas altas demais.",
+      "Violão com as cordas muito altas em relação ao braço deixa a pestana muito mais difícil para qualquer pessoa."
+     ]
+    ]
+   ],
+   [
+    "h2",
+    "A posição certa, passo a passo"
+   ],
+   [
+    "ol",
+    [
+     "Deite o indicador logo atrás do traste, bem perto, sem ficar em cima dele.",
+     "Gire o dedo levemente para o lado do polegar. Assim você usa a lateral mais firme do dedo, e não a parte carnuda.",
+     "Apoie o polegar atrás do braço, mais ou menos na altura do dedo médio. Ele serve de apoio, não de alicate.",
+     "Em vez de apertar com o polegar, puxe levemente o cotovelo para trás. O peso do braço faz a pressão.",
+     "Toque corda por corda, devagar, e veja qual está abafando. Ajuste só aquele ponto.",
+     "Depois, encaixe os outros dedos do acorde com a ponta, bem arqueados."
+    ]
+   ],
+   [
+    "dica",
+    "Comece a treinar a pestana na 5ª casa, não na 1ª. Lá as cordas ficam mais baixas e a pressão é menor. Quando sair limpa, vá descendo uma casa por vez."
+   ],
+   [
+    "oferta"
+   ],
+   [
+    "h2",
+    "Exercícios para a pestana sair limpa"
+   ],
+   [
+    "ul",
+    [
+     [
+      "Só a pestana.",
+      "Faça a pestana sem os outros dedos e toque corda por corda até todas soarem."
+     ],
+     [
+      "Aperta e solta.",
+      "Monte a pestana, aperte o necessário para soar, solte sem tirar o dedo da corda e repita. Isso ensina a usar só a força que precisa."
+     ],
+     [
+      "Formato que anda.",
+      "Monte o formato do Mi maior com os dedos médio, anelar e mínimo e a pestana na frente. Mova pela escala: na 1ª casa é Fá, na 3ª é Sol, na 5ª é Lá."
+     ],
+     [
+      "Troca lenta.",
+      "Alterne entre um acorde aberto e um com pestana bem devagar, aumentando a velocidade aos poucos."
+     ]
+    ]
+   ],
+   [
+    "h2",
+    "Meia pestana: o atalho enquanto você treina"
+   ],
+   [
+    "p",
+    "Na meia pestana o indicador prende só duas a quatro cordas, e não todas. Muita música dá para tocar com o Fá simplificado, com meia pestana, enquanto a pestana completa amadurece. Assim você não para de tocar as músicas que gosta só por causa de um acorde."
+   ],
+   [
+    "h2",
+    "Dor é normal? Até onde"
+   ],
+   [
+    "p",
+    "Nas primeiras semanas a ponta dos dedos fica sensível, e isso passa com o treino. Dor forte no punho ou no antebraço não é normal: sinal de que você está apertando demais ou com o punho muito dobrado. Pare, descanse e prefira treinos curtos todos os dias em vez de uma hora seguida uma vez por semana."
+   ],
+   [
+    "p",
+    "Se mesmo com a posição certa a pestana continua impossível, vale levar o violão a um luthier para verificar a altura das cordas. Uma regulagem simples muda muito a vida de quem está começando."
+   ]
+  ],
+  "faq": [
+   [
+    "Quanto tempo leva para aprender a fazer pestana?",
+    "Varia de pessoa para pessoa e do tempo de treino. Treinar um pouco todos os dias, com a posição certa, rende mais do que treinar muito de vez em quando."
+   ],
+   [
+    "Preciso de muita força na mão?",
+    "Não. A pestana depende mais de posição do dedo e do peso do braço do que de força. Apertar demais só cansa."
+   ],
+   [
+    "Pode ser culpa do violão?",
+    "Pode. Cordas muito altas deixam a pestana bem mais difícil. Um luthier consegue avaliar e regular o instrumento."
+   ]
+  ]
+ },
+ {
+  "slug": "bolha-na-resina-epoxi-como-evitar",
+  "produto": "curso-de-resina-epoxi",
+  "data": "2026-12-17",
+  "titulo": "Bolha na resina epóxi: por que aparece e como evitar na próxima peça",
+  "seo_titulo": "Bolha na resina epóxi: como evitar e tirar | Afil",
+  "seo_desc": "Sua peça de resina epóxi saiu cheia de bolhas? Veja as causas, do jeito de misturar à resina fria, e o passo a passo para a próxima peça sair limpa.",
+  "h1": "Sua peça de resina epóxi <span>saiu cheia de bolhas</span>?",
+  "lead": "Bolha é o problema mais comum de quem começa no epóxi, e quase sempre tem causa clara. Veja o que provoca e como evitar sem desperdiçar material.",
+  "oferta_texto": "Para quem tem medo de errar e perder resina: a Escola do Epóxi 2.0 é um curso de resina epóxi para aprender a trabalhar com o material e criar peças para decorar ou vender.",
+  "corpo": [
+   [
+    "p",
+    "Você mede, mistura, despeja com cuidado e, no dia seguinte, a peça está cheia de bolhinhas presas dentro. Dá raiva, porque resina não é barata. A boa notícia é que bolha não é azar: ela vem de poucos motivos, e quase todos dá para controlar."
+   ],
+   [
+    "p",
+    "Vale lembrar que cada resina tem suas próprias regras de proporção, tempo de trabalho e espessura máxima. Ler a embalagem antes de começar evita metade dos problemas. O resto vem dos cuidados abaixo."
+   ],
+   [
+    "h2",
+    "De onde vêm as bolhas"
+   ],
+   [
+    "ul",
+    [
+     [
+      "Mistura rápida demais.",
+      "Bater a resina como se fosse bolo puxa ar para dentro. Furadeira em alta rotação piora."
+     ],
+     [
+      "Resina fria.",
+      "Resina gelada fica grossa e o ar não consegue subir até a superfície. Em dia frio, o problema aparece mais."
+     ],
+     [
+      "Material poroso.",
+      "Madeira crua, flores secas, conchas e pedras têm ar dentro. Quando a resina cobre, esse ar sai e forma bolhas."
+     ],
+     [
+      "Camada grossa demais.",
+      "Quanto mais funda a camada, mais longe a bolha precisa viajar para sair. Algumas resinas não são feitas para camada grossa."
+     ],
+     [
+      "Despejar do alto.",
+      "Derramar de longe faz a resina dobrar sobre si mesma e prender ar."
+     ]
+    ]
+   ],
+   [
+    "h2",
+    "Passo a passo para a próxima peça sair limpa"
+   ],
+   [
+    "ol",
+    [
+     "Trabalhe num ambiente sem frio e sem umidade alta. Se o frasco estiver gelado, aqueça o frasco fechado em banho-maria morno antes de abrir. Não exagere: resina quente cura mais rápido.",
+     "Meça a proporção exata que o fabricante indica, em peso ou volume, conforme a embalagem.",
+     "Misture devagar, com palito largo, raspando laterais e fundo do copo pelo tempo indicado pelo fabricante.",
+     "Deixe a mistura descansar alguns minutos no copo para as bolhas maiores subirem, se a instrução da resina permitir.",
+     "Despeje perto da peça, em fio fino e constante.",
+     "Respeite a espessura máxima por camada indicada para a sua resina. Precisa de mais altura? Faça em camadas."
+    ]
+   ],
+   [
+    "oferta"
+   ],
+   [
+    "h2",
+    "Madeira e flores: sele antes"
+   ],
+   [
+    "p",
+    "Em peças com madeira, como tábuas e mesas, passe antes uma camada fina de resina com pincel para selar os poros. Espere curar, lixe de leve, limpe e só depois faça o despejo principal. Com flores secas e outros elementos porosos, o mesmo princípio vale: uma camada fina por fora antes de afundar a peça na resina reduz muito as bolhas que sobem depois."
+   ],
+   [
+    "h2",
+    "Como tirar as bolhas que subiram"
+   ],
+   [
+    "ul",
+    [
+     [
+      "Soprador térmico ou maçarico culinário.",
+      "Passe rápido, a alguns centímetros da superfície, sem parar num ponto. O calor estoura as bolhas da superfície. Repita depois de alguns minutos se aparecerem novas."
+     ],
+     [
+      "Palito.",
+      "Bolhas grandes e isoladas podem ser estouradas com a ponta de um palito."
+     ],
+     [
+      "Secador de cabelo não é o ideal.",
+      "Ele aquece pouco e sopra poeira para dentro da peça."
+     ]
+    ]
+   ],
+   [
+    "dica",
+    "Segurança: use luvas nitrílicas, trabalhe em local ventilado e proteja os olhos. Resina não curada irrita a pele. Com maçarico, cuidado redobrado com chama perto de copos, panos e materiais inflamáveis, e nunca deixe a chama parada sobre a peça."
+   ],
+   [
+    "h2",
+    "Erros comuns de quem está começando"
+   ],
+   [
+    "ul",
+    [
+     "Mudar a proporção \"no olho\" para render mais. A peça pode ficar mole ou grudenta para sempre.",
+     "Misturar pouco tempo com medo de fazer bolha. Resina mal misturada não cura direito.",
+     "Usar resina de camada fina em peça funda.",
+     "Deixar a peça curando em lugar com poeira e insetos, sem cobertura.",
+     "Desenformar antes do tempo de cura indicado."
+    ]
+   ],
+   [
+    "p",
+    "Com essas regras, a maioria das bolhas some. O resto é prática: cada resina tem seu tempo de trabalho e seu comportamento, e quem domina o básico perde muito menos material."
+   ],
+   [
+    "p",
+    "Uma dica final para não desperdiçar: antes de uma peça grande, faça um teste pequeno com a mesma resina, no mesmo ambiente. Em poucos gramas você descobre se a mistura está boa, se o tempo de trabalho é suficiente e se as bolhas sobem sozinhas, sem arriscar o material todo."
+   ]
+  ],
+  "faq": [
+   [
+    "Dá para tirar bolha depois que a resina curou?",
+    "Não dá para tirar de dentro. Bolhas na superfície podem ser lixadas e cobertas com uma nova camada fina de resina."
+   ],
+   [
+    "Por que a resina fica com bolha mesmo misturando devagar?",
+    "As causas mais comuns são resina fria, material poroso soltando ar e camada grossa demais para aquele tipo de resina."
+   ],
+   [
+    "Posso usar secador de cabelo no lugar do soprador?",
+    "Funciona pouco e pode jogar poeira na peça. Soprador térmico ou maçarico culinário, passados rapidamente, dão melhor resultado."
+   ]
+  ]
+ },
+ {
+  "slug": "henna-na-sobrancelha-nao-pegou",
+  "produto": "curso-design-de-sobrancelhas",
+  "data": "2026-12-17",
+  "titulo": "Henna na sobrancelha não pegou ou saiu em poucos dias? Veja o porquê",
+  "seo_titulo": "Henna na sobrancelha não pegou? Causas comuns | Afil",
+  "seo_desc": "A henna na sobrancelha não pegou, ficou falhada ou saiu em poucos dias? Veja as causas mais comuns, o preparo da pele e os cuidados depois da aplicação.",
+  "h1": "A henna na sobrancelha <span>não pegou ou saiu rápido</span>?",
+  "lead": "Henna falhada quase sempre tem a ver com preparo da pele, mistura ou cuidados depois. Veja o que checar antes da próxima aplicação.",
+  "oferta_texto": "Para quem quer aprender sobrancelha do zero ou trabalhar por conta própria: design de sobrancelhas, henna, epilação e cílios em mais de 70 aulas, do básico ao avançado, com apostilas e 10 certificados.",
+  "corpo": [
+   [
+    "p",
+    "Você aplica a henna, espera o tempo, remove e o resultado vem fraco, manchado ou some em poucos dias. Isso acontece tanto em casa quanto com quem está começando a atender. Na maioria das vezes, a causa está em um destes pontos: pele, mistura, tempo ou cuidados depois."
+   ],
+   [
+    "p",
+    "Também conta o tipo de pele de cada pessoa. A mesma henna, aplicada do mesmo jeito, pode durar bem menos numa pele oleosa do que numa pele seca. Por isso não existe uma resposta única para todo mundo, mas existe um roteiro para descobrir o que falhou."
+   ],
+   [
+    "h2",
+    "Por que a henna não pega"
+   ],
+   [
+    "ul",
+    [
+     [
+      "Pele oleosa ou com resíduo.",
+      "Oleosidade, creme, protetor solar ou maquiagem formam uma barreira. A henna não fixa bem e desbota mais rápido."
+     ],
+     [
+      "Mistura fora do ponto.",
+      "Pó demais e pouco líquido deixam a pasta seca e o resultado falhado. Líquido demais deixa a pasta escorrer e a cor fraca."
+     ],
+     [
+      "Mistura velha.",
+      "Henna preparada muito antes da aplicação pode oxidar e mudar de cor."
+     ],
+     [
+      "Tempo de pausa curto.",
+      "Tirar antes do tempo indicado pelo fabricante deixa a cor clara."
+     ],
+     [
+      "Camada fina demais.",
+      "Pasta passada muito rala não tinge a pele por igual."
+     ]
+    ]
+   ],
+   [
+    "h2",
+    "Por que a henna sai em poucos dias"
+   ],
+   [
+    "p",
+    "Se a cor ficou boa no dia, mas sumiu rápido, o problema provavelmente está nos dias seguintes à aplicação, e não na técnica. Veja os motivos mais comuns:"
+   ],
+   [
+    "ul",
+    [
+     "Molhar, esfregar ou lavar a área logo depois da aplicação.",
+     "Usar sabonete esfoliante, ácidos ou demaquilante oleoso sobre as sobrancelhas.",
+     "Pele naturalmente oleosa, que costuma segurar a cor por menos tempo.",
+     "Sol, piscina e mar com frequência nos dias seguintes."
+    ]
+   ],
+   [
+    "dica",
+    "Antes de aplicar, faça o teste de sensibilidade indicado pelo fabricante da henna. Não aplique em pele com ferida, irritação, espinha inflamada ou descamação. Se aparecer coceira forte, vermelhidão, inchaço ou bolhas, remova o produto, não reaplique e procure um dermatologista. Inchaço no rosto ou falta de ar é caso de atendimento de urgência."
+   ],
+   [
+    "oferta"
+   ],
+   [
+    "h2",
+    "Passo a passo de preparo para a henna fixar melhor"
+   ],
+   [
+    "ol",
+    [
+     "Limpe a região com produto adequado para tirar oleosidade e resíduos de maquiagem.",
+     "Seque bem a pele antes de aplicar.",
+     "Prepare a mistura seguindo exatamente a proporção e o tempo de descanso da embalagem.",
+     "Aplique uma camada uniforme, nem rala nem grossa demais, respeitando o desenho.",
+     "Respeite o tempo de pausa indicado pelo fabricante.",
+     "Remova com cuidado, sem esfregar com força."
+    ]
+   ],
+   [
+    "h2",
+    "Cuidados nos dias seguintes"
+   ],
+   [
+    "p",
+    "Nas primeiras horas, evite molhar e esfregar a região. Nos dias seguintes, lave o rosto com delicadeza, sem esfoliar as sobrancelhas, e evite passar ácidos e produtos oleosos direto em cima delas. Sol forte, piscina e mar também ajudam a cor a sumir mais rápido."
+   ],
+   [
+    "ul",
+    [
+     [
+      "Primeiras horas.",
+      "Nada de água, toalha esfregando ou maquiagem em cima."
+     ],
+     [
+      "Lavagem do rosto.",
+      "Use movimentos leves e evite esponjas e esfoliantes na região."
+     ],
+     [
+      "Skincare.",
+      "Desvie das sobrancelhas ao passar ácidos, clareadores e óleos."
+     ],
+     [
+      "Retoque.",
+      "Espere a cor sair antes de reaplicar. Henna em cima de henna, toda semana, sobrecarrega a pele."
+     ]
+    ]
+   ],
+   [
+    "h2",
+    "Quando o problema é técnica"
+   ],
+   [
+    "p",
+    "Se a henna pega mas o desenho fica torto, grosso demais ou sem combinar com o rosto, o problema não é o produto, é o design. Medir as proporções do rosto, definir início, arco e fim da sobrancelha e saber quando fazer epilação antes da henna é técnica que se aprende. E é aí que está a diferença entre fazer em si mesma e conseguir atender clientes com segurança, sabendo até quando não aplicar o produto."
+   ],
+   [
+    "p",
+    "Quem atende também precisa explicar os cuidados para a cliente. Uma orientação clara no fim do atendimento, de preferência por escrito, evita a reclamação de que a henna saiu em dois dias e faz a cliente voltar para a manutenção."
+   ]
+  ],
+  "faq": [
+   [
+    "Quanto tempo a henna dura na sobrancelha?",
+    "Depende do tipo de pele e dos cuidados. Em pele oleosa costuma durar menos. Molhar e esfregar logo depois da aplicação também reduz a duração."
+   ],
+   [
+    "Posso molhar a sobrancelha depois da henna?",
+    "O ideal é evitar molhar e esfregar nas primeiras horas, e seguir a orientação do fabricante do produto."
+   ],
+   [
+    "Henna na sobrancelha pode dar alergia?",
+    "Pode. Por isso o teste de sensibilidade antes é importante. Se houver reação, não reaplique e procure um dermatologista."
+   ]
+  ]
+ },
+ {
+  "slug": "como-ser-instalador-de-energia-solar",
+  "produto": "curso-instalador-solar-e-eletricista",
+  "data": "2026-12-17",
+  "titulo": "Como ser instalador de energia solar: o que precisa saber para começar",
+  "seo_titulo": "Como ser instalador de energia solar do zero | Afil",
+  "seo_desc": "Quer trabalhar com energia solar e não sabe por onde começar? Veja o que o instalador faz, a base de elétrica, as NRs exigidas e os primeiros passos.",
+  "h1": "Quer trabalhar com energia solar mas <span>não sabe por onde começar</span>?",
+  "lead": "Instalador solar não é só quem parafusa placa no telhado. Veja o que o trabalho envolve, qual base você precisa e como dar os primeiros passos.",
+  "oferta_texto": "Três cursos num pacote para quem quer entrar na área: instalador de sistemas de energia solar, eletricista predial e residencial e gestor de obras.",
+  "corpo": [
+   [
+    "p",
+    "Placas solares aparecem em casas, comércios e galpões em todo o Brasil, e cada sistema precisa de alguém para instalar e fazer manutenção. É uma profissão técnica com procura, que não exige faculdade para quem trabalha na instalação. Mas exige base de elétrica e cuidado com segurança, porque o serviço envolve eletricidade e telhado."
+   ],
+   [
+    "p",
+    "A boa notícia é que dá para começar do zero, desde que na ordem certa: primeiro elétrica, depois segurança, depois o sistema solar e, por fim, prática em campo com quem já faz. Pular etapas é o caminho mais rápido para acidente e retrabalho."
+   ],
+   [
+    "h2",
+    "O que o instalador solar faz"
+   ],
+   [
+    "ul",
+    [
+     [
+      "Fixa a estrutura e os módulos.",
+      "Monta os suportes no telhado ou no solo e prende as placas na posição do projeto."
+     ],
+     [
+      "Faz a parte elétrica.",
+      "Passa os cabos, liga os módulos entre si, instala o inversor e os dispositivos de proteção e faz o aterramento."
+     ],
+     [
+      "Testa e entrega.",
+      "Confere as medições, liga o sistema e verifica se o inversor está gerando."
+     ],
+     [
+      "Faz manutenção.",
+      "Limpeza, inspeção de conexões e verificação de falhas apontadas pelo inversor."
+     ]
+    ]
+   ],
+   [
+    "h2",
+    "A base de elétrica vem antes da placa"
+   ],
+   [
+    "p",
+    "Quem pula a elétrica básica tem dificuldade na energia solar. Você precisa entender tensão, corrente, potência, bitola de cabo, disjuntor, aterramento e como ler um quadro de distribuição. Também precisa saber medir com multímetro e reconhecer uma instalação perigosa. Por isso muita gente começa como eletricista residencial e depois parte para o solar."
+   ],
+   [
+    "p",
+    "Essa base também amplia o que você pode oferecer. Quem domina elétrica residencial e predial consegue atender a parte de quadro, tomadas e iluminação do mesmo cliente que pediu o sistema solar, e não fica parado entre uma instalação e outra."
+   ],
+   [
+    "dica",
+    "Segurança: módulos solares geram tensão sempre que recebem luz, mesmo com o disjuntor desligado. Nunca mexa em conexões sem seguir os procedimentos de desligamento e bloqueio, use os equipamentos de proteção e, em serviço maior, trabalhe com profissional habilitado."
+   ],
+   [
+    "h2",
+    "Normas de segurança: NR-10 e NR-35"
+   ],
+   [
+    "ul",
+    [
+     [
+      "NR-10.",
+      "É a norma de segurança em instalações e serviços com eletricidade. O treinamento é exigido para quem trabalha com elétrica."
+     ],
+     [
+      "NR-35.",
+      "É a norma de trabalho em altura. Quem sobe em telhado para instalar placa precisa do treinamento e dos equipamentos certos, como cinto e linha de vida."
+     ]
+    ]
+   ],
+   [
+    "oferta"
+   ],
+   [
+    "h2",
+    "Projeto e homologação: onde entra o responsável técnico"
+   ],
+   [
+    "p",
+    "Para o sistema ser ligado à rede, a distribuidora de energia precisa aprovar o projeto. Essa etapa exige um profissional habilitado como responsável técnico, com o documento de responsabilidade técnica do conselho da sua área. Muitos instaladores trabalham em parceria com empresas integradoras ou com um engenheiro ou técnico que assina o projeto, enquanto eles cuidam da execução."
+   ],
+   [
+    "h2",
+    "Primeiros passos para entrar na área"
+   ],
+   [
+    "ol",
+    [
+     "Aprenda elétrica residencial e predial, com prática de medição e montagem de quadro.",
+     "Estude como funciona um sistema solar conectado à rede: módulos, inversor, proteções e aterramento.",
+     "Faça os treinamentos de NR-10 e NR-35 antes de ir para campo.",
+     "Procure acompanhar instalações com uma equipe experiente ou uma integradora da sua região.",
+     "Aprenda a organizar a obra: material, prazo e equipe. Erro de planejamento atrasa entrega e gera retrabalho."
+    ]
+   ],
+   [
+    "h2",
+    "Erros comuns de quem está começando"
+   ],
+   [
+    "ul",
+    [
+     "Subir no telhado sem treinamento e sem equipamento de proteção.",
+     "Usar cabo, conector ou proteção fora do especificado no projeto.",
+     "Achar que energia solar é só parafusar placa e esquecer a parte elétrica.",
+     "Não planejar a obra e descobrir no telhado que faltou material."
+    ]
+   ],
+   [
+    "p",
+    "Gestão de obra parece assunto de engenheiro, mas faz diferença no dia a dia do instalador: lista de material conferida antes de sair, ordem das etapas definida, equipe sabendo o que cada um faz e prazo realista para o cliente. Uma instalação bem organizada termina no dia combinado, sem volta ao telhado para buscar o que faltou."
+   ]
+  ],
+  "faq": [
+   [
+    "Precisa de faculdade para ser instalador solar?",
+    "Para trabalhar na instalação, não. Mas o projeto e a homologação precisam de um responsável técnico habilitado, que pode ser um parceiro."
+   ],
+   [
+    "Quais cursos de segurança são exigidos?",
+    "Os principais são NR-10, para serviços com eletricidade, e NR-35, para trabalho em altura."
+   ],
+   [
+    "Preciso saber elétrica antes?",
+    "Sim. A base de elétrica residencial e predial é o que permite entender e montar a parte elétrica do sistema solar."
+   ]
+  ]
+ },
+ {
+  "slug": "massa-de-salgado-grudando-na-maquina",
+  "produto": "receitas-de-salgados-para-vender",
+  "data": "2026-12-17",
+  "titulo": "Massa de salgado grudando ou quebrando na máquina: causas e como acertar",
+  "seo_titulo": "Massa de salgado grudando ou quebrando na máquina | Afil",
+  "seo_desc": "A massa gruda na modeladora ou o salgado sai rachado da máquina? Veja as causas, o ponto certo da massa e do recheio e os erros que travam a produção.",
+  "h1": "A massa de salgado <span>gruda ou quebra na máquina</span>?",
+  "lead": "Máquina de salgados só rende quando a massa e o recheio estão no ponto. Veja o que costuma dar errado e como acertar antes da próxima fornada.",
+  "oferta_texto": "Para quem comprou a máquina e não sabe o que produzir: 11 apostilas digitais com receitas e dicas para iniciar no mercado de salgados, cartilha de churros, salgados fit e nhoque na modeladora.",
+  "corpo": [
+   [
+    "p",
+    "A máquina de salgados promete produção rápida e salgados todos do mesmo tamanho. Na prática, muita gente desanima nas primeiras tentativas: a massa gruda no bocal, sai rasgada, o recheio vaza ou o salgado racha na fritura. Quase sempre o problema não é a máquina, é o ponto da massa e do recheio."
+   ],
+   [
+    "p",
+    "A máquina só modela o que você coloca nela. Se a massa está mole, ela gruda. Se está seca, ela racha. Se o recheio está molhado, ele vaza. Acertando esses três pontos, a produção flui e o salgado sai igual do primeiro ao último."
+   ],
+   [
+    "h2",
+    "Por que a massa gruda na máquina"
+   ],
+   [
+    "ul",
+    [
+     [
+      "Massa mole demais.",
+      "Faltou farinha ou faltou cozimento. A massa precisa cozinhar até soltar do fundo da panela e ficar lisa e brilhante."
+     ],
+     [
+      "Massa ainda quente.",
+      "Massa quente fica mole e pegajosa. Ela precisa esfriar antes de ir para a máquina, sempre conforme a orientação do fabricante do seu equipamento."
+     ],
+     [
+      "Massa sem sovar.",
+      "Depois de fria, a massa precisa ser sovada até ficar lisa e uniforme. Pedaços duros misturados com partes moles atrapalham o fluxo."
+     ],
+     [
+      "Peças sujas de massa velha.",
+      "Restos de massa seca nos bocais e roscas seguram a massa nova. Limpe bem entre um lote e outro."
+     ]
+    ]
+   ],
+   [
+    "h2",
+    "Por que o salgado sai quebrado ou rachado"
+   ],
+   [
+    "ul",
+    [
+     [
+      "Massa seca demais.",
+      "Cozinhou demais ou ficou com farinha a mais. A massa fica quebradiça e rasga na saída."
+     ],
+     [
+      "Massa ressecada por fora.",
+      "Massa esfriando destampada forma uma casca. Cubra com filme ou pano limpo enquanto esfria."
+     ],
+     [
+      "Recheio molhado ou quente.",
+      "Recheio com caldo ou ainda quente amolece a massa por dentro e vaza. Use recheio frio e bem escorrido."
+     ],
+     [
+      "Recheio em pedaços grandes.",
+      "Pedaços grandes entopem o bico e furam a massa. Desfie ou pique fino."
+     ]
+    ]
+   ],
+   [
+    "oferta"
+   ],
+   [
+    "h2",
+    "O ponto certo, passo a passo"
+   ],
+   [
+    "p",
+    "Cada receita tem sua medida, mas o roteiro abaixo vale para a maioria das massas cozidas usadas em máquina:"
+   ],
+   [
+    "ol",
+    [
+     "Cozinhe a massa em fogo baixo, mexendo sempre, até soltar do fundo da panela e ficar brilhante.",
+     "Espalhe a massa em camada fina numa superfície lisa e cubra para não formar casca.",
+     "Quando estiver fria, sove até ficar lisa, macia e sem grumos.",
+     "Prepare o recheio antes, deixe esfriar por completo e escorra bem o caldo.",
+     "Faça um teste com poucos salgados e ajuste: se gruda, a massa está mole; se racha, está seca.",
+     "Mantenha bocais e roscas limpos durante a produção."
+    ]
+   ],
+   [
+    "dica",
+    "Desligue a máquina da tomada antes de limpar ou desmontar bocais e roscas, e nunca coloque a mão dentro do equipamento em funcionamento. Na fritura, cuidado com o óleo quente: fique perto da panela e mantenha crianças longe."
+   ],
+   [
+    "h2",
+    "Erros que travam a produção"
+   ],
+   [
+    "ul",
+    [
+     "Mudar a receita na hora, jogando farinha ou água sem medir.",
+     "Começar a produção sem testar a massa e o recheio.",
+     "Fazer tudo de uma vez e deixar a massa ressecar esperando a vez.",
+     "Fritar com o óleo frio, o que deixa o salgado encharcado e mole.",
+     "Cardápio com um sabor só, que limita quem compra."
+    ]
+   ],
+   [
+    "p",
+    "Outro cuidado é anotar tudo. Quando um lote sai perfeito, registre a receita, o tempo de cozimento e como estava a massa na hora de colocar na máquina. Na próxima produção, você repete o que deu certo em vez de tentar acertar de novo."
+   ],
+   [
+    "h2",
+    "Variedade é o que faz o cliente voltar"
+   ],
+   [
+    "p",
+    "Quando a massa está no ponto, a máquina deixa de ser problema e vira aliada. O próximo passo é o cardápio: salgados tradicionais, opções fit para quem pede algo mais leve, churros para o doce e até nhoque feito na modeladora aproveitam o mesmo equipamento. Ter receitas testadas economiza ingrediente e evita perder fornada aprendendo no erro."
+   ]
+  ],
+  "faq": [
+   [
+    "A massa vai quente ou fria para a máquina?",
+    "Em geral fria e sovada, porque massa quente fica pegajosa. Siga sempre a orientação do fabricante da sua máquina."
+   ],
+   [
+    "Por que o recheio vaza do salgado?",
+    "Normalmente porque está quente, molhado ou em pedaços grandes. Use recheio frio, escorrido e bem picado."
+   ],
+   [
+    "Dá para fazer outros produtos na máquina de salgados?",
+    "Depende do modelo e dos acessórios. Muitas máquinas aceitam bicos para churros e modeladoras para nhoque."
+   ]
+  ]
+ },
+ {
+  "slug": "unha-de-gel-descolando",
+  "produto": "curso-alongamento-de-unhas",
+  "data": "2026-12-17",
+  "titulo": "Unha de gel descolando: por que levanta na cutícula e como evitar",
+  "seo_titulo": "Unha de gel descolando? Causas e como evitar | Afil",
+  "seo_desc": "A unha de gel descola na cutícula ou levanta na ponta poucos dias depois? Veja as causas mais comuns, a preparação certa e o que fazer quando começa a soltar.",
+  "h1": "Sua unha de gel <span>está descolando</span> antes da hora?",
+  "lead": "Quando o alongamento levanta na cutícula ou na ponta em poucos dias, o problema quase sempre começou antes do gel: na preparação da unha. Veja as causas e como evitar.",
+  "oferta_texto": "Combo com dois cursos completos, alongamento em fibra de vidro e em gel, passo a passo da lista de materiais e preparação até o ponto de tensão, o acabamento, a manutenção e a remoção.",
+  "corpo": [
+   [
+    "p",
+    "Um alongamento em gel bem feito costuma ficar firme até a manutenção, que em geral é marcada a cada duas a três semanas. Se ele começa a soltar na primeira semana, alguma etapa falhou. A boa notícia é que as causas se repetem e quase todas têm solução."
+   ],
+   [
+    "h2",
+    "Por que a unha de gel descola"
+   ],
+   [
+    "ul",
+    [
+     [
+      "Preparação incompleta.",
+      "Cutícula grudada na placa, brilho da unha natural que não foi tirado ou pó do lixamento deixado em cima impedem a aderência."
+     ],
+     [
+      "Oleosidade.",
+      "Creme, óleo ou a própria oleosidade da unha fazem o produto escorregar. Por isso se desidrata a unha antes do primer."
+     ],
+     [
+      "Gel encostando na pele.",
+      "Quando o produto toca a cutícula ou as laterais, ele levanta junto com a pele que cresce. É o descolamento mais comum, bem na base."
+     ],
+     [
+      "Cura insuficiente.",
+      "Gel que não secou direito na cabine fica mole por baixo e solta. Siga o tempo indicado pelo fabricante do gel para a sua cabine."
+     ],
+     [
+      "Estrutura fraca.",
+      "Sem o ponto de tensão bem construído, a força da ponta vai toda para a base e o alongamento levanta. Comprimento exagerado piora isso."
+     ],
+     [
+      "Hábitos do dia a dia.",
+      "Usar as unhas como ferramenta, lavar louça sem luva e mexer nas pontinhas forçam o gel."
+     ],
+     [
+      "Manutenção atrasada.",
+      "Com o crescimento da unha natural, o peso da ponta muda e as bordas começam a abrir."
+     ]
+    ]
+   ],
+   [
+    "h2",
+    "A preparação que faz o gel durar"
+   ],
+   [
+    "ol",
+    [
+     "Higienize as mãos e as unhas da cliente e as suas antes de começar.",
+     "Afaste a cutícula com cuidado e retire a pele que fica grudada na placa da unha.",
+     "Lixe de leve a superfície só para tirar o brilho, sem afinar a unha natural.",
+     "Remova todo o pó com uma escovinha limpa.",
+     "Passe o desidratante e, em seguida, o primer, na quantidade indicada pelo fabricante.",
+     "Aplique o gel sem encostar na cutícula nem nas laterais. Deixe uma pequena margem.",
+     "Cure cada camada na cabine pelo tempo indicado e confira se não ficou nenhuma parte mole."
+    ]
+   ],
+   [
+    "dica",
+    "Use base, primer e gel de linhas compatíveis entre si. Misturar produtos que não foram feitos para trabalhar juntos é uma causa frequente de descolamento que parece não ter explicação."
+   ],
+   [
+    "h2",
+    "Erros que aparecem na aplicação"
+   ],
+   [
+    "ul",
+    [
+     "Camada grossa demais de uma vez, que não cura por inteiro.",
+     "Tocar a unha já preparada com os dedos e devolver a oleosidade.",
+     "Tip mal encaixada ou mal lixada no alongamento com tips.",
+     "Curvatura C e ponto de tensão no lugar errado, que concentram a força perto da cutícula.",
+     "Borda livre lixada sem selar, que deixa entrar água."
+    ]
+   ],
+   [
+    "oferta"
+   ],
+   [
+    "h2",
+    "Começou a soltar: o que fazer"
+   ],
+   [
+    "p",
+    "O primeiro impulso é puxar a pontinha. Não puxe. O gel sai levando camadas da unha natural e ela fica fina, sensível e quebradiça. Se a parte solta for pequena, lixe só a borda levantada e agende a manutenção o quanto antes. Se soltou muito, o caminho é a remoção correta, feita com lixa e paciência, e não arrancando."
+   ],
+   [
+    "dica",
+    "Água presa por baixo de um gel descolado pode virar foco de fungos e bactérias. Se a unha natural ficar esverdeada, dolorida, inchada ou com secreção, retire o alongamento e procure um dermatologista. Não aplique produto em unha ou pele com lesão."
+   ],
+   [
+    "h2",
+    "Como a cliente ajuda o alongamento a durar"
+   ],
+   [
+    "ul",
+    [
+     "Usar luvas para lavar louça e fazer faxina.",
+     "Secar bem as mãos depois de lavar.",
+     "Hidratar as cutículas todos os dias, principalmente à noite.",
+     "Não usar as unhas para abrir latas, raspar ou descolar coisas.",
+     "Não roer nem cutucar as bordas.",
+     "Voltar para a manutenção no prazo combinado."
+    ]
+   ],
+   [
+    "p",
+    "Quem trabalha com alongamento sabe que a cliente que volta é a que saiu com a unha firme. Ajustar a preparação costuma resolver a maior parte dos descolamentos, tanto no gel quanto na fibra de vidro."
+   ]
+  ],
+  "faq": [
+   [
+    "Por que a unha de gel descola sempre na cutícula?",
+    "Na maioria das vezes o gel encostou na pele ou ficou cutícula grudada na placa da unha. Quando a pele cresce, o produto levanta junto. Deixar uma pequena margem resolve boa parte dos casos."
+   ],
+   [
+    "Posso colar a parte que soltou com cola de unha?",
+    "Não é o recomendado. A cola prende umidade e sujeira por baixo do gel. O certo é lixar a borda solta e fazer a manutenção."
+   ],
+   [
+    "De quanto em quanto tempo fazer a manutenção?",
+    "O mais comum é entre duas e três semanas, conforme o crescimento da unha. A profissional que aplicou é quem define o prazo."
+   ]
+  ],
+  "produtos_extra": [
+   "curso-nail-designer-unhas-em-gel"
+  ]
+ },
+ {
+  "slug": "como-aprender-guitarra-sozinho",
+  "produto": "curso-de-guitarra-online",
+  "data": "2026-12-17",
+  "titulo": "Como aprender guitarra sozinho: por onde começar e em que ordem",
+  "seo_titulo": "Como aprender guitarra sozinho: por onde começar | Afil",
+  "seo_desc": "Pula de vídeo em vídeo e não sai do lugar na guitarra? Veja por onde começar, a ordem dos estudos, uma rotina simples e os erros de quem aprende sozinho.",
+  "h1": "Aprendendo guitarra sozinho <span>e não sai do lugar</span>?",
+  "lead": "Riff aqui, vídeo ali, e depois de meses parece que nada evoluiu. O que falta quase sempre não é talento, é ordem. Veja por onde começar e o que estudar em seguida.",
+  "oferta_texto": "Curso com 300 aulas em ordem, do zero absoluto ao avançado, com acesso vitalício pela Hotmart, no celular ou no computador, para quem quer um caminho com começo, meio e fim.",
+  "corpo": [
+   [
+    "p",
+    "Dá para aprender guitarra sozinho. Muita gente aprendeu assim. O problema é que a internet tem conteúdo demais e nenhuma sequência: você aprende um solo difícil antes de saber trocar dois acordes e trava. Abaixo está uma ordem que funciona para quem está começando."
+   ],
+   [
+    "h2",
+    "Antes de tocar: afinação e postura"
+   ],
+   [
+    "ul",
+    [
+     [
+      "Afine sempre.",
+      "A afinação padrão, da corda mais grossa para a mais fina, é Mi, Lá, Ré, Sol, Si, Mi. Um afinador de clipe ou um aplicativo de celular resolve."
+     ],
+     [
+      "Som para ouvir.",
+      "Guitarra elétrica precisa de amplificador ou de uma interface ou pedaleira com fone de ouvido."
+     ],
+     [
+      "Postura.",
+      "Costas apoiadas, ombros soltos, punho da mão do braço sem dobrar demais."
+     ],
+     [
+      "Palheta.",
+      "Segure entre o polegar e a lateral do indicador, deixando só a pontinha para fora."
+     ]
+    ]
+   ],
+   [
+    "h2",
+    "A ordem dos primeiros estudos"
+   ],
+   [
+    "ol",
+    [
+     [
+      "Exercício de dedos.",
+      "Toque as casas 1, 2, 3 e 4 em cada corda, um dedo por casa, descendo e subindo. Isso treina força e coordenação."
+     ],
+     [
+      "Palhetada alternada.",
+      "Para baixo e para cima, sempre alternando, em uma corda só. Parece chato, mas é a base de tudo."
+     ],
+     [
+      "Power chords.",
+      "O acorde de duas ou três notas usado no rock. Com um único formato você toca muitas músicas."
+     ],
+     [
+      "Acordes abertos.",
+      "Mi menor, Lá menor, Ré, Dó, Sol. Treine a troca entre dois acordes até sair sem parar o ritmo."
+     ],
+     [
+      "Ritmo com metrônomo.",
+      "Comece devagar e só aumente a velocidade quando sair limpo."
+     ],
+     [
+      "Primeira música inteira.",
+      "Escolha uma música simples que você goste e toque do começo ao fim, mesmo devagar."
+     ],
+     [
+      "Escala pentatônica.",
+      "É a porta de entrada para os primeiros solos e improvisos."
+     ]
+    ]
+   ],
+   [
+    "dica",
+    "Doer a ponta dos dedos nas primeiras semanas é normal, até formar o calo. Dor no punho, no antebraço ou formigamento não é: pare, descanse e revise a postura. Se continuar, procure um profissional de saúde."
+   ],
+   [
+    "oferta"
+   ],
+   [
+    "h2",
+    "Uma rotina simples para quem tem pouco tempo"
+   ],
+   [
+    "p",
+    "Estudar um pouco todos os dias rende mais do que uma tarde inteira no fim de semana. Uma divisão que funciona:"
+   ],
+   [
+    "ul",
+    [
+     "Alguns minutos de aquecimento com o exercício de dedos.",
+     "Um bloco de técnica: palhetada, troca de acordes ou escala.",
+     "Um bloco de música: a canção que você está aprendendo.",
+     "Um minuto no fim para anotar o que travou e começar por ali amanhã."
+    ]
+   ],
+   [
+    "h2",
+    "Erros de quem aprende guitarra sozinho"
+   ],
+   [
+    "ul",
+    [
+     [
+      "Pular de vídeo em vídeo.",
+      "Cada professor ensina numa ordem diferente e você vive recomeçando."
+     ],
+     [
+      "Tocar só o que já sabe.",
+      "É gostoso, mas não faz evoluir."
+     ],
+     [
+      "Apertar a corda com força demais.",
+      "Cansa a mão e desafina a nota. Aperte só o necessário para soar limpo."
+     ],
+     [
+      "Fugir do metrônomo.",
+      "Sem ele, você acelera nas partes fáceis e para nas difíceis."
+     ],
+     [
+      "Distorção no máximo.",
+      "Ela esconde os erros. Treine também com som limpo."
+     ],
+     [
+      "Querer o solo antes da base.",
+      "Primeiro ritmo e acordes, depois solo."
+     ]
+    ]
+   ],
+   [
+    "h2",
+    "Como saber se você está evoluindo"
+   ],
+   [
+    "p",
+    "Quem estuda sozinho não tem professor para dizer se melhorou. Use estes sinais:"
+   ],
+   [
+    "ul",
+    [
+     "A troca entre dois acordes já sai sem você parar o ritmo.",
+     "Você consegue tocar com o metrônomo um pouco mais rápido do que no mês passado.",
+     "As notas soam limpas, sem chiado nem corda abafada.",
+     "Você toca uma música inteira do começo ao fim, mesmo devagar.",
+     "Grave um áudio curto com o celular uma vez por semana e compare com as gravações antigas."
+    ]
+   ],
+   [
+    "h2",
+    "Quando vale seguir um método"
+   ],
+   [
+    "p",
+    "Se você já passou meses estudando sozinho e sente que não evolui, o motivo costuma ser a falta de sequência. Um método organizado em aulas, do básico ao avançado, tira de você a tarefa de decidir o que estudar a seguir, e esse é o ponto em que a maioria desiste. O importante é escolher um caminho só e ir até o fim dele, em vez de colecionar cursos e vídeos sem terminar nenhum."
+   ]
+  ],
+  "faq": [
+   [
+    "Dá para aprender guitarra sozinho do zero?",
+    "Dá, desde que você siga uma ordem: afinação e postura, exercícios de dedos, palhetada, acordes, ritmo e depois solos. O que mais atrapalha é estudar sem sequência."
+   ],
+   [
+    "Quanto tempo por dia devo estudar guitarra?",
+    "Não existe número mágico. O que faz diferença é a constância: um pouco todos os dias rende mais do que horas seguidas uma vez por semana."
+   ],
+   [
+    "É normal o dedo doer no começo?",
+    "É normal sentir a ponta dos dedos nas primeiras semanas, até formar o calo. Dor no punho ou formigamento não é normal: pare e revise a postura."
+   ]
+  ]
+ },
+ {
+  "slug": "como-fazer-maquiagem-durar-o-dia-todo",
+  "produto": "curso-de-automaquiagem",
+  "data": "2026-12-17",
+  "titulo": "Como fazer a maquiagem durar o dia todo, até em pele oleosa",
+  "seo_titulo": "Como fazer a maquiagem durar o dia todo | Afil",
+  "seo_desc": "Sua maquiagem derrete em poucas horas e a pele brilha? Veja o preparo de pele certo, a ordem dos produtos e como retocar sem empelotar, até em pele oleosa.",
+  "h1": "Sua maquiagem <span>derrete em poucas horas</span>?",
+  "lead": "Base que some, brilho na testa antes do almoço e corretivo marcado. Quase sempre o problema está no preparo da pele e na quantidade de produto, não na marca.",
+  "oferta_texto": "Curso de automaquiagem que começa pela preparação de pele e técnicas de pele resistente, colorimetria básica e aplicação de base, e segue para contorno, blush, olhos, cílios postiços e guia de pincéis.",
+  "corpo": [
+   [
+    "p",
+    "Maquiagem que dura não depende de passar mais produto. Pelo contrário: camadas grossas pesam, escorregam e craquelam. O que segura a make é a pele bem preparada, camadas finas e o produto certo no lugar certo."
+   ],
+   [
+    "p",
+    "A seguir está a ordem que maquiadoras usam no dia a dia, adaptada para quem se maquia sozinha em casa, com produtos comuns."
+   ],
+   [
+    "h2",
+    "Por que a maquiagem não dura"
+   ],
+   [
+    "ul",
+    [
+     [
+      "Pele sem preparo.",
+      "Sem limpeza e hidratação, a base gruda nas partes secas e escorrega nas oleosas."
+     ],
+     [
+      "Produto demais.",
+      "Base e corretivo em camada grossa marcam linhas e derretem primeiro."
+     ],
+     [
+      "Fórmula errada.",
+      "Produtos muito cremosos ou com acabamento iluminado tendem a brilhar mais em pele oleosa."
+     ],
+     [
+      "Falta de fixação.",
+      "Sem selar com pó, os produtos cremosos continuam se mexendo."
+     ],
+     [
+      "Retoque errado.",
+      "Pó em cima de pele oleosa, várias vezes ao dia, empelota."
+     ]
+    ]
+   ],
+   [
+    "h2",
+    "Passo a passo para a make durar"
+   ],
+   [
+    "ol",
+    [
+     [
+      "Limpe o rosto.",
+      "Use um sabonete adequado ao seu tipo de pele e seque sem esfregar."
+     ],
+     [
+      "Hidrate.",
+      "Pele oleosa também precisa de hidratante. Prefira texturas leves, em gel ou oil free. Espere absorver."
+     ],
+     [
+      "Protetor solar.",
+      "De dia, sempre. Espere alguns minutos antes de seguir."
+     ],
+     [
+      "Primer.",
+      "Na pele oleosa, um primer matificante na zona T (testa, nariz e queixo) ajuda a controlar o brilho."
+     ],
+     [
+      "Base em camada fina.",
+      "Aplique com esponja úmida, em batidinhas. Se precisar de mais cobertura, faça uma segunda camada fina só onde precisa."
+     ],
+     [
+      "Corretivo só onde precisa.",
+      "Pouca quantidade, espalhado com batidinhas."
+     ],
+     [
+      "Sele com pó translúcido.",
+      "Retire o excesso do pincel e foque na zona T e embaixo dos olhos."
+     ],
+     [
+      "Contorno e blush.",
+      "Os cremosos vão antes do pó. Os em pó vão depois."
+     ],
+     [
+      "Bruma fixadora.",
+      "Para terminar, borrife a uma distância de um palmo."
+     ]
+    ]
+   ],
+   [
+    "dica",
+    "Teste o tom da base no maxilar, perto do pescoço, e olhe com luz natural. Base do tom errado chama mais atenção quando a make começa a sair."
+   ],
+   [
+    "oferta"
+   ],
+   [
+    "h2",
+    "Dicas para pele oleosa"
+   ],
+   [
+    "ul",
+    [
+     "Prefira bases com acabamento matte ou de longa duração.",
+     "Use o iluminador só no alto das maçãs, nunca na zona T.",
+     "Evite camadas de produtos cremosos uns em cima dos outros.",
+     "Leve na bolsa papel absorvente ou lenço de papel para o retoque."
+    ]
+   ],
+   [
+    "h2",
+    "Dias de calor e eventos longos"
+   ],
+   [
+    "p",
+    "No calor, ou quando a maquiagem precisa aguentar uma festa inteira, alguns ajustes fazem diferença:"
+   ],
+   [
+    "ul",
+    [
+     "Deixe o hidratante e o protetor solar absorverem bem antes da base. Pressa é o que mais faz a make escorregar.",
+     "Prefira produtos de longa duração e resistentes à água, principalmente para olhos e cílios.",
+     "Use menos produto cremoso e mais produto em pó, sempre em camadas finas.",
+     "Sele também as pálpebras com um pouco de pó ou sombra clara para o delineado não borrar.",
+     "Leve na bolsa só o necessário para o retoque: papel absorvente, pó e o batom."
+    ]
+   ],
+   [
+    "p",
+    "Em eventos, a bruma fixadora pode ser aplicada também entre as etapas, e não só no final, para ajudar cada camada a assentar."
+   ],
+   [
+    "h2",
+    "Como retocar sem empelotar"
+   ],
+   [
+    "ol",
+    [
+     "Pressione um papel absorvente nas áreas com brilho, sem arrastar.",
+     "Só depois, se precisar, passe uma camada leve de pó.",
+     "Se a base abriu em algum ponto, bata a esponja limpa para uniformizar antes de pôr mais produto."
+    ]
+   ],
+   [
+    "h2",
+    "Erros comuns na hora de se maquiar"
+   ],
+   [
+    "ul",
+    [
+     "Pular o hidratante achando que deixa a pele mais oleosa.",
+     "Passar a base logo depois do creme, sem esperar absorver.",
+     "Usar muito pó de uma vez e deixar a pele com aspecto seco e marcado.",
+     "Mexer no rosto com as mãos ao longo do dia.",
+     "Dormir de maquiagem: tire tudo à noite e limpe a pele."
+    ]
+   ],
+   [
+    "p",
+    "Se a pele arde, coça, descama ou tem espinhas inflamadas que não melhoram, a questão já não é maquiagem. Vale procurar um dermatologista antes de testar produtos novos."
+   ]
+  ],
+  "faq": [
+   [
+    "Pele oleosa precisa de hidratante antes da maquiagem?",
+    "Precisa. Prefira um hidratante leve, em gel ou oil free, e espere absorver antes de seguir com a maquiagem."
+   ],
+   [
+    "Primer é obrigatório?",
+    "Não é obrigatório, mas ajuda bastante quem tem pele oleosa ou poros aparentes. Um primer matificante na zona T já faz diferença."
+   ],
+   [
+    "Como retocar a maquiagem durante o dia?",
+    "Primeiro tire o brilho com papel absorvente, pressionando sem arrastar. Só depois passe uma camada leve de pó, se precisar."
+   ]
+  ]
+ },
+ {
+  "slug": "como-fazer-degrade-na-maquina",
+  "produto": "curso-de-barbeiro",
+  "data": "2026-12-17",
+  "titulo": "Como fazer degradê na máquina sem deixar o corte marcado",
+  "seo_titulo": "Como fazer degradê na máquina sem marcar | Afil",
+  "seo_desc": "Seu degradê fica marcado, com faixas e um lado diferente do outro? Veja os pentes, a ordem dos passos, o movimento que esfuma e os erros que estragam o corte.",
+  "h1": "Seu degradê <span>fica marcado</span> e com faixas?",
+  "lead": "O degradê é o corte mais pedido na barbearia e o que mais denuncia quem está começando. As faixas aparecem quando falta transição entre os pentes. Veja como resolver.",
+  "oferta_texto": "Curso de barbeiro do básico ao avançado com degradê, corte social, cabelo, barba e bigode, para quem quer começar a atender na barbearia.",
+  "corpo": [
+   [
+    "p",
+    "O degradê, também chamado de fade, é a passagem gradual do cabelo mais curto, perto da pele, para o mais comprido, no alto da cabeça. Quando está bem feito, não dá para ver onde um pente termina e o outro começa. Quando está mal feito, aparecem faixas, como degraus."
+   ],
+   [
+    "h2",
+    "O que você precisa"
+   ],
+   [
+    "ul",
+    [
+     [
+      "Máquina com pentes.",
+      "Os pentes são numerados e cada número deixa um comprimento. O comprimento exato de cada número muda de uma marca para outra, então conheça os da sua máquina."
+     ],
+     [
+      "Máquina de acabamento.",
+      "O trimmer, para os contornos da testa, das costeletas e da nuca."
+     ],
+     [
+      "Pente e tesoura.",
+      "Para o alto da cabeça e para ligar o topo com as laterais."
+     ],
+     [
+      "Borrifador e espanador.",
+      "Para controlar os fios e limpar o corte enquanto trabalha."
+     ],
+     [
+      "Boa luz.",
+      "Luz forte de cima e de frente mostra as marcas que você precisa apagar."
+     ]
+    ]
+   ],
+   [
+    "h2",
+    "Passo a passo do degradê"
+   ],
+   [
+    "ol",
+    [
+     "Converse com o cliente e defina a altura do degradê: baixo, médio ou alto.",
+     "Penteie o cabelo e comece pelas laterais e pela nuca com um pente mais alto, para tirar o volume.",
+     "Marque a linha de base do degradê com o pente mais baixo que vai usar, na altura combinada, igual dos dois lados.",
+     "Suba trocando para pentes intermediários, cada um um pouco acima do anterior.",
+     "Em cada troca, faça o movimento de colher: encoste a máquina e vá afastando dela da cabeça conforme sobe, em vez de passar reto.",
+     "Use a alavanca da máquina, quando ela tiver, para fazer meias medidas entre um pente e outro nas faixas que ficaram marcadas.",
+     "Ligue as laterais com o topo usando pente e tesoura.",
+     "Confira a simetria de frente, dos lados e por trás, com o espelho de mão.",
+     "Finalize os contornos com o trimmer."
+    ]
+   ],
+   [
+    "dica",
+    "Trabalhe com o cabelo limpo e solto e espane os fios cortados com frequência. Fios soltos por cima escondem as marcas, e você só vai vê-las quando o cliente já estiver saindo."
+   ],
+   [
+    "oferta"
+   ],
+   [
+    "h2",
+    "Tipos de degradê"
+   ],
+   [
+    "ul",
+    [
+     [
+      "Degradê baixo.",
+      "A parte mais curta fica perto da orelha e da nuca. É discreto e combina com ambientes mais formais."
+     ],
+     [
+      "Degradê médio.",
+      "A transição começa mais ou menos na altura das têmporas. É o mais pedido no dia a dia."
+     ],
+     [
+      "Degradê alto.",
+      "O curto sobe até perto do alto da cabeça e o contraste com o topo fica forte."
+     ],
+     [
+      "Navalhado.",
+      "A base é feita até a pele, com lâmina ou máquina de acabamento, e exige mais cuidado com a pele do cliente."
+     ]
+    ]
+   ],
+   [
+    "p",
+    "Pergunte sempre qual o cliente quer e mostre com a mão onde a linha vai começar. Muito degradê mal recebido é só um degradê diferente do que o cliente imaginou."
+   ],
+   [
+    "h2",
+    "Por que o degradê fica marcado"
+   ],
+   [
+    "ul",
+    [
+     [
+      "Pular pentes.",
+      "Ir direto de um pente alto para um baixo cria o degrau."
+     ],
+     [
+      "Passar a máquina reta.",
+      "Sem o movimento de colher, cada pente deixa uma linha."
+     ],
+     [
+      "Linha de base torta.",
+      "Se a primeira marcação sai diferente em cada lado, nenhum acabamento conserta."
+     ],
+     [
+      "Pressionar demais.",
+      "A máquina afunda, corta além do pente e machuca a pele."
+     ],
+     [
+      "Luz fraca.",
+      "Você não enxerga a faixa até o cliente sair na rua."
+     ]
+    ]
+   ],
+   [
+    "h2",
+    "Higiene e segurança"
+   ],
+   [
+    "ul",
+    [
+     "Limpe e desinfete lâminas e pentes entre um cliente e outro.",
+     "Use capa limpa e troque a toalha a cada atendimento.",
+     "Não passe a máquina sobre feridas, espinhas inflamadas ou irritação no couro cabeludo.",
+     "Mantenha a lâmina lubrificada e alinhada para não puxar nem esquentar."
+    ]
+   ],
+   [
+    "h2",
+    "Como treinar sem medo de errar"
+   ],
+   [
+    "p",
+    "Todo barbeiro treinou muito antes de acertar. Comece pelo degradê mais alto, que perdoa mais, e só depois desça para o baixo e para o navalhado. Treine sempre com a mesma máquina e os mesmos pentes até decorar o que cada número faz. Fotografe o corte de todos os ângulos no fim e anote onde ficou faixa."
+   ]
+  ],
+  "faq": [
+   [
+    "Qual pente usar para começar o degradê?",
+    "Depende da altura do corte e da sua máquina, porque cada marca tem medidas diferentes. O mais comum é tirar o volume com um pente alto e ir descendo aos poucos até o mais baixo da base."
+   ],
+   [
+    "Como tirar a faixa que ficou no degradê?",
+    "Use um pente intermediário ou a alavanca da máquina para fazer uma meia medida só sobre a faixa, com o movimento de colher, até a transição sumir."
+   ],
+   [
+    "Degradê se faz com o cabelo seco ou molhado?",
+    "Muitos barbeiros fazem a parte da máquina com o cabelo limpo e seco, porque fica mais fácil ver as marcas. O borrifador ajuda a pentear e a trabalhar o topo."
+   ]
+  ]
+ },
+ {
+  "slug": "limpeza-de-pele-passo-a-passo",
+  "produto": "curso-limpeza-de-pele",
+  "data": "2026-12-17",
+  "titulo": "Limpeza de pele passo a passo: as etapas, a extração e os cuidados",
+  "seo_titulo": "Limpeza de pele passo a passo: etapas e cuidados | Afil",
+  "seo_desc": "Tem medo de errar na extração ou de machucar a pele da cliente? Veja as etapas da limpeza de pele profissional, os cuidados de higiene e quando não fazer.",
+  "h1": "Tem <span>medo de errar na extração</span> da limpeza de pele?",
+  "lead": "A extração é a etapa que mais assusta quem está começando, mas ela é só uma parte da limpeza. Veja a ordem das etapas, os cuidados de higiene e quando o procedimento não deve ser feito.",
+  "oferta_texto": "Curso de limpeza de pele para iniciantes, com mais de 50 aulas práticas sobre materiais, higienização, tipos de pele, emoliência, extração, cureta, alta frequência e método calmante, com 8 certificados e acesso vitalício.",
+  "corpo": [
+   [
+    "p",
+    "A limpeza de pele profissional remove cravos, células mortas e excesso de oleosidade com segurança. Feita do jeito certo, deixa a pele limpa e sem marcas. Feita com pressa, deixa vermelhidão, manchas e até infecção. A diferença está na ordem das etapas e na higiene."
+   ],
+   [
+    "p",
+    "Antes de atender, lembre que limpeza de pele é um procedimento estético, não um tratamento médico. Acne inflamada, manchas que mudam de cor, feridas que não cicatrizam e irritações persistentes são casos para o dermatologista, e saber encaminhar a cliente faz parte de um atendimento sério."
+   ],
+   [
+    "h2",
+    "Antes de começar: anamnese"
+   ],
+   [
+    "p",
+    "Toda limpeza começa por uma conversa e uma ficha de anamnese. Pergunte sobre alergias, medicamentos, uso de ácidos ou peelings recentes, gravidez, doenças de pele e exposição ao sol. Olhe a pele com boa luz e identifique o tipo: seca, normal, mista ou oleosa. É isso que define os produtos e a intensidade do procedimento."
+   ],
+   [
+    "h2",
+    "Materiais básicos"
+   ],
+   [
+    "ul",
+    [
+     "Maca ou poltrona reclinável, com lençol descartável ou trocado a cada cliente.",
+     "Luz de boa qualidade e, se possível, lupa.",
+     "Luvas descartáveis, gaze, algodão e touca.",
+     "Sabonete ou loção de limpeza, esfoliante, emoliente, máscara calmante, hidratante e protetor solar.",
+     "Loção antisséptica para a extração.",
+     "Ficha de anamnese impressa ou digital."
+    ]
+   ],
+   [
+    "p",
+    "Dá para começar com estrutura simples, mas sem abrir mão da higiene. Todo material que encosta na pele da cliente ou é descartável ou é limpo e esterilizado."
+   ],
+   [
+    "h2",
+    "As etapas da limpeza de pele"
+   ],
+   [
+    "ol",
+    [
+     [
+      "Higienização.",
+      "Remova a maquiagem e limpe a pele com produto adequado ao tipo de pele."
+     ],
+     [
+      "Esfoliação.",
+      "Tira as células mortas. Em pele sensível ou com espinhas inflamadas, use produto específico ou pule essa etapa."
+     ],
+     [
+      "Emoliência.",
+      "Com vapor ou produto emoliente, amolece os cravos e prepara para a extração."
+     ],
+     [
+      "Extração.",
+      "Com luvas e gaze ou algodão, pressione ao redor do cravo com as pontas dos dedos, nunca com as unhas. Se o cravo não sai com pressão leve, deixe para a próxima sessão."
+     ],
+     [
+      "Alta frequência.",
+      "Usada depois da extração, como apoio antisséptico, respeitando as contraindicações do aparelho."
+     ],
+     [
+      "Máscara calmante.",
+      "Reduz a vermelhidão e acalma a pele depois da extração."
+     ],
+     [
+      "Hidratação e protetor solar.",
+      "Finalize com hidratante adequado e filtro solar."
+     ]
+    ]
+   ],
+   [
+    "dica",
+    "Higiene não é detalhe. Lave as mãos, use luvas descartáveis, troque gaze e algodão a cada área, e mantenha cureta e outros instrumentos de metal limpos e esterilizados conforme as normas sanitárias. Lancetas e agulhas são de uso único."
+   ],
+   [
+    "oferta"
+   ],
+   [
+    "h2",
+    "Quando não fazer a limpeza de pele"
+   ],
+   [
+    "ul",
+    [
+     [
+      "Espinhas muito inflamadas, com pus.",
+      "A manipulação pode piorar a acne. O caminho é o dermatologista."
+     ],
+     [
+      "Feridas, descamação, alergia ou rosácea.",
+      "Pele com lesão não deve receber o procedimento."
+     ],
+     [
+      "Pele bronzeada ou queimada de sol.",
+      "Aumenta o risco de manchas."
+     ],
+     [
+      "Uso de ácidos ou peeling recente.",
+      "Espere a liberação do dermatologista."
+     ],
+     [
+      "Gestantes.",
+      "Pode exigir produtos diferentes e uma limpeza mais superficial. Na dúvida, oriente a cliente a consultar o médico."
+     ]
+    ]
+   ],
+   [
+    "p",
+    "O aparelho de alta frequência tem contraindicações próprias, como pessoas com marca-passo. Confira sempre no manual do equipamento e na anamnese antes de usar."
+   ],
+   [
+    "h2",
+    "Erros que mais marcam a pele"
+   ],
+   [
+    "ul",
+    [
+     "Apertar com as unhas ou insistir no mesmo ponto.",
+     "Pular a emoliência e tentar extrair cravo duro.",
+     "Extrair espinha inflamada.",
+     "Deixar o vapor tempo demais e irritar a pele.",
+     "Esquecer a máscara calmante e o protetor solar no fim."
+    ]
+   ],
+   [
+    "h2",
+    "Cuidados depois da limpeza"
+   ],
+   [
+    "p",
+    "Oriente a cliente a evitar sol, maquiagem pesada e produtos ácidos nos dias seguintes, a usar protetor solar e a não mexer nas áreas extraídas. Uma leve vermelhidão logo depois é comum e costuma passar em poucas horas. Se aparecer dor, inchaço ou pus, a cliente deve procurar um médico. Peles oleosas costumam repetir o procedimento com mais frequência do que peles secas, mas o intervalo deve ser definido pela profissional depois de avaliar a pele."
+   ]
+  ],
+  "faq": [
+   [
+    "Precisa de aparelho para fazer limpeza de pele?",
+    "As etapas principais, higienização, esfoliação, emoliência, extração e máscara, podem ser feitas com estrutura simples. Aparelhos como a alta frequência complementam, sempre respeitando as contraindicações."
+   ],
+   [
+    "Pode fazer limpeza de pele com espinhas inflamadas?",
+    "Não é indicado manipular espinhas muito inflamadas, com pus. Isso pode piorar a acne e deixar marcas. Nesse caso, a orientação é procurar um dermatologista."
+   ],
+   [
+    "Pode tomar sol depois da limpeza de pele?",
+    "O recomendado é evitar o sol nos dias seguintes e usar protetor solar, porque a pele fica mais sensível e com mais risco de manchas."
+   ]
+  ]
+ },
+ {
+  "slug": "como-fazer-esfumado-sem-manchar",
+  "produto": "curso-de-maquiagem-profissional",
+  "data": "2026-12-17",
+  "titulo": "Como fazer esfumado nos olhos sem manchar a sombra",
+  "seo_titulo": "Como fazer esfumado nos olhos sem manchar | Afil",
+  "seo_desc": "Sua sombra fica manchada, com limites marcados e cai pó no rosto? Veja o passo a passo do esfumado, os pincéis certos e os erros que deixam o olho borrado.",
+  "h1": "Seu esfumado <span>fica manchado e sem degradê</span>?",
+  "lead": "Sombra que mancha, borda marcada e pó caindo na bochecha. O esfumado parece difícil, mas quase todo erro vem de produto demais e do pincel errado. Veja o passo a passo.",
+  "oferta_texto": "Curso de maquiagem da maquiadora Dany Lima com esfumado glam clássico, opaco e com brilho, esfumado marcante, delineado infinito e gatinho, pele blindada e a função de cada pincel.",
+  "corpo": [
+   [
+    "p",
+    "Um esfumado bonito é uma passagem suave de uma cor para outra, sem linha marcando onde termina a sombra. Ele não depende de paleta cara. Depende de base na pálpebra, pouca sombra por vez e paciência para esfumar entre as cores."
+   ],
+   [
+    "p",
+    "Se você está começando, treine primeiro com duas cores só: uma de transição e uma mais escura. Depois de pegar o movimento, fica fácil acrescentar brilho e outras cores."
+   ],
+   [
+    "h2",
+    "O que você precisa"
+   ],
+   [
+    "ul",
+    [
+     [
+      "Primer de sombra.",
+      "Ou um pouco de corretivo, para a sombra aderir e não marcar o vinco."
+     ],
+     [
+      "Pincel de esfumar.",
+      "Macio, de cerdas soltas. É ele que apaga os limites."
+     ],
+     [
+      "Pincel mais denso.",
+      "Para depositar cor, principalmente perto dos cílios."
+     ],
+     [
+      "Uma cor de transição.",
+      "Um tom fosco, um pouco mais escuro do que a sua pele."
+     ],
+     [
+      "Pó translúcido ou esponja.",
+      "Para corrigir excessos e segurar o pó que cai."
+     ]
+    ]
+   ],
+   [
+    "h2",
+    "Passo a passo do esfumado"
+   ],
+   [
+    "ol",
+    [
+     "Comece pelos olhos, antes da pele. Assim o pó que cair não estraga a base.",
+     "Aplique o primer em toda a pálpebra móvel e espere alguns segundos.",
+     "Com o pincel de esfumar, passe a cor de transição no côncavo, o vinco do olho, com movimentos de vaivém, como um limpador de para-brisa.",
+     "Bata o pincel antes de cada aplicação para tirar o excesso de sombra.",
+     "Com o pincel denso, coloque a cor mais escura no canto externo e perto dos cílios.",
+     "Volte ao pincel de esfumar limpo e suavize a borda entre as duas cores, segurando o pincel mais longe das cerdas para ter um toque leve.",
+     "Se quiser brilho, aplique por último no centro da pálpebra, sem esfumar por cima.",
+     "Limpe os excessos do canto externo com corretivo ou pó translúcido."
+    ]
+   ],
+   [
+    "dica",
+    "Colocar pouca sombra e ir aumentando é sempre mais fácil do que tirar. Se escureceu demais, esfume por cima com a cor de transição em vez de passar mais preto."
+   ],
+   [
+    "oferta"
+   ],
+   [
+    "h2",
+    "Por que o esfumado mancha"
+   ],
+   [
+    "ul",
+    [
+     [
+      "Sem primer.",
+      "A sombra agarra nos pontos oleosos e falha nos secos."
+     ],
+     [
+      "Produto demais no pincel.",
+      "A cor cai em bloco e não se espalha."
+     ],
+     [
+      "Pincel sujo ou o mesmo para tudo.",
+      "Mistura as cores e deixa o resultado acinzentado."
+     ],
+     [
+      "Faltou esfumar entre as cores.",
+      "Cada sombra fica com uma borda marcada."
+     ],
+     [
+      "Esfumar demais para fora.",
+      "O formato do olho se perde e o esfumado sobe até a sobrancelha."
+     ]
+    ]
+   ],
+   [
+    "h2",
+    "Esfumado para o dia e para a noite"
+   ],
+   [
+    "ul",
+    [
+     [
+      "Dia.",
+      "Tons de marrom claro e bege foscos, pouca intensidade e esfumado bem suave. Combina com máscara de cílios e pele leve."
+     ],
+     [
+      "Noite.",
+      "Cores mais escuras no canto externo, como marrom escuro ou preto, e um ponto de brilho no centro da pálpebra."
+     ],
+     [
+      "Esfumado colorido.",
+      "Use a mesma lógica, com uma cor de transição neutra por baixo para a cor forte não manchar."
+     ],
+     [
+      "Com delineado.",
+      "Faça o delineado depois do esfumado e esfume levemente a linha com a sombra escura para unir os dois."
+     ]
+    ]
+   ],
+   [
+    "p",
+    "Quanto mais escura a cor, mais importante é esfumar bem as bordas. Nas cores claras um limite marcado quase não aparece, nas escuras ele salta aos olhos."
+   ],
+   [
+    "h2",
+    "Para não cair sombra no rosto"
+   ],
+   [
+    "ul",
+    [
+     "Faça os olhos antes da pele, como no passo a passo.",
+     "Se já fez a pele, coloque uma camada generosa de pó translúcido embaixo dos olhos e retire depois com um pincel limpo.",
+     "Bata o excesso de sombra no pincel antes de levar ao olho, principalmente nas sombras com brilho.",
+     "Sombras cintilantes soltas pegam melhor com o dedo ou com uma base úmida própria."
+    ]
+   ],
+   [
+    "h2",
+    "Cuidados com os olhos"
+   ],
+   [
+    "p",
+    "Lave os pincéis com frequência, não divida maquiagem de olhos com outras pessoas e tire tudo antes de dormir. Se os olhos ficarem vermelhos, coçando ou lacrimejando depois de um produto, pare de usar. Se não melhorar, procure um oftalmologista."
+   ]
+  ],
+  "faq": [
+   [
+    "Qual cor usar para começar o esfumado?",
+    "Comece por um tom de transição fosco, um pouco mais escuro que a sua pele, no côncavo. Depois vem a cor mais escura no canto externo."
+   ],
+   [
+    "Dá para fazer esfumado só com um pincel?",
+    "Dá, mas fica mais difícil. O ideal é um pincel denso para colocar a cor e um macio, sempre limpo, para esfumar."
+   ],
+   [
+    "Faço o olho antes ou depois da base?",
+    "Antes. Assim o pó de sombra que cair não estraga a pele já pronta. Se preferir fazer a pele primeiro, proteja embaixo dos olhos com pó translúcido."
+   ]
+  ]
+ },
+ {
+  "slug": "celular-nao-carrega-o-que-fazer",
+  "produto": "curso-conserto-de-celular",
+  "data": "2026-12-17",
+  "titulo": "Celular não carrega ou carrega devagar: causas e o que fazer antes do conserto",
+  "seo_titulo": "Celular não carrega? Causas e o que fazer | Afil",
+  "seo_desc": "Seu celular não carrega, carrega devagar ou só carrega com o cabo torto? Veja como achar a causa, limpar o conector com segurança e quando é conserto.",
+  "h1": "Seu celular <span>não carrega mais</span> ou carrega devagar?",
+  "lead": "Na maioria das vezes o defeito está no cabo, na fonte ou na sujeira da entrada, e não no aparelho. Veja como descobrir a causa em poucos minutos.",
+  "oferta_texto": "Curso do zero ao avançado em manutenção de celular, com mais de 230 videoaulas: consertos simples, troca de tela, conectores e reparo de placa, mais apostila, checklist de atendimento e modelo de ordem de serviço.",
+  "corpo": [
+   [
+    "p",
+    "Você coloca o celular na tomada, vai dormir e acorda com a bateria quase no mesmo lugar. Ou o carregamento só funciona se o cabo ficar num ângulo específico. Esse é um dos defeitos mais comuns de celular, e boa parte das vezes dá para resolver sem abrir o aparelho."
+   ],
+   [
+    "p",
+    "O segredo é testar uma coisa de cada vez, da mais simples para a mais complicada. Assim você não gasta com peça que não precisava."
+   ],
+   [
+    "h2",
+    "As causas mais comuns"
+   ],
+   [
+    "ul",
+    [
+     [
+      "Cabo danificado.",
+      "Fios dobrados perto da ponta, capa rasgada ou ponta folgada são a causa número um."
+     ],
+     [
+      "Fonte fraca ou com defeito.",
+      "Carregadores genéricos de baixa potência fazem o celular carregar muito devagar, ou nem carregar com a tela ligada."
+     ],
+     [
+      "Sujeira na entrada.",
+      "Fiapo de bolso e poeira se acumulam no fundo do conector e impedem o cabo de encaixar até o fim."
+     ],
+     [
+      "Umidade ou oxidação.",
+      "Alguns aparelhos bloqueiam a carga quando detectam umidade na porta. Com o tempo, a umidade pode oxidar os contatos."
+     ],
+     [
+      "Conector gasto.",
+      "Depois de muito uso, os contatos internos perdem pressão e o cabo fica frouxo."
+     ],
+     [
+      "Bateria no fim da vida.",
+      "Bateria viciada descarrega rápido e pode não aceitar carga direito."
+     ],
+     [
+      "Software.",
+      "Às vezes um aplicativo ou uma atualização trava o gerenciamento de energia."
+     ]
+    ]
+   ],
+   [
+    "h2",
+    "Teste em casa, passo a passo"
+   ],
+   [
+    "ol",
+    [
+     "Reinicie o celular. Parece bobo, mas resolve travamentos de software.",
+     "Troque o cabo por outro que funcione em outro aparelho.",
+     "Troque a fonte, ou teste o mesmo cabo na porta USB do computador.",
+     "Olhe dentro da entrada com uma lanterna. Se ver fiapo ou poeira, limpe como explicado abaixo.",
+     "Se aparecer aviso de umidade, desligue o celular e deixe secar em lugar arejado antes de tentar de novo.",
+     "Carregue com o celular desligado. Se assim carregar, o problema pode ser consumo alto de algum aplicativo.",
+     "Se nada disso resolver, o defeito provavelmente é de hardware: conector, placa ou bateria."
+    ]
+   ],
+   [
+    "dica",
+    "Nunca use alfinete, agulha ou clipe de metal para limpar a entrada. O metal pode arranhar os contatos e até causar curto. Use um palito de madeira bem fino ou uma escova macia e seca, com o celular desligado."
+   ],
+   [
+    "h2",
+    "Como limpar a entrada do carregador sem estragar"
+   ],
+   [
+    "p",
+    "Desligue o aparelho. Ilumine a entrada e, com um palito de madeira fino, raspe de leve o fundo, de fora para dentro, puxando a sujeira para fora. Não force contra a língua central do conector, que é delicada. Se o fiapo estiver muito compactado, vá aos poucos. Evite soprar com a boca, porque a saliva leva umidade para dentro. Ar comprimido em jatos curtos ajuda a tirar o pó solto."
+   ],
+   [
+    "p",
+    "Muita gente se surpreende ao tirar um bolinho de fiapo lá do fundo. Depois disso, o cabo volta a encaixar com aquele clique firme e o celular volta a carregar."
+   ],
+   [
+    "oferta"
+   ],
+   [
+    "h2",
+    "Quando é caso de conserto"
+   ],
+   [
+    "ul",
+    [
+     "O cabo encaixa frouxo mesmo com a entrada limpa.",
+     "Só carrega com o cabo torto ou segurando.",
+     "A entrada tem pontos verdes ou escuros, sinal de oxidação.",
+     "O celular esquenta muito na região do conector ao carregar.",
+     "A bateria está estufada, levantando a tampa ou a tela."
+    ]
+   ],
+   [
+    "p",
+    "Nesses casos, o reparo costuma ser a troca do conector de carga, que em muitos modelos fica numa plaquinha separada, ou a troca da bateria. É um serviço que exige ferramenta certa, cuidado com cabos flat e paciência para abrir e fechar o aparelho sem danificar a tela."
+   ],
+   [
+    "dica",
+    "Bateria estufada é risco de incêndio. Não carregue, não fure e não aperte. Desligue o aparelho e leve a uma assistência."
+   ],
+   [
+    "p",
+    "Antes de levar ao conserto, faça backup das fotos e contatos se o celular ainda liga. Em qualquer reparo existe algum risco, e um técnico cuidadoso sempre pergunta isso antes de abrir o aparelho."
+   ],
+   [
+    "h2",
+    "Por que esse defeito é uma porta de entrada na profissão"
+   ],
+   [
+    "p",
+    "Problema de carga aparece em celular de todas as marcas, de todas as idades. Por isso é um dos serviços mais procurados nas assistências de bairro. Quem aprende a diagnosticar com método, testando cabo, fonte, conector e bateria nessa ordem, resolve rápido e ganha a confiança do cliente. A partir daí, o caminho natural é avançar para troca de tela e, depois, reparo de placa."
+   ]
+  ],
+  "faq": [
+   [
+    "Por que o celular carrega devagar mesmo com cabo novo?",
+    "Pode ser a fonte de baixa potência, sujeira no fundo da entrada ou um aplicativo gastando muita energia enquanto carrega. Teste outra fonte e carregue com o celular desligado para comparar."
+   ],
+   [
+    "Posso limpar a entrada do celular com álcool?",
+    "O mais seguro é limpar a seco, com palito de madeira fino ou escova macia e o aparelho desligado. Líquido pode ficar retido dentro da entrada."
+   ],
+   [
+    "Trocar o conector de carga resolve?",
+    "Quando o problema é o conector gasto ou oxidado, sim. Mas antes vale testar cabo, fonte e limpeza, porque muitas vezes o defeito está fora do celular."
+   ]
+  ]
+ },
+ {
+  "slug": "como-fazer-cuticula-sem-machucar",
+  "produto": "curso-de-manicure-e-pedicure",
+  "data": "2026-12-17",
+  "titulo": "Como fazer a cutícula sem machucar nem sangrar, passo a passo",
+  "seo_titulo": "Como fazer a cutícula sem machucar | Afil",
+  "seo_desc": "A cutícula sempre sangra ou fica com bife? Veja como amolecer, empurrar e tirar só o excesso, os erros que machucam e os cuidados de higiene.",
+  "h1": "Toda vez que faz a cutícula <span>ela sangra ou fica com bife</span>?",
+  "lead": "Machucar a cutícula não é sinal de unha bem feita. Na maioria das vezes é pressa, alicate errado ou corte demais. Veja o jeito certo.",
+  "oferta_texto": "Aulas de manicure e pedicure para iniciantes com a Faby Cardoso, com técnicas passo a passo para quem nunca atendeu cliente e quer começar do básico.",
+  "corpo": [
+   [
+    "p",
+    "A cutícula é aquela pele fininha na base da unha. Ela funciona como uma vedação que protege a raiz da unha contra a entrada de micro-organismos. Por isso dermatologistas alertam: tirar demais, até ficar em carne viva, abre caminho para inflamação e infecção."
+   ],
+   [
+    "p",
+    "O objetivo de uma boa cutilagem não é arrancar tudo. É deixar a borda limpa e bonita, tirando só a pele solta e sem ferir a pele viva."
+   ],
+   [
+    "h2",
+    "Por que a cutícula sangra"
+   ],
+   [
+    "ul",
+    [
+     [
+      "Corte da pele viva.",
+      "O alicate passa do limite da pele solta e corta tecido que ainda está grudado."
+     ],
+     [
+      "Pele seca e dura.",
+      "Sem amolecer, a pele resiste, e a mão acaba puxando em vez de cortar."
+     ],
+     [
+      "Alicate sem corte.",
+      "Alicate cego mastiga a pele, deixa fiapos e o famoso bife."
+     ],
+     [
+      "Pressa.",
+      "Cortes longos, de uma vez, em vez de pequenos toques."
+     ],
+     [
+      "Empurrar com força.",
+      "Espátula de metal pressionada com força machuca a matriz da unha."
+     ]
+    ]
+   ],
+   [
+    "h2",
+    "Passo a passo da cutilagem sem machucar"
+   ],
+   [
+    "ol",
+    [
+     "Lave as mãos e higienize as mãos da cliente antes de começar.",
+     "Lixe o formato da unha primeiro, com a unha seca.",
+     "Amoleça a cutícula: mergulhe os dedos em água morna ou aplique um emoliente próprio para cutícula e espere alguns minutos.",
+     "Seque e empurre a cutícula com delicadeza, usando espátula ou palito de laranjeira, em movimentos curtos.",
+     "Com o alicate bem afiado, retire só a pele que ficou solta e levantada, em pequenos toques, sempre acompanhando a curva da unha.",
+     "Não puxe pele que ainda está presa. Se resistir, ela é pele viva: deixe.",
+     "Termine hidratando com óleo ou creme para cutículas."
+    ]
+   ],
+   [
+    "dica",
+    "Alicate, espátula e cortadores precisam estar esterilizados antes de cada atendimento, ou ser de uso individual da cliente. Lixa e palito devem ser descartáveis ou individuais. Isso evita passar fungos, bactérias e vírus de uma pessoa para outra."
+   ],
+   [
+    "oferta"
+   ],
+   [
+    "p",
+    "Na pedicure, o cuidado é o mesmo, com um detalhe a mais: a pele dos pés costuma ser mais grossa e seca. Deixe os pés de molho por mais tempo e capriche no emoliente. Nos cantos da unha do pé, não cave nem corte para dentro, porque isso favorece a unha encravada. O corte da unha do pé deve ser reto, sem arredondar demais as laterais."
+   ],
+   [
+    "h2",
+    "Erros que mais machucam"
+   ],
+   [
+    "ol",
+    [
+     "Começar com a pele seca, sem amolecer.",
+     "Usar alicate cego ou de baixa qualidade.",
+     "Tentar tirar a cutícula inteira, até a raiz.",
+     "Cortar puxando, em vez de fechar o alicate com leveza.",
+     "Atender com pressa e sem boa iluminação.",
+     "Reaproveitar lixa de uma cliente na outra."
+    ]
+   ],
+   [
+    "h2",
+    "Quando não fazer a cutícula"
+   ],
+   [
+    "p",
+    "Se a pele ao redor da unha estiver vermelha, inchada, com pus, ferida aberta ou dor, não faça a cutilagem nesse dedo. Pode ser uma inflamação ou infecção, e mexer pode piorar. O certo é orientar a cliente a procurar um dermatologista. O mesmo vale para manchas na unha, unha descolando ou sinais de micose."
+   ],
+   [
+    "h2",
+    "Como treinar antes de atender clientes"
+   ],
+   [
+    "p",
+    "Comece pelas suas próprias mãos e pelos pés, depois peça para amigas e familiares. Treine a mão firme com o alicate em toques curtos, e cronometre sem pressa: velocidade vem com repetição, não com força. Observe sempre a reação de quem está sendo atendida. Ardência ou desconforto é sinal de que você está passando do limite."
+   ],
+   [
+    "p",
+    "Para quem quer trabalhar com unhas, dominar a cutilagem segura é o primeiro passo. A cliente volta quando sai sem dor e com a unha bonita por vários dias."
+   ],
+   [
+    "p",
+    "Outro ponto que faz diferença é a postura. Trabalhe com a mão da cliente apoiada numa almofada firme, com boa luz em cima da mesa, e com o seu cotovelo também apoiado. Mão solta no ar treme, e tremor perto da cutícula é corte na certa."
+   ]
+  ],
+  "faq": [
+   [
+    "Precisa tirar a cutícula para fazer a unha?",
+    "Não é obrigatório. Muitos profissionais apenas empurram e retiram a pele solta. Dermatologistas recomendam não remover a cutícula viva, porque ela protege a raiz da unha."
+   ],
+   [
+    "O que fazer se a cutícula sangrar?",
+    "Pare, pressione com algodão limpo, higienize com antisséptico e não continue naquele dedo. Se ficar vermelho, inchado ou com pus nos dias seguintes, procure um dermatologista."
+   ],
+   [
+    "Como evitar o bife na cutícula?",
+    "Amoleça bem a pele, use alicate afiado, corte em toques pequenos e nunca puxe a pele que ainda está presa."
+   ]
+  ]
+ },
+ {
+  "slug": "maquina-de-costura-embolando-linha",
+  "produto": "curso-manutencao-maquina-de-costura",
+  "data": "2026-12-17",
+  "titulo": "Máquina de costura embolando linha embaixo: causas e como resolver",
+  "seo_titulo": "Máquina de costura embolando linha embaixo | Afil",
+  "seo_desc": "A linha embola embaixo do tecido, faz ninho ou trava a máquina? Veja a causa mais comum, como passar a linha certo, regular a tensão e limpar a bobina.",
+  "h1": "Sua máquina de costura está <span>embolando a linha embaixo</span>?",
+  "lead": "Aquele ninho de linha no avesso do tecido quase sempre tem a ver com a linha de cima, e não com a bobina. Veja como achar a causa e resolver.",
+  "oferta_texto": "Pacote completo de manutenção e regulagem de máquinas de costura do Rodrigo Godoy: começa pela doméstica e avança para industriais, eletrônicas e motores, com grupo de alunos para tirar dúvidas e certificado.",
+  "corpo": [
+   [
+    "p",
+    "Você começa a costurar, a máquina faz um barulho estranho e, quando vira o tecido, tem um bolo de linha no avesso. Às vezes o tecido até trava e é puxado para dentro da chapa. É um dos problemas mais comuns de quem costura, em máquina doméstica ou industrial."
+   ],
+   [
+    "p",
+    "A boa notícia: na maioria das vezes não é defeito grave. É linha passada errado, tensão fora do lugar ou sujeira."
+   ],
+   [
+    "h2",
+    "Por que a linha embola embaixo"
+   ],
+   [
+    "p",
+    "Parece contraditório, mas quando o ninho aparece embaixo, o problema costuma estar em cima. Se a linha superior não passa pelos discos de tensão, ela chega frouxa demais, e a laçadeira não consegue fechar o ponto direito. A sobra de linha se acumula no avesso."
+   ],
+   [
+    "ul",
+    [
+     [
+      "Linha de cima passada errado.",
+      "Pulou um guia, o estica-fio ou não entrou entre os discos de tensão."
+     ],
+     [
+      "Passou a linha com o calcador abaixado.",
+      "Com o calcador abaixado, os discos de tensão ficam fechados e a linha não se encaixa entre eles."
+     ],
+     [
+      "Tensão superior frouxa demais.",
+      "O dial foi mexido ou está numa posição errada para o tecido."
+     ],
+     [
+      "Bobina mal colocada.",
+      "Bobina girando no sentido errado ou fora da mola de tensão da caixinha."
+     ],
+     [
+      "Sujeira na área da bobina.",
+      "Fiapos acumulados atrapalham a passagem da linha."
+     ],
+     [
+      "Agulha errada ou torta.",
+      "Agulha empenada ou grossa demais para o tecido falha o ponto."
+     ]
+    ]
+   ],
+   [
+    "h2",
+    "Passo a passo para resolver"
+   ],
+   [
+    "ol",
+    [
+     "Desligue a máquina da tomada antes de mexer.",
+     "Corte e retire o ninho de linha com cuidado, sem puxar o tecido à força.",
+     "Levante o calcador e suba a agulha até o ponto mais alto, girando o volante na sua direção.",
+     "Tire toda a linha de cima e passe de novo, seguindo cada guia na ordem do manual, inclusive o estica-fio.",
+     "Confira se a linha entrou entre os discos de tensão: com o calcador levantado, ela deve correr solta; com ele abaixado, deve oferecer resistência.",
+     "Retire a bobina, confira o sentido de giro indicado no manual e recoloque, passando a linha pela mola.",
+     "Teste num retalho do mesmo tecido antes de voltar à peça."
+    ]
+   ],
+   [
+    "oferta"
+   ],
+   [
+    "h2",
+    "Como acertar a tensão da linha"
+   ],
+   [
+    "p",
+    "Costure uma reta num retalho dobrado e olhe dos dois lados. O ponto ideal fica com o nó escondido no meio das camadas. Se aparecerem laçadas da linha de cima no avesso, a tensão superior está frouxa: aumente um pouco. Se a linha de baixo aparecer puxada para o lado direito do tecido, a tensão superior está apertada demais: diminua. Mexa em pequenos passos e teste de novo a cada ajuste."
+   ],
+   [
+    "dica",
+    "Antes de mexer no parafuso da caixinha da bobina, ajuste só o dial da tensão superior. Na maioria das máquinas domésticas, a tensão de baixo vem regulada de fábrica e raramente precisa mudar."
+   ],
+   [
+    "h2",
+    "Limpeza que evita o problema"
+   ],
+   [
+    "p",
+    "Fiapo é o inimigo silencioso da máquina de costura. Com a máquina desligada da tomada, retire a chapa da agulha e a caixinha da bobina e tire os fiapos com um pincel macio. Lubrifique só nos pontos e com o óleo indicados no manual. Troque a agulha com frequência, porque agulha gasta também causa ponto falhado e linha quebrando."
+   ],
+   [
+    "p",
+    "Também vale conferir a combinação de agulha, linha e tecido. Tecido grosso, como jeans, pede agulha mais grossa; tecido fino pede agulha fina. Linha muito grossa para a agulha passa com atrito e embola com mais facilidade. Use a mesma linha em cima e na bobina sempre que possível."
+   ],
+   [
+    "h2",
+    "Quando é caso de técnico"
+   ],
+   [
+    "ul",
+    [
+     "A linha continua embolando mesmo passada certo e com a tensão regulada.",
+     "A máquina pula ponto em todo tipo de tecido.",
+     "A agulha bate na chapa ou quebra com frequência.",
+     "Há barulho de batida ou o volante fica pesado."
+    ]
+   ],
+   [
+    "p",
+    "Esses sinais podem indicar laçadeira fora do ponto ou peças desreguladas, um ajuste interno que pede ferramenta e conhecimento. Técnico de máquina de costura é procurado por costureiras, ateliês e confecções, porque máquina parada é encomenda atrasada."
+   ]
+  ],
+  "faq": [
+   [
+    "Por que a linha embola embaixo se o problema é em cima?",
+    "Porque a linha de cima fora dos discos de tensão chega frouxa ao avesso, e a sobra se acumula embaixo do tecido. Passar a linha de cima de novo, com o calcador levantado, resolve a maioria dos casos."
+   ],
+   [
+    "Preciso mexer na tensão da bobina?",
+    "Quase nunca. Comece pela linha de cima e pelo dial de tensão superior. Mexa na caixinha só se o problema continuar e em ajustes bem pequenos."
+   ],
+   [
+    "De quanto em quanto tempo limpar a máquina?",
+    "Depende do uso, mas tirar os fiapos da área da bobina com frequência, principalmente depois de costurar tecidos que soltam muito pelo, evita ponto falhado e esforço do motor."
+   ]
+  ],
+  "produtos_extra": [
+   "curso-de-costura-do-zero"
+  ]
+ },
+ {
+  "slug": "corte-masculino-para-cada-formato-de-rosto",
+  "produto": "curso-visagismo-barbearia",
+  "data": "2026-12-17",
+  "titulo": "Corte masculino para cada formato de rosto: como o barbeiro escolhe",
+  "seo_titulo": "Corte masculino para cada formato de rosto | Afil",
+  "seo_desc": "Cliente pede \"faz o que achar melhor\" e você trava? Veja como identificar o formato do rosto e qual corte e barba equilibram cada tipo.",
+  "h1": "O cliente diz \"faz o que achar melhor\" e <span>você não sabe o que indicar</span>?",
+  "lead": "Saber o formato do rosto é o primeiro passo para indicar um corte que valoriza. Veja como identificar cada tipo e o que costuma funcionar.",
+  "oferta_texto": "Curso de visagismo aplicado à barbearia, do Eduardo Muller, para barbeiros que querem indicar o corte e a barba certos para cada rosto.",
+  "corpo": [
+   [
+    "p",
+    "O corte pode sair tecnicamente perfeito e, mesmo assim, o cliente não gostar. Muitas vezes o motivo é simples: o corte não combinou com o formato do rosto. É aí que entra o visagismo, que estuda como cabelo e barba mudam a percepção do rosto."
+   ],
+   [
+    "p",
+    "A ideia geral é buscar equilíbrio. Onde o rosto é largo, evitar volume nas laterais. Onde é comprido, evitar altura demais no topo. Onde falta definição, criar linhas."
+   ],
+   [
+    "h2",
+    "Como identificar o formato do rosto"
+   ],
+   [
+    "ol",
+    [
+     "Peça para o cliente tirar boné e óculos e prender o cabelo para trás, se for comprido.",
+     "Observe de frente, com o rosto relaxado.",
+     "Compare a largura da testa, das maçãs do rosto e do maxilar.",
+     "Compare a largura total com o comprimento, da linha do cabelo ao queixo.",
+     "Repare se o maxilar é marcado e reto ou arredondado."
+    ]
+   ],
+   [
+    "p",
+    "Uma foto de frente, tirada com o celular na altura dos olhos, ajuda bastante. Na tela fica mais fácil comparar larguras e ver se o rosto é mais comprido ou mais largo. Muitos rostos misturam características de dois formatos. Nesse caso, observe qual traço chama mais atenção e trabalhe a partir dele."
+   ],
+   [
+    "h2",
+    "O que costuma funcionar em cada formato"
+   ],
+   [
+    "ul",
+    [
+     [
+      "Oval.",
+      "Proporções equilibradas, testa um pouco mais larga que o queixo. É o formato mais versátil e aceita a maioria dos cortes."
+     ],
+     [
+      "Redondo.",
+      "Largura e comprimento parecidos, sem ângulos marcados. Laterais mais curtas e um pouco de volume no topo ajudam a alongar. Barba mais cheia no queixo e mais rente nas laterais também alonga."
+     ],
+     [
+      "Quadrado.",
+      "Testa e maxilar largos e retos. Cortes clássicos e degradês valorizam o maxilar. Para suavizar, um topo com textura quebra a rigidez."
+     ],
+     [
+      "Retangular ou comprido.",
+      "Mais comprido que largo. Evite topete muito alto. Um pouco de volume nas laterais e franja ou topo mais baixo equilibram."
+     ],
+     [
+      "Triangular.",
+      "Maxilar mais largo que a testa. Um pouco mais de volume em cima equilibra a parte de baixo, e a barba pode ser mais curta nas laterais."
+     ],
+     [
+      "Diamante.",
+      "Maçãs do rosto largas, testa e queixo estreitos. Volume na testa e barba que preencha o queixo equilibram."
+     ]
+    ]
+   ],
+   [
+    "oferta"
+   ],
+   [
+    "h2",
+    "A barba também muda o rosto"
+   ],
+   [
+    "p",
+    "A barba é uma ferramenta poderosa de visagismo. Ela pode alongar um rosto redondo, dar definição a um maxilar pouco marcado ou suavizar um queixo muito pontudo. Antes de desenhar, observe para onde o rosto precisa de mais peso visual e onde precisa de menos. Linhas de contorno retas passam mais firmeza; linhas mais naturais passam leveza."
+   ],
+   [
+    "h2",
+    "Não é só formato: ouça o cliente"
+   ],
+   [
+    "p",
+    "O formato do rosto é um ponto de partida, não uma regra fechada. Leve em conta o tipo de cabelo, entradas, redemoinhos, a profissão e o estilo de vida do cliente. Um corte que pede finalização todo dia não serve para quem não quer perder tempo de manhã. Pergunte também o que ele não gosta no próprio visual. Isso diz muito sobre o que você deve disfarçar ou valorizar."
+   ],
+   [
+    "dica",
+    "Antes de pegar a máquina, explique em uma frase o que vai fazer e por quê. Por exemplo: \"vou deixar as laterais mais baixas para alongar o rosto\". O cliente se sente atendido por um especialista e confia mais no resultado."
+   ],
+   [
+    "ul",
+    [
+     [
+      "Que tipo de cabelo é o seu?",
+      "Liso, ondulado, cacheado ou crespo muda o volume e a forma como o corte assenta."
+     ],
+     [
+      "Quanto tempo você gasta arrumando o cabelo?",
+      "Define se o corte pode pedir pomada e secador ou se precisa ficar bom sozinho."
+     ],
+     [
+      "O que você não gosta no seu visual hoje?",
+      "Mostra o que precisa ser disfarçado, como entradas, rosto largo ou queixo pequeno."
+     ],
+     [
+      "Tem alguma regra no trabalho?",
+      "Alguns ambientes pedem um visual mais discreto."
+     ]
+    ]
+   ],
+   [
+    "h2",
+    "Por que isso diferencia a sua barbearia"
+   ],
+   [
+    "p",
+    "Quando o barbeiro indica o corte com segurança e explica o motivo, o atendimento deixa de ser só execução e vira consultoria. O cliente indeciso sai satisfeito, volta e indica. É uma forma de se diferenciar das barbearias da região sem depender de preço baixo."
+   ]
+  ],
+  "faq": [
+   [
+    "Qual o formato de rosto mais fácil de cortar?",
+    "O oval, porque tem proporções equilibradas e combina com a maioria dos cortes."
+   ],
+   [
+    "Que corte alonga um rosto redondo?",
+    "Em geral, laterais mais curtas com um pouco de volume no topo. A barba mais cheia no queixo também ajuda a alongar."
+   ],
+   [
+    "O que é visagismo na barbearia?",
+    "É o estudo de como corte e barba mudam a percepção do rosto, usado para indicar o visual que mais valoriza cada cliente."
+   ]
+  ]
+ },
+ {
+  "slug": "disjuntor-desarmando-sozinho",
+  "produto": "curso-de-eletricista-online",
+  "data": "2026-12-17",
+  "titulo": "Disjuntor desarmando sozinho: causas e o que fazer com segurança",
+  "seo_titulo": "Disjuntor desarmando sozinho: o que pode ser | Afil",
+  "seo_desc": "O disjuntor cai quando liga o chuveiro, quando chove ou do nada? Veja as causas mais comuns, como testar com segurança e quando chamar um eletricista.",
+  "h1": "O disjuntor da sua casa <span>fica desarmando sozinho</span>?",
+  "lead": "Disjuntor que cai não é defeito, é aviso. Ele está protegendo a instalação. Veja como descobrir o motivo sem se arriscar.",
+  "oferta_texto": "Curso completo de eletricista da engenheira Rafaela Mendes, com apostila em capítulos práticos, videoaulas, exercícios e conteúdo baseado na NBR 5410, sobre montagem e manutenção de instalações elétricas. Certificado de 80h.",
+  "corpo": [
+   [
+    "p",
+    "O disjuntor existe para desligar o circuito quando algo sai do normal. Se ele está caindo, a instalação está pedindo atenção. Trocar por um disjuntor maior para ele parar de desarmar é um erro perigoso: o fio continua o mesmo e pode esquentar até derreter."
+   ],
+   [
+    "dica",
+    "Segurança em primeiro lugar: antes de mexer em tomada, interruptor ou fio, desligue o disjuntor do circuito e confira se a energia foi cortada. Nunca abra o quadro com as mãos molhadas ou pisando em chão molhado. Serviço no quadro, troca de fiação e instalação de chuveiro devem ser feitos por profissional habilitado."
+   ],
+   [
+    "h2",
+    "As causas mais comuns"
+   ],
+   [
+    "ul",
+    [
+     [
+      "Sobrecarga.",
+      "Aparelhos demais ligados no mesmo circuito ao mesmo tempo, como chuveiro, micro-ondas e ferro. O disjuntor costuma cair depois de alguns segundos ou minutos de uso."
+     ],
+     [
+      "Curto-circuito.",
+      "Fio encostando em outro ou na carcaça. O desarme é imediato, muitas vezes com estalo ou faísca."
+     ],
+     [
+      "Fuga de corrente.",
+      "Corrente escapando para a terra por umidade, isolamento danificado ou aparelho com defeito. É o que derruba o DR, o dispositivo diferencial residual."
+     ],
+     [
+      "Aparelho com defeito.",
+      "Resistência de chuveiro queimada, motor em curto ou fonte danificada."
+     ],
+     [
+      "Mau contato.",
+      "Conexão frouxa esquenta, oxida e pode fazer o disjuntor atuar."
+     ],
+     [
+      "Disjuntor gasto ou mal dimensionado.",
+      "Depois de muitos anos, ou se foi escolhido errado para o circuito, ele pode atuar fora de hora. Quem define a troca é o eletricista."
+     ]
+    ]
+   ],
+   [
+    "h2",
+    "Como descobrir a causa com segurança"
+   ],
+   [
+    "ol",
+    [
+     "Repare quando ele cai: na hora em que liga um aparelho, depois de um tempo de uso, ou quando chove.",
+     "Desligue da tomada todos os aparelhos daquele circuito.",
+     "Religue o disjuntor. Se ele cair na hora, mesmo sem nada ligado, pode ser curto na fiação: não insista e chame um eletricista.",
+     "Se ele segurar, vá ligando os aparelhos um por um. Se cair num aparelho específico, o problema provavelmente está nele.",
+     "Se só cair com vários aparelhos ligados juntos, é sinal de sobrecarga: distribua o uso e peça a avaliação do circuito."
+    ]
+   ],
+   [
+    "oferta"
+   ],
+   [
+    "p",
+    "Anote o que você observou: qual disjuntor caiu, em que horário, quais aparelhos estavam ligados e se estava chovendo. Essas informações ajudam muito o eletricista a chegar na causa mais rápido, e evitam troca de peça no escuro."
+   ],
+   [
+    "h2",
+    "Quando o disjuntor cai com chuva"
+   ],
+   [
+    "p",
+    "Se o desarme acontece em dias de chuva, desconfie de umidade em tomadas externas, luminárias de jardim, caixas de passagem ou fiação mal protegida. A água cria um caminho para a corrente escapar, e o DR atua. Nesse caso, a solução não é tirar o DR, que protege contra choque, e sim achar e vedar o ponto de umidade."
+   ],
+   [
+    "h2",
+    "Quando o disjuntor cai ao ligar o chuveiro"
+   ],
+   [
+    "p",
+    "O chuveiro elétrico é o aparelho que mais consome energia numa casa comum. Se o disjuntor cai assim que ele liga, pode ser resistência em curto, fiação fina demais para a potência, conexão frouxa no chuveiro ou disjuntor errado para o circuito. Fio escurecido ou com cheiro de queimado perto do chuveiro é sinal de superaquecimento: desligue o circuito e chame um profissional."
+   ],
+   [
+    "h2",
+    "O que nunca fazer"
+   ],
+   [
+    "ol",
+    [
+     "Trocar o disjuntor por um de amperagem maior sem trocar a fiação.",
+     "Prender ou travar a alavanca para ele não cair.",
+     "Retirar o DR porque ele desarma.",
+     "Fazer emenda com fita isolante de qualquer jeito dentro de caixa apertada.",
+     "Ligar vários aparelhos fortes no mesmo benjamim ou extensão."
+    ]
+   ],
+   [
+    "p",
+    "Entender o porquê de cada proteção é o que separa um serviço seguro de um improviso. A norma brasileira de instalações elétricas de baixa tensão, a NBR 5410, define como dimensionar circuitos, fios e dispositivos de proteção. Quem domina esse básico resolve o problema na origem, em vez de só religar o disjuntor."
+   ]
+  ],
+  "faq": [
+   [
+    "Posso trocar o disjuntor por um maior para ele parar de cair?",
+    "Não. O disjuntor protege o fio. Um disjuntor maior deixa passar mais corrente do que a fiação aguenta, e o fio pode esquentar e causar incêndio."
+   ],
+   [
+    "Por que o DR desarma quando chove?",
+    "Normalmente por umidade em algum ponto externo, como tomada, luminária ou caixa de passagem, que cria fuga de corrente. O ponto molhado precisa ser encontrado e vedado."
+   ],
+   [
+    "Disjuntor caindo é perigoso?",
+    "O desarme em si é a proteção funcionando. O perigo é ignorar o aviso ou tentar burlar o disjuntor. Se ele cai com frequência, peça a avaliação de um eletricista."
+   ]
+  ]
+ },
+ {
+  "slug": "extensao-de-cilios-caindo-rapido",
+  "produto": "curso-extensao-de-cilios",
+  "data": "2026-12-17",
+  "titulo": "Extensão de cílios caindo rápido: por que acontece e como fazer durar",
+  "seo_titulo": "Extensão de cílios caindo rápido? Veja a causa | Afil",
+  "seo_desc": "A extensão de cílios das suas clientes cai em poucos dias? Veja as causas mais comuns, do preparo à cola, e o passo a passo para a aplicação durar mais.",
+  "h1": "A extensão de cílios das suas clientes <span>está caindo rápido</span>?",
+  "lead": "Quando a cliente volta com os fios caindo em poucos dias, quase sempre o problema está no preparo, no isolamento ou na quantidade de cola. Veja onde olhar.",
+  "oferta_texto": "Curso com mais de 80 aulas, do básico ao avançado: higienização e mapping, isolamento, treino na boneca, fio a fio, volume brasileiro, híbrido, lash lifting, manutenção e remoção.",
+  "corpo": [
+   [
+    "p",
+    "Pouca coisa frustra mais uma lash designer do que a cliente voltar com metade dos fios no chão. Além de exigir retrabalho, ela começa a desconfiar do serviço. A boa notícia é que a maioria das causas está na técnica, e técnica se corrige."
+   ],
+   [
+    "p",
+    "Antes de tudo, lembre que os cílios naturais têm um ciclo e caem um pouco todos os dias. Quando um cílio natural cai, a extensão vai junto. Isso é normal. O problema é quando muitos fios caem logo nos primeiros dias."
+   ],
+   [
+    "h2",
+    "As causas mais comuns"
+   ],
+   [
+    "ul",
+    [
+     [
+      "Higienização fraca.",
+      "Oleosidade natural, resto de maquiagem e creme nos cílios impedem a cola de aderir bem."
+     ],
+     [
+      "Isolamento malfeito.",
+      "Extensão colada em dois cílios naturais ao mesmo tempo. Quando um deles cresce ou cai, puxa o outro, incomoda a cliente e solta o fio."
+     ],
+     [
+      "Cola em excesso ou de menos.",
+      "Pouca cola não segura. Cola demais forma bolinha, fica pesada e pode grudar fios vizinhos."
+     ],
+     [
+      "Fio pesado demais.",
+      "Extensão grossa ou longa demais para o cílio natural da cliente sobrecarrega o fio e acelera a queda."
+     ],
+     [
+      "Ambiente.",
+      "Temperatura e umidade do ar interferem na secagem da cola. Siga as orientações do fabricante da cola que você usa."
+     ],
+     [
+      "Cuidados da cliente.",
+      "Molhar cedo demais, esfregar os olhos, usar demaquilante oleoso ou dormir de bruços com o rosto no travesseiro."
+     ]
+    ]
+   ],
+   [
+    "p",
+    "Uma dica para achar o culpado: observe como os fios estão caindo. Se a extensão cai sozinha, sem o cílio natural, a cola não aderiu, e o problema costuma estar na higienização, na quantidade de cola ou na secagem. Se cai junto com o cílio natural antes da hora, desconfie de isolamento ou de fio pesado demais."
+   ],
+   [
+    "h2",
+    "Passo a passo para a extensão durar mais"
+   ],
+   [
+    "ol",
+    [
+     "Higienize bem os cílios naturais antes da aplicação, sem deixar resíduo de óleo ou maquiagem.",
+     "Faça o mapping: defina tamanho e curvatura de acordo com o olho e com a força do cílio natural.",
+     "Isole um cílio natural de cada vez, conferindo que ele está totalmente separado dos vizinhos.",
+     "Mergulhe só a ponta da extensão na cola, numa quantidade pequena e sempre igual.",
+     "Encoste a extensão no cílio natural um pouco afastada da pele, sem tocar a pálpebra.",
+     "Ao terminar, passe a escovinha e confira se nenhum fio ficou grudado em outro.",
+     "Explique os cuidados para casa antes de a cliente ir embora."
+    ]
+   ],
+   [
+    "oferta"
+   ],
+   [
+    "h2",
+    "Como checar se o isolamento ficou bom"
+   ],
+   [
+    "p",
+    "Ao final, penteie os cílios com a escovinha, de baixo para cima, em grupos pequenos. Fios bem isolados se movem sozinhos, cada um no seu lugar. Se dois ou mais se movem juntos, estão grudados: separe com a pinça antes de a cola curar totalmente. Esse cuidado evita desconforto para a cliente e queda antecipada."
+   ],
+   [
+    "dica",
+    "Higiene e segurança: use material limpo e higienizado, proteja os cílios inferiores durante a aplicação e nunca deixe a cola encostar na pele ou no olho. Se a cliente estiver com olho vermelho, irritado, com terçol ou inflamação, não aplique e oriente a procurar um oftalmologista. Ardência, inchaço ou coceira depois da aplicação também pedem avaliação médica."
+   ],
+   [
+    "h2",
+    "Cuidados que a cliente precisa seguir"
+   ],
+   [
+    "ul",
+    [
+     "Evitar molhar os cílios nas primeiras horas, conforme a orientação da cola usada.",
+     "Não esfregar os olhos nem puxar os fios.",
+     "Usar demaquilante sem óleo na região dos olhos.",
+     "Pentear os cílios todo dia com uma escovinha limpa.",
+     "Voltar para a manutenção no prazo que você indicar."
+    ]
+   ],
+   [
+    "h2",
+    "Treine antes de atender"
+   ],
+   [
+    "p",
+    "Isolamento firme e quantidade certa de cola são questão de repetição. Treinar na boneca permite acertar o movimento da pinça e a medida da cola sem pressa e sem risco para ninguém. Quando a técnica fica automática, a aplicação fica mais rápida e a retenção melhora."
+   ],
+   [
+    "p",
+    "Também vale anotar na ficha de cada cliente o que foi usado: tamanho, curvatura, espessura dos fios e como estava a retenção na manutenção anterior. Com esse histórico, fica fácil perceber se a queda tem a ver com a técnica, com o tipo de fio ou com os hábitos da cliente, e ajustar no próximo atendimento."
+   ]
+  ],
+  "faq": [
+   [
+    "É normal a extensão de cílios cair?",
+    "Um pouco, sim. Os cílios naturais caem e se renovam todos os dias, e a extensão sai junto. Queda grande nos primeiros dias indica problema de preparo, isolamento ou cola."
+   ],
+   [
+    "Por que fio grudado faz a extensão cair?",
+    "Porque os cílios naturais crescem em tempos diferentes. Quando dois estão presos à mesma extensão, um puxa o outro, incomoda e o fio se solta antes da hora."
+   ],
+   [
+    "Posso aplicar extensão em olho irritado?",
+    "Não. Com olho vermelho, irritado ou com inflamação, a cliente deve procurar um oftalmologista antes de qualquer aplicação."
+   ]
+  ]
+ },
+ {
+  "slug": "procv-nao-funciona-excel",
+  "produto": "curso-pacote-office-completo",
+  "data": "2026-12-17",
+  "titulo": "PROCV não funciona no Excel: por que dá #N/D e como resolver",
+  "seo_titulo": "PROCV não funciona? Por que dá #N/D e como resolver | Afil",
+  "seo_desc": "Seu PROCV dá #N/D mesmo com o valor na planilha? Veja as causas mais comuns, como corrigir cada uma e o jeito certo de arrastar a fórmula sem errar.",
+  "h1": "Seu PROCV dá <span>#N/D mesmo com o valor na planilha</span>?",
+  "lead": "O PROCV é a função que mais aparece em teste de vaga de escritório e também a que mais trava quem está começando. Quase sempre o erro tem uma de poucas causas, e todas têm conserto.",
+  "oferta_texto": "Formação de 90 horas que vai do básico ao avançado, com módulos de Excel sobre planilhas, tabelas, atalhos, formatação condicional, gráficos e funções. Tem certificado de conclusão e acesso vitalício.",
+  "corpo": [
+   [
+    "p",
+    "O PROCV procura um valor na primeira coluna de uma tabela e devolve o que está em outra coluna da mesma linha. Serve para puxar o preço de um produto pelo código, o nome de um cliente pelo CPF, o salário de um funcionário pela matrícula. Quando funciona, economiza horas. Quando não funciona, aparece #N/D, #REF! ou um valor errado, e a pessoa não entende por quê."
+   ],
+   [
+    "h2",
+    "Como o PROCV deve ser escrito"
+   ],
+   [
+    "p",
+    "A fórmula tem quatro partes, separadas por ponto e vírgula no Excel em português:"
+   ],
+   [
+    "prompt",
+    "=PROCV(valor_procurado; tabela; número_da_coluna; FALSO)"
+   ],
+   [
+    "ul",
+    [
+     [
+      "Valor procurado.",
+      "O que você quer achar, por exemplo o código do produto na célula A2."
+     ],
+     [
+      "Tabela.",
+      "O intervalo onde está a informação. A coluna do valor procurado precisa ser a primeira da esquerda desse intervalo."
+     ],
+     [
+      "Número da coluna.",
+      "Contando a partir da primeira coluna da tabela, em qual coluna está a resposta."
+     ],
+     [
+      "FALSO.",
+      "Pede a correspondência exata. Sem ele, o Excel pode devolver um valor aproximado e errado."
+     ]
+    ]
+   ],
+   [
+    "h2",
+    "As causas mais comuns do #N/D"
+   ],
+   [
+    "p",
+    "O #N/D quer dizer que o Excel não achou o valor. Se você está vendo o valor ali na tela, uma destas é a culpada:"
+   ],
+   [
+    "ol",
+    [
+     [
+      "Espaço escondido.",
+      "\"Maria\" e \"Maria \" são diferentes para o Excel. Dados copiados de sistema ou de site costumam vir com espaço no fim."
+     ],
+     [
+      "Número guardado como texto.",
+      "Um lado tem 1050 como número e o outro tem 1050 como texto. Na tela parecem iguais, mas o PROCV não casa os dois. Um sinal comum é o número alinhado à esquerda ou com um triângulo verde no canto da célula."
+     ],
+     [
+      "Coluna de busca fora do lugar.",
+      "O PROCV só procura na primeira coluna do intervalo. Se o código está na coluna C e a tabela começa na B, não vai achar."
+     ],
+     [
+      "Faltou o FALSO.",
+      "Sem o quarto argumento, a busca aproximada pode dar #N/D ou trazer a linha errada."
+     ],
+     [
+      "Tabela que andou ao arrastar.",
+      "Você arrastou a fórmula para baixo e o intervalo desceu junto, deixando linhas de fora."
+     ]
+    ]
+   ],
+   [
+    "oferta"
+   ],
+   [
+    "h2",
+    "Como corrigir cada uma"
+   ],
+   [
+    "ul",
+    [
+     [
+      "Espaços.",
+      "Crie uma coluna auxiliar com =ARRUMAR(A2), que tira os espaços sobrando, e use essa coluna na busca."
+     ],
+     [
+      "Número como texto.",
+      "Selecione a coluna, clique no aviso de erro e escolha converter em número. Outra saída é usar =VALOR(A2) numa coluna auxiliar."
+     ],
+     [
+      "Coluna fora do lugar.",
+      "Comece o intervalo da tabela exatamente na coluna onde está o valor procurado."
+     ],
+     [
+      "Tabela que anda.",
+      "Trave o intervalo com cifrão, por exemplo $E$2:$G$200. Assim ele não muda quando você arrasta a fórmula. A tecla F4 coloca os cifrões para você."
+     ]
+    ]
+   ],
+   [
+    "dica",
+    "Antes de mexer na fórmula, teste se os dois valores são mesmo iguais. Numa célula vazia, digite =A2=E5 (trocando pelas suas células). Se der FALSO, o problema está nos dados e não no PROCV."
+   ],
+   [
+    "h2",
+    "Outros erros que aparecem no PROCV"
+   ],
+   [
+    "ul",
+    [
+     [
+      "#REF!",
+      "O número da coluna é maior que a quantidade de colunas da tabela. Se a tabela tem 3 colunas, não dá para pedir a coluna 4."
+     ],
+     [
+      "#VALOR!",
+      "O número da coluna está menor que 1, ou a fórmula tem algum argumento inválido."
+     ],
+     [
+      "Valor errado sem erro.",
+      "Quase sempre é a busca aproximada. Confira se o quarto argumento é FALSO."
+     ]
+    ]
+   ],
+   [
+    "p",
+    "Se o valor pode mesmo não existir na tabela e você não quer ver #N/D no relatório, envolva a fórmula com SEERRO: =SEERRO(PROCV(A2;$E$2:$G$200;3;FALSO);\"Não encontrado\"). Use só depois de ter certeza de que a fórmula está certa, senão ele esconde o erro de verdade."
+   ],
+   [
+    "h2",
+    "E o PROCX?"
+   ],
+   [
+    "p",
+    "Nas versões mais novas do Excel existe o PROCX, que procura em qualquer coluna, não só na primeira, e já vem com busca exata. Mesmo assim, o PROCV continua em muita planilha de empresa e cai em teste de seleção, então vale dominar os dois."
+   ],
+   [
+    "h2",
+    "Como treinar para o teste da vaga"
+   ],
+   [
+    "p",
+    "Monte uma tabela simples com código, produto e preço. Em outra aba, faça uma lista de pedidos só com o código e use o PROCV para puxar o produto e o preço. Depois, estrague de propósito: coloque um espaço num código, troque um número por texto, apague o FALSO. Ver o erro acontecer e saber consertar é o que dá segurança na hora da prova prática."
+   ]
+  ],
+  "faq": [
+   [
+    "Por que o PROCV dá #N/D se o valor existe?",
+    "Na maioria das vezes há um espaço escondido, um número guardado como texto ou a coluna de busca não é a primeira do intervalo. Teste com =A2=E5 para ver se os valores são realmente iguais."
+   ],
+   [
+    "O que significa o FALSO no final do PROCV?",
+    "Ele pede a correspondência exata. Sem ele, o Excel faz busca aproximada e pode trazer um resultado errado."
+   ],
+   [
+    "Dá para o PROCV procurar à esquerda?",
+    "Não. O PROCV só procura na primeira coluna do intervalo e devolve valores à direita. Para procurar em qualquer coluna, use o PROCX ou a combinação ÍNDICE e CORRESP."
+   ]
+  ]
+ },
+ {
+  "slug": "treino-funcional-em-casa-para-iniciantes",
+  "produto": "treinos-funcionais-em-casa",
+  "data": "2026-12-17",
+  "titulo": "Treino funcional em casa para iniciantes: como começar sem academia",
+  "seo_titulo": "Treino funcional em casa para iniciantes | Afil",
+  "seo_desc": "Sem dinheiro para academia e sem saber o que treinar sozinho? Veja como montar um treino funcional em casa, os exercícios básicos e os erros de quem começa.",
+  "h1": "Quer treinar em casa mas <span>não sabe nem por onde começar</span>?",
+  "lead": "O treino funcional usa movimentos do dia a dia, como agachar, empurrar e puxar, e dá para fazer na sala, com o peso do corpo. Veja como montar o seu primeiro treino com segurança.",
+  "oferta_texto": "Mais de 500 treinos de funcional para variar a rotina e treinar onde estiver, com acesso pela Hotmart no celular ou no computador.",
+  "corpo": [
+   [
+    "p",
+    "Muita gente desiste de treinar porque a mensalidade da academia não cabe no bolso ou porque o horário não fecha com a rotina. O treino funcional resolve as duas coisas: quase não precisa de equipamento e cabe no tempo que sobra. O problema é que, sozinho em casa, bate a dúvida de o que fazer, quanto fazer e em que ordem."
+   ],
+   [
+    "dica",
+    "Se você tem alguma condição de saúde, dor nas articulações, está grávida ou ficou muito tempo parado, converse com um médico antes de começar. Durante o treino, dor forte, tontura ou falta de ar são sinal para parar."
+   ],
+   [
+    "h2",
+    "O que é treino funcional"
+   ],
+   [
+    "p",
+    "É o treino que trabalha o corpo inteiro com movimentos parecidos com os que você faz no dia a dia: levantar da cadeira, pegar uma sacola do chão, subir escada, carregar peso. Em vez de isolar um músculo por vez, o funcional junta força, equilíbrio, coordenação e fôlego no mesmo treino."
+   ],
+   [
+    "h2",
+    "Os exercícios básicos para começar"
+   ],
+   [
+    "ul",
+    [
+     [
+      "Agachamento.",
+      "Pés na largura dos ombros, desça como se fosse sentar numa cadeira, joelhos na direção dos pés. No começo, pode usar uma cadeira de verdade como apoio."
+     ],
+     [
+      "Flexão com apoio.",
+      "Mãos na parede, na mesa ou no chão com os joelhos apoiados. Corpo reto, desça o peito devagar."
+     ],
+     [
+      "Prancha.",
+      "Antebraços e pontas dos pés no chão, corpo em linha reta, barriga firme. Se estiver difícil, apoie os joelhos."
+     ],
+     [
+      "Afundo.",
+      "Um passo à frente e desça o joelho de trás em direção ao chão. Segure numa parede se perder o equilíbrio."
+     ],
+     [
+      "Ponte de glúteo.",
+      "Deitado de barriga para cima, joelhos dobrados, suba o quadril e desça devagar."
+     ],
+     [
+      "Polichinelo.",
+      "Para aquecer e acelerar o coração. Se tiver dor no joelho ou morar em apartamento, faça a versão sem pulo, abrindo um braço e uma perna por vez."
+     ]
+    ]
+   ],
+   [
+    "oferta"
+   ],
+   [
+    "h2",
+    "Como montar o seu treino"
+   ],
+   [
+    "ol",
+    [
+     "Aqueça de 5 a 10 minutos: marcha parada, giro de braços, polichinelo sem pulo.",
+     "Escolha 4 ou 5 exercícios que trabalhem partes diferentes do corpo: pernas, peito e braços, abdômen, glúteo.",
+     "Faça um exercício depois do outro, em circuito, com pausa curta entre eles.",
+     "Comece com poucas rodadas e aumente aos poucos, conforme o corpo for se acostumando.",
+     "Termine com alongamento leve e respiração calma."
+    ]
+   ],
+   [
+    "p",
+    "Três ou quatro vezes por semana já é um bom começo para quem está parado. Mais importante do que treinar pesado é treinar com frequência e sem se machucar."
+   ],
+   [
+    "h2",
+    "Os erros de quem começa sozinho"
+   ],
+   [
+    "ol",
+    [
+     [
+      "Pular o aquecimento.",
+      "Músculo frio é mais fácil de machucar."
+     ],
+     [
+      "Querer velocidade antes da técnica.",
+      "Faça devagar e certo. A velocidade vem depois."
+     ],
+     [
+      "Joelho entrando no agachamento.",
+      "Mantenha os joelhos alinhados com a ponta dos pés."
+     ],
+     [
+      "Prender a respiração.",
+      "Solte o ar na parte mais difícil do movimento."
+     ],
+     [
+      "Fazer sempre o mesmo treino.",
+      "O corpo se acostuma e a motivação cai. Variar os exercícios ajuda a manter o hábito."
+     ],
+     [
+      "Exagerar no primeiro dia.",
+      "Dor muscular forte no dia seguinte faz muita gente desistir. Comece leve."
+     ]
+    ]
+   ],
+   [
+    "h2",
+    "Como não desistir na segunda semana"
+   ],
+   [
+    "p",
+    "Marque o treino na agenda como um compromisso, no mesmo horário. Deixe um espaço livre na sala e uma roupa separada. Tenha uma lista de treinos prontos para não perder tempo decidindo o que fazer. E anote os dias em que treinou: ver a sequência crescendo dá vontade de continuar."
+   ],
+   [
+    "p",
+    "Outra ajuda é treinar com alguém da casa ou combinar com um amigo de mandar mensagem quando terminar o treino. Ter alguém esperando a sua resposta deixa mais difícil pular o dia. E respeite o descanso: dormir bem e ter dias mais leves faz parte do treino, não é preguiça."
+   ],
+   [
+    "p",
+    "Se der, use um tapete ou colchonete para os exercícios no chão e um tênis firme para os de pé. Uma garrafa de água por perto também ajuda."
+   ]
+  ],
+  "faq": [
+   [
+    "Treino funcional em casa funciona para iniciante?",
+    "Funciona, desde que você comece com movimentos simples, aprenda a técnica e aumente a dificuldade aos poucos. Quem tem problema de saúde deve conversar com um médico antes."
+   ],
+   [
+    "Preciso de equipamento para treinar funcional em casa?",
+    "Não. Dá para começar só com o peso do corpo. Um colchonete deixa os exercícios no chão mais confortáveis."
+   ],
+   [
+    "Quantas vezes por semana devo treinar?",
+    "Para quem está começando, três ou quatro vezes por semana é um bom ponto de partida, com dias de descanso entre os treinos mais puxados."
+   ]
+  ]
+ },
+ {
+  "slug": "como-perder-o-medo-de-falar-ingles",
+  "produto": "curso-de-ingles-online",
+  "data": "2026-12-17",
+  "titulo": "Como perder o medo de falar inglês: o que fazer quando você trava",
+  "seo_titulo": "Como perder o medo de falar inglês | Afil",
+  "seo_desc": "Você entende inglês mas trava na hora de falar? Veja por que isso acontece e um plano prático, com exercícios diários, para destravar a conversação.",
+  "h1": "Você entende inglês, mas <span>trava na hora de falar</span>?",
+  "lead": "É a situação mais comum de quem estudou anos de gramática: lê, entende um pouco, mas quando precisa abrir a boca, some tudo. A boa notícia é que falar se treina, como qualquer outra habilidade.",
+  "oferta_texto": "O Método Talkers trabalha leitura, escrita, audição e fala com aulas práticas e expressões usadas na vida real. São mais de 100 aulas e, segundo o produtor, grupo no Telegram com professor e encontros mensais ao vivo por 1 ano.",
+  "corpo": [
+   [
+    "p",
+    "Quem trava no inglês geralmente não tem falta de conhecimento. Tem falta de prática falando. A escola ensinou a preencher lacunas e decorar regras, mas quase nunca colocou a pessoa para falar de verdade. Na hora da conversa, o cérebro tenta montar a frase perfeita, traduzindo palavra por palavra, e a outra pessoa já mudou de assunto."
+   ],
+   [
+    "h2",
+    "Por que a gente trava"
+   ],
+   [
+    "ul",
+    [
+     [
+      "Medo de errar.",
+      "Você pensa no sotaque, na gramática, no que o outro vai achar. Isso trava mais do que a falta de vocabulário."
+     ],
+     [
+      "Tradução palavra por palavra.",
+      "Montar a frase em português e traduzir é lento e gera frases estranhas."
+     ],
+     [
+      "Pouca prática de fala.",
+      "Ouvir e ler ajudam, mas não treinam a boca. Falar se aprende falando."
+     ],
+     [
+      "Vocabulário de livro.",
+      "Você sabe palavras que ninguém usa e não conhece as expressões do dia a dia."
+     ]
+    ]
+   ],
+   [
+    "h2",
+    "Um plano simples para destravar"
+   ],
+   [
+    "ol",
+    [
+     [
+      "Fale sozinho todo dia.",
+      "Descreva o que está fazendo em voz alta: \"I'm making coffee\", \"I'm going to work\". Ninguém está ouvindo, então o medo some."
+     ],
+     [
+      "Grave a sua voz.",
+      "Grave um áudio curto contando o seu dia. Escute depois. No começo é estranho, mas você percebe a evolução em poucas semanas."
+     ],
+     [
+      "Repita junto com o áudio.",
+      "Escolha um trecho curto de série, vídeo ou podcast e repita junto, imitando o ritmo e a entonação. Esse exercício é conhecido como shadowing."
+     ],
+     [
+      "Aprenda blocos prontos.",
+      "Em vez de palavras soltas, decore frases inteiras que você usaria: pedir comida, se apresentar, falar do trabalho."
+     ],
+     [
+      "Prepare o que você vai dizer.",
+      "Antes de uma conversa, liste três ou quatro coisas que provavelmente vai falar e treine em voz alta."
+     ],
+     [
+      "Converse com gente de verdade.",
+      "Professor, grupo de prática, colega que também está aprendendo. O importante é falar com outra pessoa com frequência."
+     ]
+    ]
+   ],
+   [
+    "oferta"
+   ],
+   [
+    "h2",
+    "O que fazer quando der o branco no meio da conversa"
+   ],
+   [
+    "ul",
+    [
+     [
+      "Ganhe tempo.",
+      "Expressões como \"Let me think\" ou \"How can I say this?\" são naturais e dão alguns segundos para pensar."
+     ],
+     [
+      "Peça para repetir.",
+      "\"Sorry, could you say that again?\" ou \"Could you speak a little slower?\" Ninguém acha estranho."
+     ],
+     [
+      "Explique com outras palavras.",
+      "Esqueceu uma palavra? Descreva: \"the thing you use to open a door\" em vez de travar procurando \"key\"."
+     ],
+     [
+      "Siga em frente.",
+      "Errou o tempo verbal? Continue. Quem ouve entende a mensagem e raramente repara no erro."
+     ]
+    ]
+   ],
+   [
+    "dica",
+    "O objetivo no começo é ser entendido, não falar perfeito. Nativo também erra, corta frase e usa gíria. Quanto mais você aceita o erro, mais rápido ele diminui."
+   ],
+   [
+    "h2",
+    "Erros que mantêm você travado"
+   ],
+   [
+    "ol",
+    [
+     "Esperar estar pronto para começar a falar. Esse dia não chega sozinho.",
+     "Estudar só gramática e listas de palavras.",
+     "Treinar fala uma vez por mês. Pouco e todo dia funciona melhor do que muito de vez em quando.",
+     "Ficar só no conteúdo fácil. Saia um pouco da zona de conforto a cada semana.",
+     "Comparar o seu inglês com o de quem mora fora há anos."
+    ]
+   ],
+   [
+    "h2",
+    "Uma rotina de 15 minutos por dia"
+   ],
+   [
+    "ol",
+    [
+     "Cinco minutos ouvindo um trecho curto de série, vídeo ou podcast.",
+     "Cinco minutos repetindo o mesmo trecho em voz alta, imitando o ritmo.",
+     "Cinco minutos falando sozinho ou gravando um áudio sobre o seu dia, usando as expressões que você acabou de ouvir."
+    ]
+   ],
+   [
+    "p",
+    "Feita todo dia, essa rotina curta treina o ouvido e a boca ao mesmo tempo e cabe até no trajeto para o trabalho, se você usar fone e falar baixinho."
+   ],
+   [
+    "h2",
+    "Quanto tempo leva para perder a trava"
+   ],
+   [
+    "p",
+    "Depende de quanto você pratica a fala, e não só de quanto estuda. Quem fala um pouco todos os dias, mesmo sozinho, costuma sentir diferença bem antes de quem só lê e faz exercício escrito. Junte as quatro habilidades: ouvir, ler, escrever e falar. Uma alimenta a outra."
+   ]
+  ],
+  "faq": [
+   [
+    "É normal entender inglês e não conseguir falar?",
+    "Sim. Entender e falar são habilidades diferentes. Quem estudou muito gramática e pouca conversação costuma entender bem mais do que consegue falar."
+   ],
+   [
+    "Falar sozinho ajuda mesmo?",
+    "Ajuda a acostumar a boca e o ouvido com o idioma, sem a pressão de alguém ouvindo. Depois, o passo seguinte é conversar com outra pessoa."
+   ],
+   [
+    "Preciso perder o sotaque para falar bem?",
+    "Não. O importante é ser entendido. Trabalhe a pronúncia das palavras mais usadas, mas não espere perder o sotaque para começar a conversar."
+   ]
+  ]
+ },
+ {
+  "slug": "ar-condicionado-split-pingando-dentro-de-casa",
+  "produto": "curso-ar-condicionado-split",
+  "data": "2026-12-17",
+  "titulo": "Ar-condicionado split pingando dentro de casa: causas e o que fazer",
+  "seo_titulo": "Ar-condicionado split pingando dentro de casa? | Afil",
+  "seo_desc": "O split começou a pingar água na parede ou no chão? Veja as causas mais comuns, o que você pode conferir com segurança e quando chamar um técnico.",
+  "h1": "Seu ar-condicionado split <span>está pingando dentro de casa</span>?",
+  "lead": "Água escorrendo da evaporadora mancha a parede, molha o chão e estraga móvel. Na maioria das vezes o problema é simples: filtro sujo ou água que não consegue sair pelo dreno.",
+  "oferta_texto": "Videoaulas passo a passo, do básico às técnicas de instalação e manutenção preventiva e corretiva de ar-condicionado split hi-wall, incluindo ferramentas como manifold, bomba de vácuo e flangeador.",
+  "corpo": [
+   [
+    "h2",
+    "De onde vem essa água"
+   ],
+   [
+    "p",
+    "Todo ar-condicionado tira umidade do ar enquanto gela. Essa água se forma na serpentina da evaporadora, a parte que fica dentro do cômodo, cai numa bandeja e sai por uma mangueira de dreno até o lado de fora ou um ralo. Quando alguma coisa atrapalha esse caminho, a água transborda e pinga dentro de casa."
+   ],
+   [
+    "p",
+    "Pingar do lado de fora, pela mangueira, é normal e sinal de que o dreno está funcionando. O que não é normal é a água sair pela frente ou por baixo da evaporadora, escorrer pela parede ou cair no chão do quarto. Quanto antes você resolver, menor o risco de mofo, parede manchada e água chegando em tomadas."
+   ],
+   [
+    "dica",
+    "Antes de abrir a tampa ou mexer no aparelho, desligue o ar no controle e também no disjuntor. Não enfie objetos na evaporadora com ela ligada. Serviço de gás, solda, troca de peça elétrica ou trabalho em altura deve ser feito por um profissional habilitado."
+   ],
+   [
+    "h2",
+    "As causas mais comuns"
+   ],
+   [
+    "ol",
+    [
+     [
+      "Filtro sujo.",
+      "Com o filtro entupido, o ar passa pouco pela serpentina, ela congela e, quando o gelo derrete, a água sai de uma vez e transborda a bandeja."
+     ],
+     [
+      "Dreno entupido.",
+      "Poeira, lodo e até insetos entopem a mangueira ou a saída da bandeja."
+     ],
+     [
+      "Mangueira dobrada ou sem caimento.",
+      "A água só desce se a mangueira tiver inclinação para baixo o caminho todo. Uma barriga ou dobra faz a água voltar."
+     ],
+     [
+      "Evaporadora desnivelada.",
+      "Se o aparelho ficou torto para o lado errado na instalação, a água escorre para fora da bandeja."
+     ],
+     [
+      "Falta de gás.",
+      "Pouco gás também pode congelar a serpentina e gerar o mesmo gotejamento depois do degelo. Costuma vir junto com o ar gelando menos."
+     ],
+     [
+      "Sujeira na serpentina e na bandeja.",
+      "Acúmulo de sujeira atrapalha o escoamento e favorece mau cheiro."
+     ]
+    ]
+   ],
+   [
+    "oferta"
+   ],
+   [
+    "h2",
+    "O que você pode conferir em casa"
+   ],
+   [
+    "ol",
+    [
+     "Desligue o aparelho e o disjuntor.",
+     "Abra a tampa frontal e retire os filtros.",
+     "Lave os filtros em água corrente, sem escova dura, e deixe secar à sombra antes de recolocar.",
+     "Olhe a mangueira de dreno do lado de fora: veja se ela está pingando quando o ar funciona. Se não sai água, pode estar entupida.",
+     "Confira se a mangueira não está dobrada, amassada ou com a ponta enterrada em vaso ou dentro de água parada.",
+     "Ligue de novo e observe por algum tempo se o gotejamento para."
+    ]
+   ],
+   [
+    "p",
+    "Se o problema era filtro sujo, a melhora costuma aparecer logo. A limpeza dos filtros deve virar rotina, com frequência maior em época de uso intenso."
+   ],
+   [
+    "h2",
+    "Quando chamar um técnico"
+   ],
+   [
+    "ul",
+    [
+     "A água continua pingando mesmo com filtro limpo e mangueira desdobrada.",
+     "Você vê gelo na serpentina ou nos canos.",
+     "O ar parou de gelar como antes.",
+     "A evaporadora parece torta ou o suporte está solto.",
+     "A mangueira passa por dentro da parede e não dá para ver onde entupiu.",
+     "O aparelho faz barulho estranho, cheira a queimado ou desarma o disjuntor."
+    ]
+   ],
+   [
+    "p",
+    "Nesses casos o técnico usa ferramentas próprias: limpa o dreno por dentro, confere o nível da evaporadora, mede a pressão do gás com o manifold e faz a manutenção completa da serpentina."
+   ],
+   [
+    "h2",
+    "Como evitar que volte a pingar"
+   ],
+   [
+    "ul",
+    [
+     [
+      "Filtro em dia.",
+      "Limpe com frequência, principalmente no verão."
+     ],
+     [
+      "Manutenção preventiva.",
+      "Uma limpeza completa periódica da evaporadora e do dreno evita entupimento e mau cheiro."
+     ],
+     [
+      "Instalação bem feita.",
+      "Nível correto, caimento da mangueira e vácuo bem feito na instalação evitam boa parte dos problemas."
+     ]
+    ]
+   ],
+   [
+    "p",
+    "Muitos defeitos de split que aparecem no primeiro verão vêm de instalação mal feita. Por isso quem entende de instalação e manutenção é procurado o ano todo, e mais ainda nos meses de calor."
+   ]
+  ],
+  "faq": [
+   [
+    "Por que o split pinga água dentro de casa?",
+    "As causas mais comuns são filtro sujo, dreno entupido, mangueira dobrada ou sem caimento e evaporadora desnivelada. Falta de gás também pode causar o problema."
+   ],
+   [
+    "Posso limpar o filtro sozinho?",
+    "Pode. Desligue o aparelho e o disjuntor, retire os filtros, lave em água corrente e deixe secar à sombra antes de recolocar."
+   ],
+   [
+    "Ar-condicionado pingando é perigoso?",
+    "A água pode atingir tomadas, fiação e móveis. Desligue o aparelho, seque a área e, se o problema continuar, chame um técnico."
+   ]
+  ]
  }
 ]
