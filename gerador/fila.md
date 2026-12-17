@@ -13,7 +13,7 @@
 - Fluxo: adicionar o curso em gerador/cursos.json -> gerar as fotos (item acima) -> `python3 gerador/gerar.py` -> enviar a pasta do curso + index.html + sitemap.xml (e gerar.py, molde_home.html e secoes.json só se mudarem) pelo upload do GitHub (github.com/kitandagenario-hash/paginas/upload/main/<pasta>).
 
 ## Pendentes (afiliações já ativas, falta página)
-- Kiwify AutoMaquiagem (Samara Duarte, 40%, ativa) — pegar link do checkout em Produtos > Minhas afiliações > Links
+- Nenhuma afiliação ativa sem página (conferido na Kiwify em 17/12; Hotmart sem acesso nessa rodada).
 - Conferir/cadastrar o pixel 2017930229642840 na Hotmart para: Violão 374980, Guitarra 180527, Manicure 166734, +500 Treinos 4025924, 30 Dias 928522, Receitas 531261, STC 262665, Epóxi 174021 (Ferramentas > Pixel de rastreamento > Página de pagamento e de produto Hotmart)
 - Publicados em 14/12: Celular, Pacote Office, Excel/Power BI, Violão, Guitarra, Manicure e Pedicure, +500 Treinos, 30 Dias, Receitas, STC, Epóxi (botões vão direto ao checkout)
 - Observação: Manicure e Pedicure (Faby) — checkout de afiliado R$ 149; a página da produtora mostra promoção de R$ 59 em outra oferta.
@@ -78,3 +78,10 @@
 - Continuam pendentes do produtor: Bella Brow e Inglês sem Escala (vistos como "Pendente"); nenhuma afiliação nova foi ativada.
 - Hotmart: não deu para usar nesta rodada (Browser 1 e 2 deslogados; o computador da rodada com a conexão caindo).
 - Sem a tag do Google Ads (AW-996847413): curso-alongamento-de-unhas, curso-injecao-eletronica-moto e curso-mecanica-industrial. São páginas manuais, o gerar.py não coloca a tag nelas.
+
+## 17/12 madrugada – rodada sem curso novo (Hotmart deslogada)
+- Links de compra: os 37 produtos abriram no checkout certo e os preços batem com o site. Nos links go.hotmart.com a nossa marcação (ref) chega ao checkout; na Kiwify as afiliações publicadas aparecem como "Ativo". Site: 51 páginas e 112 imagens no ar, nada quebrado.
+- Hotmart: pede login nos 4 navegadores conectados. Enquanto o Genario não entrar na conta, não dá para buscar curso, pedir afiliação nem conferir pixel lá.
+- O computador da rodada está muito lento (páginas levam minutos) e cai da conexão. Kiwify e GitHub funcionaram logados no outro PC.
+- Kiwify: nenhuma afiliação nova aprovada. Pendentes: Bella Brow, Inglês sem Escala, Desprogressiva Fácil, Marcenaria 4.0, La Liberté, Domine a Fotografia, Roçadeiras e Motosserras. Bloqueada: Clube da Artesã.
+- Busca por produtor na Kiwify (quem já nos aprovou): sem pedido, porque a ficha não mostra se a aprovação é automática. Melhor candidato: Universo dos Penteados (Samara Duarte, KFXCQXL8, preço máximo R$ 297, comissão até R$ 118,80), depende de ok do Genario para pedir com aprovação manual. Iebis Apollo tem cursos avulsos de moto (Bomba de Combustível até R$ 147, Sistema de Ignição Yamaha até R$ 150, Multímetro Digital até R$ 125). Fora: Manual da Confeitaria Pet (comissão até R$ 16,75 e capa com personagem de marca) e Método Secar em 20 Dias (Monevo, promessa de resultado em saúde).
