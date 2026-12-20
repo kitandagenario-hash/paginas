@@ -1,5 +1,105 @@
 [
  {
+  "slug": "ebook-feriados-e-pontes-2027",
+  "cat": "Carreira",
+  "plat": "Kiwify",
+  "produtor": "Genario Santos",
+  "titulo": "Ebook Feriados e Pontes 2027 na Empresa: Folga, Pagamento e Compensação",
+  "preco": "R$ 19,90",
+  "parcela": "à vista, ou parcelado no cartão",
+  "valor": 19.9,
+  "seo_titulo": "Feriados e pontes 2027 na empresa: folga e pagamento | Afil",
+  "seo_desc": "Sexta-feira Santa, Tiradentes, Corpus Christi e três feriados na terça. Veja quem trabalha, quando pagar em dobro e como compensar as pontes de 2027.",
+  "h1": "Feriado em 2027 e você ainda <span>não sabe se fecha, paga em dobro ou compensa</span>?",
+  "lead": "Para dono de comércio, padaria, oficina ou escritório com funcionários. Veja o calendário de 2027, o que vale na Sexta-feira Santa, como resolver as quatro pontes do ano sem perder horas e mande o comunicado pronto para a equipe.",
+  "cta": "Quero planejar os feriados de 2027",
+  "link": "https://pay.kiwify.com.br/EcrbpyD",
+  "img": "img/ebook-feriados-pontes-card.webp",
+  "hero": "https://afillink.com.br/img/ebook-feriados-pontes-hero.jpg",
+  "foto2": "https://afillink.com.br/img/ebook-feriados-pontes-paginas.jpg",
+  "alt_hero": "Capa e páginas do ebook Feriados e Pontes 2027 na Empresa",
+  "alt_foto2": "Páginas do ebook com a tabela das pontes e os modelos de comunicado",
+  "legenda": "Calendário 2027, quem trabalha no feriado, as pontes, banco de horas, comunicados e prompts.",
+  "h2_dor": "Todo feriado a equipe pergunta e você decide na véspera?",
+  "seo_texto": "Se você procura se a Sexta-feira Santa 2027 é feriado, quem trabalha no feriado recebe em dobro, se pode descontar a falta na ponte ou como compensar a ponte com banco de horas, este ebook explica o que dizem a Lei 662/1949, a Lei 9.093/1995, a Lei 605/1949, a Lei 10.101/2000 e a CLT, com o calendário de 2027 e modelos de comunicado.",
+  "dores": [
+   [
+    "A ponte é folga ou dia de trabalho?",
+    "Três feriados caem na terça em 2027 e a equipe já conta com a segunda livre."
+   ],
+   [
+    "Quem trabalha no feriado recebe quanto?",
+    "Medo de pagar errado e virar processo depois."
+   ],
+   [
+    "Pode abrir a loja na Sexta-feira Santa?",
+    "No comércio, depende da convenção coletiva."
+   ],
+   [
+    "Faltou na ponte, pode descontar?",
+    "E o repouso da semana, também sai do contracheque?"
+   ]
+  ],
+  "aprende": [
+   [
+    "O que a lei diz",
+    [
+     "O calendário de 2027 com o dia da semana",
+     "Feriado, ponto facultativo e ponte",
+     "Sexta-feira Santa e Páscoa",
+     "Quem trabalha no feriado: dobro ou folga",
+     "Feriado que cai no sábado"
+    ]
+   ],
+   [
+    "Como resolver",
+    [
+     "As quatro pontes de 2027 e os três caminhos",
+     "Banco de horas por ponte, dentro do prazo",
+     "Falta na ponte: quando pode descontar",
+     "Três modelos de comunicado",
+     "Prompts e checklist do ano"
+    ]
+   ]
+  ],
+  "inclui": [
+   "Ebook em PDF com 16 páginas",
+   "Leis citadas com artigo",
+   "Calendário 2027 com as pontes",
+   "3 modelos de comunicado",
+   "5 prompts prontos para a IA",
+   "Garantia de 7 dias"
+  ],
+  "quem": "Material para donos de pequenas empresas com funcionários registrados que querem planejar os feriados de 2027 sem erro. Conferido em 20/12/2026. É informativo e não substitui a orientação de um contador ou advogado trabalhista.",
+  "faq": [
+   [
+    "A Sexta-feira Santa 2027 é feriado?",
+    "Cai em 26 de março. O calendário do governo federal lista a Paixão de Cristo entre os feriados nacionais, e a Lei 9.093/1995 a inclui entre os feriados religiosos dos municípios. Na prática, é feriado em todo o país."
+   ],
+   [
+    "Quem trabalha no feriado recebe em dobro?",
+    "Recebe em dobro ou ganha outro dia de folga, pela Lei 605/1949, art. 9º. Na escala 12x36 os feriados já são considerados compensados."
+   ],
+   [
+    "A ponte é obrigatória?",
+    "Não. A ponte não existe na lei. A empresa decide se trabalha, se dá a folga com compensação ou se libera sem desconto."
+   ],
+   [
+    "E se eu não gostar?",
+    "Você tem 7 dias de garantia para pedir o reembolso pela Kiwify."
+   ]
+  ],
+  "fim": "Planeje os feriados de 2027 em janeiro",
+  "busca": "sexta feira santa é feriado feriados 2027 ponte feriado empresa funcionário trabalhar no feriado pagar em dobro banco de horas compensar ponte corpus christi tiradentes comércio dono de empresa",
+  "cor": "#1b2f45",
+  "ac": "#f28c28",
+  "ac2": "#e2701a",
+  "rel": [
+   "ebook-carnaval-na-empresa-2027",
+   "ebook-escala-5x2-sem-multa"
+  ]
+ },
+ {
   "slug": "ebook-carnaval-na-empresa-2027",
   "cat": "Carreira",
   "plat": "Kiwify",
