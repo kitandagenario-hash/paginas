@@ -1,5 +1,109 @@
 [
  {
+  "slug": "ebook-escala-5x2-sem-multa",
+  "cat": "Carreira",
+  "plat": "Hotmart",
+  "produtor": "Genario Santos",
+  "titulo": "Ebook Escala 5x2 sem Multa: Guia do Empresário para o Fim da Escala 6x1",
+  "preco": "R$ 19,90",
+  "parcela": "à vista, ou em até 6x no cartão",
+  "valor": 19.9,
+  "seo_titulo": "Escala 5x2: como se adequar sem multa | Afil",
+  "seo_desc": "Medo de multa com o fim da escala 6x1? Guia para empresário montar a escala 5x2, ajustar a folha e a convenção e se preparar para a fiscalização.",
+  "h1": "A escala 6x1 acabou e você <span>tem medo de levar multa</span>?",
+  "lead": "Desde 16/12/2026 a jornada máxima é de 42 horas por semana, com duas folgas. Este guia mostra, em linguagem simples, o que a lei exige e como reorganizar a sua equipe sem cortar salário e sem passivo trabalhista.",
+  "cta": "Quero me adequar à escala 5x2",
+  "link": "https://pay.hotmart.com/C109086759D",
+  "img": "img/ebook-escala-5x2-card.webp",
+  "hero": "https://afillink.com.br/img/ebook-escala-5x2-hero.jpg",
+  "foto2": "https://afillink.com.br/img/ebook-escala-5x2-paginas.jpg",
+  "alt_hero": "Capa e páginas do ebook Escala 5x2 sem Multa",
+  "alt_foto2": "Páginas do ebook com o resumo da mudança e as modelos de escala",
+  "legenda": "Modelos de escala, cálculo da folha e checklist, baseados no texto oficial da lei.",
+  "h2_dor": "Não sabe como montar a escala nova sem parar a empresa?",
+  "seo_texto": "Se você procura como fazer a escala 5x2, o que muda com o fim da escala 6x1, como calcular o salário-hora com divisor 210 ou qual a multa por descumprir a jornada, este ebook resume a Emenda Constitucional 141/2026, o Decreto 13.173/2026 e a Portaria MTE 2.041/2026 com exemplos práticos para comércio, restaurante, indústria e empregada doméstica.",
+  "dores": [
+   [
+    "Medo da multa e do processo",
+    "A lei já está valendo e cada hora acima do limite pode virar hora extra cobrada na Justiça."
+   ],
+   [
+    "Não sabe montar a escala",
+    "Loja aberta 6 ou 7 dias, restaurante, fábrica: como cobrir todos os dias com cada pessoa trabalhando 5?"
+   ],
+   [
+    "Dúvida na folha de pagamento",
+    "Salário não pode cair, o divisor mudou e a hora extra ficou mais cara."
+   ],
+   [
+    "Convenção e banco de horas",
+    "Cláusulas antigas perderam efeito e o acordo individual não resolve."
+   ]
+  ],
+  "aprende": [
+   [
+    "Entender a lei",
+    [
+     "O que mudou, em uma página",
+     "As datas e a dupla visita do fiscal",
+     "Quem entra e quem fica de fora",
+     "Multas e risco trabalhista",
+     "Perguntas que todo empresário faz"
+    ]
+   ],
+   [
+    "Colocar em prática",
+    [
+     "5 modelos de escala prontos",
+     "Folha com divisor 210 e 200",
+     "Convenção coletiva e banco de horas",
+     "Ponto, eSocial e PGR",
+     "Plano de adequação em 4 semanas"
+    ]
+   ]
+  ],
+  "inclui": [
+   "Ebook em PDF com 24 páginas",
+   "5 modelos de escala por tipo de negócio",
+   "Modelo de comunicado à equipe",
+   "Checklist de adequação",
+   "Fontes oficiais citadas",
+   "Garantia de 7 dias pela Hotmart"
+  ],
+  "quem": "Material para donos de pequenos e médios negócios, gestores de RH e quem tem empregada doméstica. Conferido no texto oficial da lei em 20/12/2026. É um guia de orientação e não substitui o contador ou o advogado trabalhista.",
+  "faq": [
+   [
+    "A escala 5x2 já está valendo?",
+    "Sim. Pela Emenda Constitucional 141/2026, desde 16/12/2026 a jornada máxima é de 42 horas semanais com dois dias de repouso. Em 16/12/2027 o limite cai para 40 horas."
+   ],
+   [
+    "Posso reduzir o salário?",
+    "Não. A emenda proíbe redução salarial de qualquer tipo por causa da nova jornada, inclusive nos pisos da categoria."
+   ],
+   [
+    "Pequena empresa ou MEI tem exceção?",
+    "Ainda não. A emenda permite que uma lei complementar crie medidas para pequenos negócios, mas até 20/12/2026 essa lei não existia."
+   ],
+   [
+    "O ebook substitui meu contador?",
+    "Não. Ele explica a regra e ajuda a organizar a adequação. Confirme os ajustes na folha e nos contratos com quem cuida do seu departamento pessoal."
+   ],
+   [
+    "E se eu não gostar?",
+    "Você tem 7 dias de garantia para pedir o reembolso pela Hotmart."
+   ]
+  ],
+  "fim": "Adeque sua empresa antes da segunda visita do fiscal",
+  "busca": "escala 5x2 fim da escala 6x1 como fazer escala 5x2 multa jornada 42 horas divisor 210 emenda 141 portaria 2041 empresario folga",
+  "cor": "#0f2a3d",
+  "ac": "#ffd166",
+  "ac2": "#f4b942",
+  "rel": [
+   "curso-excel-power-bi",
+   "curso-pacote-office-completo"
+  ]
+ },
+ {
   "slug": "ebook-morango-cravejado-receitas-virais",
   "cat": "Renda extra",
   "plat": "Hotmart",
