@@ -1,5 +1,117 @@
 [
  {
+  "slug": "como-organizar-contas-de-janeiro",
+  "produto": "ebook-janeiro-sem-aperto-com-ia",
+  "data": "2026-12-20",
+  "titulo": "Como organizar as contas de janeiro: IPVA, IPTU, material escolar e a fatura do cartão",
+  "seo_titulo": "Como organizar as contas de janeiro de 2027 | Afil",
+  "seo_desc": "IPVA, IPTU, material escolar e a fatura de dezembro chegando juntos? Veja a ordem para pagar, o que a escola não pode pedir e como a IA ajuda.",
+  "h1": "Tudo vence em janeiro e você <span>não sabe o que pagar primeiro</span>?",
+  "lead": "A fatura das festas chega junto com IPVA, IPTU, matrícula e lista de material. Veja como organizar o mês, decidir entre à vista ou parcelado e usar a IA para fazer as contas.",
+  "oferta_texto": "Guia de 15 páginas com 12 prompts prontos para o ChatGPT, orçamento semana a semana, IPVA à vista ou parcelado, lista de material escolar, plano para as dívidas e metas de 2027.",
+  "corpo": [
+   [
+    "p",
+    "Janeiro concentra contas que não aparecem no resto do ano. Quem não se organiza costuma cair no rotativo do cartão ou no cheque especial logo no começo do ano, e paga juros pelos meses seguintes."
+   ],
+   [
+    "h2",
+    "As contas que chegam juntas"
+   ],
+   [
+    "ul",
+    [
+     [
+      "Fatura do cartão:",
+      "compras de Natal e viagens de dezembro."
+     ],
+     [
+      "IPVA:",
+      "de janeiro a maio, conforme o estado."
+     ],
+     [
+      "IPTU:",
+      "em muitas cidades, carnê em janeiro com desconto na cota única."
+     ],
+     [
+      "Escola:",
+      "matrícula e lista de material."
+     ]
+    ]
+   ],
+   [
+    "h2",
+    "A ordem para pagar"
+   ],
+   [
+    "ol",
+    [
+     [
+      "Primeiro:",
+      "o que tem juros altos, multa ou corta serviço essencial."
+     ],
+     [
+      "Depois:",
+      "o que tem desconto à vista, se o dinheiro já estiver guardado."
+     ],
+     [
+      "Por último:",
+      "o que pode ser parcelado sem juros."
+     ]
+    ]
+   ],
+   [
+    "dica",
+    "Em São Paulo, pelo Decreto 70.960/2026, o IPVA 2027 de veículos usados tem 3% de desconto para pagamento integral em janeiro, com vencimentos de 11 a 22 de janeiro conforme o final da placa. Nos outros estados, confira no site da Secretaria da Fazenda."
+   ],
+   [
+    "h2",
+    "IPVA à vista vale a pena?"
+   ],
+   [
+    "p",
+    "Num IPVA de R$ 2.000, 3% de desconto dá R$ 60. Vale se o dinheiro já está guardado. Não vale usar cheque especial, empréstimo ou atrasar outra conta para ganhar o desconto, porque esses juros custam bem mais."
+   ],
+   [
+    "oferta"
+   ],
+   [
+    "h2",
+    "O que a escola não pode pedir"
+   ],
+   [
+    "p",
+    "A Lei 12.886/2013 proíbe as escolas particulares de pedir itens de uso coletivo, como papel higiênico, produtos de limpeza, copos descartáveis e material de escritório. Esse custo já deve estar na mensalidade."
+   ],
+   [
+    "h2",
+    "Como a IA ajuda"
+   ],
+   [
+    "p",
+    "Com o ChatGPT ou o Gemini gratuitos no celular, você cola a lista de contas e pede uma tabela com vencimentos, um orçamento por semana e a comparação entre pagar à vista ou parcelado. Não coloque senha, CPF ou número do cartão: os valores bastam."
+   ],
+   [
+    "p",
+    "Este artigo é informativo e não é recomendação de investimento. Confira datas e descontos no site oficial do seu estado e da sua prefeitura."
+   ]
+  ],
+  "faq": [
+   [
+    "Quando vence o IPVA 2027 em SP?",
+    "Para veículos usados, de 11 a 22 de janeiro de 2027, conforme o final da placa, com 3% de desconto para pagamento integral."
+   ],
+   [
+    "A escola pode pedir papel higiênico na lista?",
+    "Não. A Lei 12.886/2013 proíbe itens de uso coletivo na lista de material das escolas particulares."
+   ],
+   [
+    "O ChatGPT serve para fazer orçamento?",
+    "Sim, para organizar números e comparar opções. Confira os totais na calculadora antes de decidir."
+   ]
+  ]
+ },
+ {
   "slug": "o-que-muda-reforma-tributaria-2027",
   "produto": "ebook-reforma-tributaria-2027",
   "data": "2026-12-20",

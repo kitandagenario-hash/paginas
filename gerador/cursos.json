@@ -1,5 +1,105 @@
 [
  {
+  "slug": "ebook-janeiro-sem-aperto-com-ia",
+  "cat": "Carreira",
+  "plat": "Kiwify",
+  "produtor": "Genario Santos",
+  "titulo": "Ebook Janeiro sem Aperto com IA: Organize IPVA, IPTU e Material Escolar",
+  "preco": "R$ 19,90",
+  "parcela": "à vista, ou parcelado no cartão",
+  "valor": 19.9,
+  "seo_titulo": "Contas de janeiro: IPVA, IPTU e material escolar | Afil",
+  "seo_desc": "IPVA, IPTU, material escolar e a fatura de dezembro juntos? Use o ChatGPT para montar o orçamento de janeiro e decidir o que pagar primeiro.",
+  "h1": "IPVA, IPTU e material escolar juntos e <span>o dinheiro não fecha</span>?",
+  "lead": "Janeiro é o mês em que tudo vence ao mesmo tempo. Este guia mostra como usar o ChatGPT no celular para organizar as contas, decidir entre à vista ou parcelado e começar 2027 sem entrar no cheque especial.",
+  "cta": "Quero organizar meu janeiro",
+  "link": "https://pay.kiwify.com.br/NoQ0AAQ",
+  "img": "img/ebook-janeiro-sem-aperto-card.webp",
+  "hero": "https://afillink.com.br/img/ebook-janeiro-sem-aperto-hero.jpg",
+  "foto2": "https://afillink.com.br/img/ebook-janeiro-sem-aperto-paginas.jpg",
+  "alt_hero": "Capa e páginas do ebook Janeiro sem Aperto com IA",
+  "alt_foto2": "Páginas do ebook com as contas de janeiro e os prompts prontos",
+  "legenda": "Contas de janeiro, prompts prontos e plano de 4 semanas para usar no celular.",
+  "h2_dor": "A fatura das festas chegou junto com os impostos do ano?",
+  "seo_texto": "Se você procura como organizar as contas de janeiro, se vale pagar o IPVA 2027 à vista, o que a escola não pode pedir na lista de material escolar ou como usar o ChatGPT para fazer orçamento, este ebook traz um passo a passo com prompts prontos, o calendário do IPVA de São Paulo e a Lei 12.886/2013 explicada.",
+  "dores": [
+   [
+    "Tudo vence junto",
+    "IPVA, IPTU, matrícula, material e a fatura de dezembro no mesmo mês."
+   ],
+   [
+    "À vista ou parcelado?",
+    "O desconto do IPVA compensa ou vai faltar dinheiro para o resto?"
+   ],
+   [
+    "Lista de material cara",
+    "A escola pede itens que nem pode pedir e a conta dispara."
+   ],
+   [
+    "Medo do cheque especial",
+    "Um mês ruim vira dívida cara pelo resto do ano."
+   ]
+  ],
+  "aprende": [
+   [
+    "Organizar o mês",
+    [
+     "Levantar os números em 30 minutos",
+     "Orçamento semana a semana com a IA",
+     "IPVA: à vista ou parcelado",
+     "IPTU sem susto",
+     "Material escolar: o que a escola não pode pedir"
+    ]
+   ],
+   [
+    "Começar 2027 no azul",
+    [
+     "O que pagar primeiro nas dívidas",
+     "Mensagem pronta para renegociar",
+     "Metas de 2027 em reais por mês",
+     "Plano de 4 semanas para janeiro",
+     "12 prompts prontos para copiar"
+    ]
+   ]
+  ],
+  "inclui": [
+   "Ebook em PDF com 15 páginas",
+   "12 prompts prontos para o ChatGPT",
+   "Calendário do IPVA 2027 em SP",
+   "Plano de 4 semanas",
+   "Cuidados contra boleto falso",
+   "Garantia de 7 dias"
+  ],
+  "quem": "Material para quem quer organizar as contas do começo do ano sem planilha, usando IA gratuita no celular. Conferido em 20/12/2026. É um guia de organização financeira pessoal e não é recomendação de investimento.",
+  "faq": [
+   [
+    "Preciso pagar alguma IA?",
+    "Não. Os prompts funcionam nas versões gratuitas do ChatGPT e do Gemini."
+   ],
+   [
+    "Serve para o meu estado?",
+    "Sim. O passo a passo vale para qualquer estado. Os exemplos de IPVA usam São Paulo, e o ebook mostra onde conferir as datas do seu estado."
+   ],
+   [
+    "Vale pagar o IPVA à vista?",
+    "Depende de ter o dinheiro guardado. O ebook mostra a conta e por que não vale usar empréstimo para ganhar o desconto."
+   ],
+   [
+    "E se eu não gostar?",
+    "Você tem 7 dias de garantia para pedir o reembolso pela Kiwify."
+   ]
+  ],
+  "fim": "Organize as contas antes do primeiro vencimento",
+  "busca": "contas de janeiro ipva 2027 iptu material escolar orçamento chatgpt prompts organizar finanças dívidas cheque especial",
+  "cor": "#0f2a3d",
+  "ac": "#f28c28",
+  "ac2": "#e2701a",
+  "rel": [
+   "ebook-reforma-tributaria-2027",
+   "curso-excel-power-bi"
+  ]
+ },
+ {
   "slug": "ebook-reforma-tributaria-2027",
   "cat": "Carreira",
   "plat": "Kiwify",
