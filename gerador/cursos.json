@@ -1,5 +1,105 @@
 [
  {
+  "slug": "ebook-orcamento-rapido-com-ia",
+  "cat": "Carreira",
+  "plat": "Kiwify",
+  "produtor": "Genario Santos",
+  "titulo": "Ebook Orçamento Rápido com IA: Feche Mais Serviços",
+  "preco": "R$ 19,90",
+  "parcela": "à vista, ou parcelado no cartão",
+  "valor": 19.9,
+  "seo_titulo": "Como fazer orçamento de serviço rápido com IA | Afil",
+  "seo_desc": "Perde cliente porque demora a mandar o orçamento ou cobra pouco? Calcule sua hora e monte o orçamento no celular com IA em 5 minutos.",
+  "h1": "Fez a visita, demorou pra mandar o orçamento e <span>o cliente fechou com outro</span>?",
+  "lead": "Para eletricista, pintor, encanador, pedreiro, diarista e todo prestador de serviço. Calcule o preço certo da sua hora, monte o orçamento com o ChatGPT no celular ainda na porta do cliente e mande pelo WhatsApp do jeito que o Código de Defesa do Consumidor pede.",
+  "cta": "Quero mandar orçamento em 5 minutos",
+  "link": "https://pay.kiwify.com.br/QyQx1EO",
+  "img": "img/ebook-orcamento-rapido-card.webp",
+  "hero": "https://afillink.com.br/img/ebook-orcamento-rapido-hero.jpg",
+  "foto2": "https://afillink.com.br/img/ebook-orcamento-rapido-paginas.jpg",
+  "alt_hero": "Capa e páginas do ebook Orçamento Rápido com IA",
+  "alt_foto2": "Páginas do ebook com o cálculo da hora e os prompts de orçamento",
+  "legenda": "Cálculo da hora, modelo de orçamento e 15 prompts prontos para usar no celular.",
+  "h2_dor": "Trabalha o dia todo e ainda passa a noite fazendo orçamento?",
+  "seo_texto": "Se você procura como fazer orçamento de serviço, quanto cobrar por hora como autônomo, um modelo de orçamento para pintura, elétrica ou hidráulica, ou como usar o ChatGPT para montar orçamento pelo celular, este ebook traz o passo a passo com 15 prompts prontos, o que o artigo 40 do Código de Defesa do Consumidor pede no orçamento e mensagens prontas para o WhatsApp.",
+  "dores": [
+   [
+    "Orçamento atrasado",
+    "Quando você manda, o cliente já fechou com quem respondeu primeiro."
+   ],
+   [
+    "Cobra no chute",
+    "No fim do mês a conta não fecha e você nem sabe quanto vale sua hora."
+   ],
+   [
+    "\"Tá caro\"",
+    "O cliente pede desconto e você abaixa o preço sem saber até onde pode."
+   ],
+   [
+    "Serviço a mais de graça",
+    "Sem nada por escrito, o cliente pede extra e você faz sem cobrar."
+   ]
+  ],
+  "aprende": [
+   [
+    "Preço e orçamento",
+    [
+     "Calcular o preço da sua hora",
+     "Da visita ao orçamento em 5 minutos",
+     "O que a lei pede no orçamento",
+     "Prompts por profissão",
+     "15 prompts prontos para copiar"
+    ]
+   ],
+   [
+    "Fechar e receber",
+    [
+     "Mensagem de envio pelo WhatsApp",
+     "Um único retorno, sem incomodar",
+     "Respostas para o \"tá caro\"",
+     "Recibo, garantia e serviço extra",
+     "Controle dos orçamentos enviados"
+    ]
+   ]
+  ],
+  "inclui": [
+   "Ebook em PDF com 15 páginas",
+   "15 prompts prontos para o ChatGPT",
+   "Tabela do preço da sua hora",
+   "Modelo de orçamento conforme o CDC",
+   "Mensagens prontas para WhatsApp",
+   "Garantia de 7 dias"
+  ],
+  "quem": "Material para prestadores de serviço autônomos e MEI que querem responder rápido e cobrar o preço certo, usando IA gratuita no celular. Conferido em 20/12/2026. É um guia prático e não substitui a orientação de um contador ou advogado.",
+  "faq": [
+   [
+    "Preciso pagar alguma IA?",
+    "Não. Os prompts funcionam nas versões gratuitas do ChatGPT e do Gemini."
+   ],
+   [
+    "Serve para a minha profissão?",
+    "Sim. Tem prompts para elétrica, pintura, hidráulica, obra, limpeza, ar-condicionado e um modelo para adaptar a qualquer serviço."
+   ],
+   [
+    "Orçamento tem validade?",
+    "Pelo artigo 40 do Código de Defesa do Consumidor, se nada for combinado, vale por 10 dias a partir do recebimento. O ebook mostra como deixar isso escrito."
+   ],
+   [
+    "E se eu não gostar?",
+    "Você tem 7 dias de garantia para pedir o reembolso pela Kiwify."
+   ]
+  ],
+  "fim": "Mande o próximo orçamento antes do concorrente",
+  "busca": "como fazer orçamento de serviço quanto cobrar por hora autônomo modelo de orçamento pintura elétrica hidráulica chatgpt prompts whatsapp mei prestador de serviço",
+  "cor": "#1b2f45",
+  "ac": "#f28c28",
+  "ac2": "#e2701a",
+  "rel": [
+   "ebook-janeiro-sem-aperto-com-ia",
+   "ebook-reforma-tributaria-2027"
+  ]
+ },
+ {
   "slug": "ebook-janeiro-sem-aperto-com-ia",
   "cat": "Carreira",
   "plat": "Kiwify",

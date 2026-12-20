@@ -1,5 +1,129 @@
 [
  {
+  "slug": "como-fazer-orcamento-de-servico",
+  "produto": "ebook-orcamento-rapido-com-ia",
+  "data": "2026-12-20",
+  "titulo": "Como fazer orçamento de serviço: preço da hora, o que a lei pede e como mandar rápido",
+  "seo_titulo": "Como fazer orçamento de serviço (modelo e IA) | Afil",
+  "seo_desc": "Veja como calcular o preço da sua hora, o que o Código de Defesa do Consumidor pede no orçamento e como mandar pelo WhatsApp antes do concorrente.",
+  "h1": "Você manda o orçamento e <span>o cliente some</span>?",
+  "lead": "Quem responde primeiro costuma fechar o serviço. Veja como calcular o preço certo, o que o orçamento precisa ter por lei e como usar a IA no celular para mandar ainda no mesmo dia.",
+  "oferta_texto": "Guia de 15 páginas com o cálculo da hora, modelo de orçamento conforme o CDC, 15 prompts prontos para o ChatGPT, mensagens de WhatsApp e respostas para o \"tá caro\".",
+  "corpo": [
+   [
+    "p",
+    "Eletricista, pintor, encanador, pedreiro, diarista: o problema é parecido. A visita termina, o orçamento fica para a noite, e quando ele chega o cliente já fechou com outro. A outra metade do problema é cobrar no chute e descobrir no fim do mês que o dinheiro não fechou."
+   ],
+   [
+    "h2",
+    "1. Calcule o preço da sua hora"
+   ],
+   [
+    "p",
+    "Some o que você quer tirar por mês e seus custos fixos (combustível, celular, ferramentas, MEI). Divida pelas horas que você realmente fatura, sem contar deslocamento e compra de material."
+   ],
+   [
+    "ul",
+    [
+     [
+      "Exemplo:",
+      "R$ 4.000 de retirada + R$ 1.200 de custos = R$ 5.200."
+     ],
+     [
+      "Horas faturadas:",
+      "22 dias × 6 horas = 132 horas."
+     ],
+     [
+      "Hora mínima:",
+      "R$ 5.200 ÷ 132 = R$ 39,39."
+     ]
+    ]
+   ],
+   [
+    "dica",
+    "Esse é o valor mínimo. Some uma margem para imprevistos, retrabalho e mês fraco antes de passar o preço."
+   ],
+   [
+    "h2",
+    "2. O que o orçamento precisa ter"
+   ],
+   [
+    "p",
+    "O artigo 40 do Código de Defesa do Consumidor diz que o prestador de serviço deve entregar orçamento prévio com o valor da mão de obra, dos materiais e dos equipamentos, as condições de pagamento e as datas de início e de término. Se nada for combinado, o orçamento vale por 10 dias a partir do recebimento e, depois de aprovado, obriga as duas partes."
+   ],
+   [
+    "ol",
+    [
+     [
+      "Mão de obra:",
+      "separada dos materiais."
+     ],
+     [
+      "Materiais:",
+      "com quantidade e valor."
+     ],
+     [
+      "Pagamento:",
+      "entrada, parcelas e forma."
+     ],
+     [
+      "Prazo:",
+      "data de início e de término."
+     ],
+     [
+      "Validade:",
+      "escreva por quantos dias vale."
+     ]
+    ]
+   ],
+   [
+    "oferta"
+   ],
+   [
+    "h2",
+    "3. Use a IA para montar em minutos"
+   ],
+   [
+    "p",
+    "Na saída da visita, grave um áudio ou anote as medidas e peça ao ChatGPT para organizar o orçamento com mão de obra, materiais, prazo e validade. Você confere os valores, ajusta e manda. A IA escreve; o preço e a decisão continuam com você."
+   ],
+   [
+    "h2",
+    "4. Mande pelo WhatsApp e faça um único retorno"
+   ],
+   [
+    "p",
+    "Mande o orçamento no mesmo dia, com uma mensagem curta e o PDF ou a imagem. Se o cliente não responder, faça um único retorno dois ou três dias depois, perguntando se ficou alguma dúvida. Insistir mais que isso costuma afastar o cliente."
+   ],
+   [
+    "h2",
+    "5. Quando o cliente diz \"tá caro\""
+   ],
+   [
+    "p",
+    "Antes de dar desconto, pergunte com o que ele comparou. Muitas vezes o outro orçamento não inclui material, garantia ou prazo. Mostre o que está incluso e, se for o caso, ofereça uma versão mais simples do serviço em vez de baixar o preço da hora."
+   ],
+   [
+    "dica",
+    "Este conteúdo é informativo e não substitui a orientação de um contador ou advogado. Fonte: Lei 8.078/1990 (Código de Defesa do Consumidor), art. 40, no site do Planalto."
+   ]
+  ],
+  "faq": [
+   [
+    "Quanto tempo vale um orçamento?",
+    "Se nada for combinado, 10 dias a partir de quando o cliente recebe, pelo artigo 40 do Código de Defesa do Consumidor."
+   ],
+   [
+    "Posso mudar o preço depois de aprovado?",
+    "Pelo CDC, depois de aprovado o orçamento obriga as duas partes. Serviço a mais pedido depois vira um orçamento extra."
+   ],
+   [
+    "Preciso de programa para fazer orçamento?",
+    "Não. Dá para montar com a versão gratuita do ChatGPT ou do Gemini no celular e mandar pelo WhatsApp."
+   ]
+  ]
+ },
+ {
   "slug": "como-organizar-contas-de-janeiro",
   "produto": "ebook-janeiro-sem-aperto-com-ia",
   "data": "2026-12-20",
