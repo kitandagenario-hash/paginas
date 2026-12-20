@@ -88,7 +88,7 @@ def pagina(c):
 <h1>{c['h1']}</h1>
 <p>{e(c['lead'])}</p>
 <a class="btn" href="{e(link)}_topo">{e(c['cta'])}</a>
-<small>Pagamento seguro pela {plat} · Garantia de 7 dias</small>
+<small><b style="font-size:15px">{e(c['preco'])}</b> · {e(c['parcela'])}<br>Pagamento seguro pela {plat} · Garantia de 7 dias</small>
 </div>{img}</div></header>
 <section><div class="wrap"><h2>{e(c.get('h2_dor', 'Você se reconhece em alguma destas?'))}</h2>{('<p style="font-size:18px;max-width:52em">' + e(c['seo_texto']) + '</p>') if c.get('seo_texto') else ''}<div class="cards">{dores}</div></div></section>
 <section class="dk"><div class="wrap"><h2>O que você vai aprender</h2><div class="cols">{cols}</div>{gal}</div></section>
