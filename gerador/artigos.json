@@ -1,5 +1,121 @@
 [
  {
+  "slug": "o-que-muda-reforma-tributaria-2027",
+  "produto": "ebook-reforma-tributaria-2027",
+  "data": "2026-12-20",
+  "titulo": "O que muda na reforma tributária em 2027: CBS de 10,4%, fim do PIS e da Cofins e o que fazer na sua empresa",
+  "seo_titulo": "Reforma tributária 2027: o que muda na empresa | Afil",
+  "seo_desc": "Em janeiro o PIS e a Cofins acabam e entra a CBS de 10,4%. Veja o que muda para MEI, Simples e Presumido, um exemplo de cálculo e o que fazer antes.",
+  "h1": "A reforma tributária começa em janeiro e você <span>não sabe o que muda no seu preço</span>?",
+  "lead": "Em 1º de janeiro de 2027 o PIS e a Cofins deixam de existir e entra a CBS, cobrada por fora na nota. Veja o que muda, um exemplo de cálculo e o que resolver antes da virada.",
+  "oferta_texto": "Guia de 15 páginas com as alíquotas de 2027, exemplos de cálculo, passo a passo para refazer o preço, crédito presumido do estoque, nota fiscal e checklist da virada, conferido nas leis e atos oficiais.",
+  "corpo": [
+   [
+    "p",
+    "A reforma tributária do consumo foi criada pela Emenda Constitucional 132/2023 e regulamentada pela Lei Complementar 214/2025. Em 2026 houve um ano de teste. Em 2027 começa a cobrança da CBS, o novo tributo federal."
+   ],
+   [
+    "h2",
+    "O que muda em 1º de janeiro de 2027"
+   ],
+   [
+    "ul",
+    [
+     [
+      "PIS e Cofins:",
+      "são extintos."
+     ],
+     [
+      "CBS:",
+      "passa a ser cobrada com 10,4% sobre o preço, por fora na nota."
+     ],
+     [
+      "IBS:",
+      "segue em teste com 0,1%, que substituirá o ICMS e o ISS."
+     ],
+     [
+      "IPI:",
+      "fica com alíquota zero na maioria dos produtos, exceto os ligados à Zona Franca de Manaus."
+     ],
+     [
+      "ICMS e ISS:",
+      "continuam iguais até 2028."
+     ]
+    ]
+   ],
+   [
+    "dica",
+    "A Resolução do Senado 61/2026, publicada em 11/12/2026, fixou a alíquota de referência da CBS em 10,5%. Em 2027 e 2028 são cobrados 10,4% de CBS e 0,1% de IBS."
+   ],
+   [
+    "h2",
+    "Exemplo de cálculo"
+   ],
+   [
+    "p",
+    "Um serviço de R$ 1.000 passa a sair na nota com R$ 104 de CBS e R$ 1 de IBS, num total de R$ 1.105. O ISS continua como hoje. Itens com redução de 60% pagam 4,16% de CBS, e a cesta básica nacional tem alíquota zero."
+   ],
+   [
+    "h2",
+    "Como fica cada tipo de empresa"
+   ],
+   [
+    "ol",
+    [
+     [
+      "MEI:",
+      "continua com a guia fixa. Segundo o governo, o limite anual sobe para R$ 110 mil em 2027."
+     ],
+     [
+      "Simples Nacional:",
+      "continua no Simples, com a opção pelo Simples puro ou híbrido feita em setembro de 2026."
+     ],
+     [
+      "Lucro Presumido e Lucro Real:",
+      "pagam CBS de 10,4% e descontam como crédito a CBS paga nas compras."
+     ]
+    ]
+   ],
+   [
+    "oferta"
+   ],
+   [
+    "h2",
+    "Quem deve refazer o preço"
+   ],
+   [
+    "p",
+    "Prestadores de serviço do Lucro Presumido pagavam PIS e Cofins de 3,65% sem crédito. Com a CBS de 10,4% e poucas compras para descontar, a conta pode subir. Comércio e indústria com muitas compras tendem a ter mais crédito. Simule com os seus números antes de manter a tabela de 2026."
+   ],
+   [
+    "h2",
+    "O estoque de 31/12/2026 pode virar crédito"
+   ],
+   [
+    "p",
+    "Empresas do regime regular com estoque sem crédito de PIS e Cofins podem ter crédito presumido de CBS de 9,25% sobre esse estoque, usado em 12 parcelas mensais, conforme a LC 214/2025 e o Decreto 12.955/2026. Para isso, faça o inventário em 31 de dezembro."
+   ],
+   [
+    "p",
+    "Este artigo é informativo e não substitui o contador. Confirme regime, classificação fiscal e preço com quem cuida da sua contabilidade."
+   ]
+  ],
+  "faq": [
+   [
+    "Qual a alíquota da CBS em 2027?",
+    "10,4%, somada a 0,1% de IBS em teste. A referência fixada pelo Senado é de 10,5%."
+   ],
+   [
+    "O PIS e a Cofins acabam em 2027?",
+    "Sim. A partir de 1º de janeiro de 2027 eles são substituídos pela CBS."
+   ],
+   [
+    "Quando acabam o ICMS e o ISS?",
+    "Eles caem aos poucos de 2029 a 2032 e acabam em 2033."
+   ]
+  ]
+ },
+ {
   "slug": "morango-cravejado-calda-nao-fica-crocante",
   "produto": "ebook-morango-cravejado-receitas-virais",
   "data": "2026-12-16",

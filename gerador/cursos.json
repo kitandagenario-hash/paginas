@@ -1,5 +1,109 @@
 [
  {
+  "slug": "ebook-reforma-tributaria-2027",
+  "cat": "Carreira",
+  "plat": "Kiwify",
+  "produtor": "Genario Santos",
+  "titulo": "Ebook Reforma Tributária 2027 sem Susto: Guia do Empresário para a CBS",
+  "preco": "R$ 19,90",
+  "parcela": "à vista, ou parcelado no cartão",
+  "valor": 19.9,
+  "seo_titulo": "Reforma tributária 2027: o que muda na sua empresa | Afil",
+  "seo_desc": "Em janeiro o PIS e a Cofins acabam e entra a CBS de 10,4%. Veja como refazer o preço sem perder margem, o que muda na nota fiscal e o checklist da virada.",
+  "h1": "A CBS começa em janeiro e você <span>não sabe quanto vai pagar</span>?",
+  "lead": "Em 1º de janeiro de 2027 o PIS e a Cofins acabam e entra a CBS de 10,4%, cobrada por fora na nota. Este guia mostra, em linguagem de dono de negócio, o que muda no seu preço, na nota fiscal e no caixa.",
+  "cta": "Quero entender a reforma antes de janeiro",
+  "link": "https://pay.kiwify.com.br/0QV0Otd",
+  "img": "img/ebook-reforma-tributaria-2027-card.webp",
+  "hero": "https://afillink.com.br/img/ebook-reforma-tributaria-2027-hero.jpg",
+  "foto2": "https://afillink.com.br/img/ebook-reforma-tributaria-2027-paginas.jpg",
+  "alt_hero": "Capa e páginas do ebook Reforma Tributária 2027 sem Susto",
+  "alt_foto2": "Páginas do ebook com o resumo do que muda e a formação de preço",
+  "legenda": "Tabelas, exemplos de cálculo e checklist, conferidos nas leis e atos oficiais.",
+  "h2_dor": "Medo de perder margem sem perceber na virada do ano?",
+  "seo_texto": "Se você procura o que muda na reforma tributária em 2027, qual a alíquota da CBS, como calcular CBS e IBS na nota fiscal, como fica o Simples Nacional e o MEI ou como funciona o crédito presumido do estoque, este ebook resume a LC 214/2025, o Decreto 12.955/2026 e a Resolução do Senado 61/2026 com exemplos práticos para comércio, serviços e indústria.",
+  "dores": [
+   [
+    "Preço errado em janeiro",
+    "PIS e Cofins saem, a CBS de 10,4% entra por fora. Se a tabela não mudar, a margem some."
+   ],
+   [
+    "Não sabe em qual regra está",
+    "MEI, Simples puro ou híbrido, Presumido ou Real: cada caso muda de um jeito."
+   ],
+   [
+    "Nota fiscal e sistema",
+    "A nota precisa sair com os campos da CBS e do IBS, e as multas começam em 2027."
+   ],
+   [
+    "Dinheiro esquecido no estoque",
+    "O crédito presumido sobre o estoque de 31/12/2026 se perde sem inventário."
+   ]
+  ],
+  "aprende": [
+   [
+    "Entender a mudança",
+    [
+     "O que muda em 1º de janeiro",
+     "A linha do tempo até 2033",
+     "Em qual caso a sua empresa está",
+     "As alíquotas de 2027 com exemplos",
+     "Perguntas que todo empresário faz"
+    ]
+   ],
+   [
+    "Colocar em prática",
+    [
+     "Como refazer o preço sem perder margem",
+     "Crédito da CBS nas compras",
+     "Nota fiscal e apuração assistida",
+     "Crédito presumido do estoque",
+     "Checklist antes e depois da virada"
+    ]
+   ]
+  ],
+  "inclui": [
+   "Ebook em PDF com 15 páginas",
+   "Exemplos de cálculo da CBS e do IBS",
+   "Passo a passo para refazer o preço",
+   "Checklist da virada do ano",
+   "Fontes oficiais citadas",
+   "Garantia de 7 dias"
+  ],
+  "quem": "Material para donos de pequenos e médios negócios, MEI, prestadores de serviço e comércio. Conferido nas leis e atos oficiais em 20/12/2026. É um guia de orientação e não substitui o contador.",
+  "faq": [
+   [
+    "A CBS começa mesmo em 2027?",
+    "Sim. Em 1º de janeiro de 2027 o PIS e a Cofins são extintos e a CBS passa a ser cobrada. A Resolução do Senado 61/2026 fixou a referência em 10,5%, com 10,4% cobrados em 2027 e 2028."
+   ],
+   [
+    "O ICMS e o ISS acabam em 2027?",
+    "Não. Eles seguem iguais em 2027 e 2028, caem de 2029 a 2032 e acabam em 2033."
+   ],
+   [
+    "Sou do Simples. Muda alguma coisa?",
+    "Você continua no Simples. Vale a opção pelo Simples puro ou híbrido feita em setembro de 2026, e as notas passam a ter os campos da CBS e do IBS."
+   ],
+   [
+    "O ebook substitui meu contador?",
+    "Não. Ele explica a regra e ajuda a se organizar. Confirme preço, regime e classificação fiscal com quem cuida da sua contabilidade."
+   ],
+   [
+    "E se eu não gostar?",
+    "Você tem 7 dias de garantia para pedir o reembolso pela Kiwify."
+   ]
+  ],
+  "fim": "Acerte o preço e a nota fiscal antes de janeiro",
+  "busca": "reforma tributaria 2027 cbs ibs aliquota 10,4 pis cofins acabam simples nacional mei nota fiscal credito presumido estoque preco empresario",
+  "cor": "#0f2a3d",
+  "ac": "#f28c28",
+  "ac2": "#e2701a",
+  "rel": [
+   "ebook-escala-5x2-sem-multa",
+   "curso-excel-power-bi"
+  ]
+ },
+ {
   "slug": "ebook-escala-5x2-sem-multa",
   "cat": "Carreira",
   "plat": "Kiwify",
