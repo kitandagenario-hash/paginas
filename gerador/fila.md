@@ -13,7 +13,8 @@
 - Fluxo: adicionar o curso em gerador/cursos.json -> gerar as fotos (item acima) -> `python3 gerador/gerar.py` -> enviar a pasta do curso + index.html + sitemap.xml (e gerar.py, molde_home.html e secoes.json só se mudarem) pelo upload do GitHub (github.com/kitandagenario-hash/paginas/upload/main/<pasta>).
 
 ## Pendentes (afiliações já ativas, falta página)
-- Nenhuma afiliação ativa sem página (conferido na Kiwify em 17/12; Hotmart sem acesso nessa rodada).
+- Nenhuma afiliação ativa sem página (conferido na Kiwify em 20/12; Hotmart sem acesso desde 16/12).
+- Aguardando produtor (pedidos 20/12, liberados pelo Genario): Curso Completo Calheiro Profissional (XMupazdy, R$ 395/448, comissão 30%) e Universo dos Penteados (KFXCQXL8, comissão 40%). Quando aprovar: pegar link em products/affiliate/<id>?tab=links e salvar pixel.
 - Conferir/cadastrar o pixel 2017930229642840 na Hotmart para: Violão 374980, Guitarra 180527, Manicure 166734, +500 Treinos 4025924, 30 Dias 928522, Receitas 531261, STC 262665, Epóxi 174021 (Ferramentas > Pixel de rastreamento > Página de pagamento e de produto Hotmart)
 - Publicados em 14/12: Celular, Pacote Office, Excel/Power BI, Violão, Guitarra, Manicure e Pedicure, +500 Treinos, 30 Dias, Receitas, STC, Epóxi (botões vão direto ao checkout)
 - Observação: Manicure e Pedicure (Faby) — checkout de afiliado R$ 149; a página da produtora mostra promoção de R$ 59 em outra oferta.
@@ -86,3 +87,9 @@
 - O computador da rodada está muito lento (páginas levam minutos) e cai da conexão. Kiwify e GitHub funcionaram logados no outro PC.
 - Kiwify: nenhuma afiliação nova aprovada. Pendentes: Bella Brow, Inglês sem Escala, Desprogressiva Fácil, Marcenaria 4.0, La Liberté, Domine a Fotografia, Roçadeiras e Motosserras. Bloqueada: Clube da Artesã.
 - Busca por produtor na Kiwify (quem já nos aprovou): sem pedido, porque a ficha não mostra se a aprovação é automática. Melhor candidato: Universo dos Penteados (Samara Duarte, KFXCQXL8, preço máximo R$ 297, comissão até R$ 118,80), depende de ok do Genario para pedir com aprovação manual. Iebis Apollo tem cursos avulsos de moto (Bomba de Combustível até R$ 147, Sistema de Ignição Yamaha até R$ 150, Multímetro Digital até R$ 125). Fora: Manual da Confeitaria Pet (comissão até R$ 16,75 e capa com personagem de marca) e Método Secar em 20 Dias (Monevo, promessa de resultado em saúde).
+
+## 19-20/12 – rodada
+- 19/12: Chrome do PC travando e caindo; nada publicado. Links testados por fora: 20 Kiwify e 8 pay.hotmart.com ativos; os 9 go.hotmart.com não puderam ser testados (robots).
+- 20/12: Genario liberou os pedidos manuais. Pedidos enviados: Calheiro (XMupazdy) e Universo dos Penteados (KFXCQXL8), ambos "Pendente".
+- Bella Brow (XWb2FZtI) foi aprovada: publicada em curso-brow-lamination-e-design-de-sobrancelhas (checkout dE1MtuP, R$ 97 ou 12x R$ 10,03, pagamento único, acesso 1 ano, comissão 50% ≈ R$ 48,50 → só orgânico). Pixel 2017930229642840 salvo. Existe outra oferta de R$ 57 (TVxEZTj), não usada. Regras do produtor: não prometer renda/faturamento; proibido anúncio de pesquisa no Google com "Instituto Beatriz Oliveira" ou "Beatriz Oliveira". Imagens: oficiais do site do produtor (hotlink institutobeatrizoliveira.com.br); kit de divulgação em institutobeatrizoliveira.com.br/kit (Google Drive).
+- Continuam pendentes do produtor: Inglês sem Escala, Desprogressiva Fácil, Marcenaria 4.0, La Liberté, Domine a Fotografia, Roçadeiras e Motosserras. Bloqueada: Clube da Artesã.
