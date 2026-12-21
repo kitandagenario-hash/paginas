@@ -1,5 +1,106 @@
 [
  {
+  "slug": "ebook-renda-extra-no-calor",
+  "cat": "Renda extra",
+  "plat": "Kiwify",
+  "produtor": "Genario Santos",
+  "titulo": "Ebook Renda Extra no Calor: Geladinhos e Refrescos para Vender",
+  "preco": "R$ 19,90",
+  "parcela": "à vista, ou parcelado no cartão",
+  "valor": 19.9,
+  "seo_titulo": "O que vender no calor: geladinho e refresco | Afil",
+  "seo_desc": "Geladinho, limonada suíça, chá mate gelado e raspadinha para vender no verão 2027: quanto cobrar, onde vender e como não perder nada derretido.",
+  "h1": "O calor chegou e as contas <span>não esperam o fim do mês</span>?",
+  "lead": "Aprenda a ganhar dinheiro no verão com geladinhos e refrescos: o cardápio que mais vende no calor, a limonada suíça que não amarga, os melhores pontos de venda, a conta do preço com lucro e como não perder produto derretido na rua.",
+  "cta": "Quero vender no calor",
+  "link": "https://pay.kiwify.com.br/2zzHBxD",
+  "img": "img/ebook-calor-renda-card.webp?v=1",
+  "hero": "https://afillink.com.br/img/ebook-calor-renda-hero.jpg?v=1",
+  "foto2": "https://afillink.com.br/img/ebook-calor-renda-paginas.jpg?v=1",
+  "alt_hero": "Capa e páginas do ebook Renda Extra no Calor com geladinhos e limonada",
+  "alt_foto2": "Páginas do ebook com a receita de limonada suíça e os prompts para a IA",
+  "legenda": "Geladinho, limonada suíça, chá mate gelado, raspadinha e revenda de picolé e água, com preço e ponto de venda.",
+  "h2_dor": "Todo verão você vê gente vendendo geladinho e limonada e o dinheiro continua curto em casa?",
+  "seo_texto": "Se você procura o que vender no calor, como ganhar dinheiro no verão, geladinho para vender, quanto cobrar por um geladinho, limonada suíça para vender, raspadinha ou onde vender na praia e na porta de escola, este ebook traz o cardápio de calor, as receitas de refrescos, a fórmula de preço com exemplo, os pontos de venda, o cuidado para não derreter e o roteiro até o fim do verão, em 20 de março de 2027. No checkout há uma oferta adicional de R$ 9,90 com 8 receitas de geladinho gourmet.",
+  "dores": [
+   [
+    "Não sabe o que vender",
+    "Vê vizinho e ambulante faturando no calor, mas não sabe por onde começar."
+   ],
+   [
+    "Perde produto derretido",
+    "Leva tudo para a rua, a caixa esquenta e metade vai para o lixo."
+   ],
+   [
+    "Cobra pouco e trabalha de graça",
+    "Saquinho, copo, gelo e taxa da maquininha comem o lucro sem você ver."
+   ],
+   [
+    "Não sabe onde vender",
+    "Fica parado na porta de casa enquanto o movimento está na praça, na obra e na escola."
+   ]
+  ],
+  "aprende": [
+   [
+    "O que vender",
+    [
+     "Geladinho de fruta, cremoso e recheado",
+     "Limonada suíça que não amarga",
+     "Chá mate gelado e suco de polpa",
+     "Raspadinha",
+     "Revenda de picolé e água gelada"
+    ]
+   ],
+   [
+    "Vender com lucro",
+    [
+     "Pontos de venda e melhor horário",
+     "O que comprar para começar",
+     "Como não perder produto derretido",
+     "Preço que dá lucro, com exemplo",
+     "Licença, MEI e higiene",
+     "5 prompts para a IA"
+    ]
+   ]
+  ],
+  "inclui": [
+   "Ebook em PDF com 18 páginas",
+   "Cardápio de calor com 6 opções",
+   "Receitas de 4 refrescos",
+   "Fórmula de preço e simulação de um dia",
+   "Roteiro até o fim do verão",
+   "Garantia de 7 dias"
+  ],
+  "quem": "Material para quem quer uma renda extra no verão vendendo geladinhos e refrescos, em casa ou na rua. No checkout, você pode incluir por R$ 9,90 o ebook Receitas de Geladinho Gourmet para Vender, com 8 sabores. Conferido em 21/12/2026. É informativo e não substitui as regras da sua prefeitura e da vigilância sanitária.",
+  "faq": [
+   [
+    "Preciso de muito dinheiro para começar?",
+    "Não. Dá para começar com freezer, liquidificador e uma caixa térmica que você já tem, e comprar o resto conforme as vendas pagarem."
+   ],
+   [
+    "Preciso de licença para vender?",
+    "Para vender em rua, praça ou praia, em geral sim: cada prefeitura tem o seu cadastro de ambulante. Na porta de casa e por encomenda é mais simples. O ebook mostra o que conferir."
+   ],
+   [
+    "As receitas de geladinho estão no ebook?",
+    "O ebook traz as receitas dos refrescos. As 8 receitas de geladinho gourmet vêm no ebook extra de R$ 9,90, oferecido no checkout."
+   ],
+   [
+    "E se eu não gostar?",
+    "Você tem 7 dias de garantia para pedir o reembolso pela Kiwify."
+   ]
+  ],
+  "fim": "Aproveite o calor com o produto pronto para vender",
+  "busca": "renda extra no calor o que vender no calor o que vender no verão geladinho para vender sacolé dindin geladinho gourmet limonada suíça para vender refresco para vender raspadinha chá mate gelado ambulante praia como ganhar dinheiro no verão quanto cobrar geladinho",
+  "cor": "#0b5f6b",
+  "ac": "#ffd166",
+  "ac2": "#e8590c",
+  "rel": [
+   "ebook-renda-extra-no-carnaval-2027",
+   "ebook-morango-cravejado-receitas-virais"
+  ]
+ },
+ {
   "slug": "ebook-dia-das-maes-que-vende-2027",
   "cat": "Carreira",
   "plat": "Kiwify",
