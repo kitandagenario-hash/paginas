@@ -11,6 +11,7 @@
 <meta property="og:description" content="Cursos online para ter profissão ou renda extra: mecânica, celular, barbeiro, unhas, costura, drywall, Excel, inglês, violão e mais. Garantia de 7 dias.">
 <meta property="og:title" content="Afil | Cursos profissionais selecionados">
 <meta property="og:image" content="{{HERO_IMG}}">
+<link rel="preconnect" href="https://cdn.openart.ai"><link rel="preload" as="image" href="{{HERO_IMG}}" fetchpriority="high">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112,800&family=Archivo:wght@400;600&display=swap" rel="stylesheet">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-1ZM11MBSL1"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}var afilG='denied';try{if(localStorage.getItem('afil_ck')==='1')afilG='granted'}catch(e){}gtag('consent','default',{analytics_storage:afilG,ad_storage:afilG,ad_user_data:afilG,ad_personalization:afilG});gtag('js',new Date());gtag('config','G-1ZM11MBSL1');</script>
@@ -62,7 +63,7 @@ html{scroll-behavior:smooth}[hidden]{display:none!important}.areas,.res{scroll-m
 .p .th{aspect-ratio:16/9;position:relative;overflow:hidden}.p .th img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .p .th em{position:absolute;left:12px;top:12px;font-style:normal;font-size:12px;font-weight:700;background:rgba(0,0,0,.55);color:#fff;padding:4px 10px;border-radius:999px}
 .p .bd{padding:14px 16px 16px;display:flex;flex-direction:column;gap:4px;flex:1}
-.p b{font-size:17px;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:2.6em}
+.p b{font-size:17px;line-height:1.3;text-wrap:balance;overflow-wrap:anywhere}.p .st{font-size:14px;line-height:1.35;color:var(--mut)}
 .p .pr{font-size:22px;font-weight:800;margin-top:6px}.p .in{font-size:14px;color:light-dark(#1a7a35,#6fd08a)}
 .p .go{margin-top:auto;padding-top:10px;color:var(--or2);font-weight:700}.p .go::after{content:" →"}
 .res{padding:32px 0 8px}.none{padding:20px 0 40px;color:var(--mut)}.none a{color:var(--or2)}
@@ -110,7 +111,7 @@ const esc=x=>String(x).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 if(c||q){
  const L=P.filter(x=>(!c||norm(x.c)===norm(c)||x.g===c||norm(x.gn)===norm(c))&&(!q||norm(x.t+' '+x.k+' '+x.c+' '+x.gn).includes(norm(q))));
  tt.textContent=q?`Resultados para "${q}"`:((P.find(x=>x.g===c||norm(x.c)===norm(c))||{}).gn||c);
- g.innerHTML=L.map(x=>`<a class="p" href="${x.s}/"><div class="th" style="background:${x.col}">${x.img?`<img src="${x.img}" alt="${esc(x.t)}" width="640" height="360" loading="lazy" decoding="async" onerror="this.remove()">`:""}<em>${esc(x.c)}</em></div><div class="bd"><b>${esc(x.t)}</b><span class="pr">${esc(x.pr)}</span><span class="in">${esc(x.in)}</span><span class="go">Ver curso</span></div></a>`).join('');
+ g.innerHTML=L.map(x=>`<a class="p" href="${x.s}/"><div class="th" style="background:${x.col}">${x.img?`<img src="${x.img}" alt="${esc(x.t)}" width="640" height="360" loading="lazy" decoding="async" onerror="this.remove()">`:""}<em>${esc(x.c)}</em></div><div class="bd">${(m=>m?`<b>${esc(m[1])}</b><span class="st">${esc(m[2])}</span>`:`<b>${esc(x.t)}</b>`)(String(x.t).match(/^(.+?)(?::\s+|\s+[–-]\s+)(.+)$/))}<span class="pr">${esc(x.pr)}</span><span class="in">${esc(x.in)}</span><span class="go">Ver curso</span></div></a>`).join('');
  nn.hidden=L.length>0;res.hidden=false;secs.hidden=true;areas.hidden=true;
  const f=document.querySelector('.sr input');if(f&&q)f.value=q;
  res.scrollIntoView();
@@ -118,6 +119,6 @@ if(c||q){
 document.addEventListener('click',e=>{const a=e.target.closest('a.p');if(a&&window.fbq)try{fbq('track','ViewContent',{content_name:a.querySelector('b').textContent})}catch(err){}});
 }
 </script>
-<div id="ck" style="display:none;position:fixed;left:12px;right:12px;bottom:12px;z-index:50;max-width:720px;margin:auto;background:#16181b;color:#f1efe9;border-radius:12px;padding:16px 18px;box-shadow:0 8px 30px rgba(0,0,0,.35);font-size:15px;line-height:1.45"><span>Usamos cookies e o pixel da Meta para medir visitas e mostrar ofertas do seu interesse. Veja a <a href="privacidade/" style="color:#f28c00">política de privacidade</a>.</span><div style="display:flex;gap:10px;margin-top:12px;flex-wrap:wrap"><button id="ckY" style="background:#f28c00;color:#111;border:0;border-radius:8px;padding:10px 18px;font-weight:700;min-height:44px;cursor:pointer">Aceitar</button><button id="ckN" style="background:transparent;color:#f1efe9;border:1px solid #555;border-radius:8px;padding:10px 18px;min-height:44px;cursor:pointer">Só o necessário</button></div></div>
-<script>{const b=document.getElementById('ck');let v=null;try{v=localStorage.getItem('afil_ck')}catch(e){}if(v===null)b.style.display='block';const set=x=>{try{localStorage.setItem('afil_ck',x)}catch(e){}b.style.display='none';if(x==='1')afilPx()};document.getElementById('ckY').onclick=()=>set('1');document.getElementById('ckN').onclick=()=>set('0')}</script>
+<div id="ck" role="region" aria-label="Aviso de cookies" style="display:none"><p>Usamos cookies e o pixel da Meta para medir visitas e mostrar ofertas do seu interesse. Veja a <a href="privacidade/">política de privacidade</a>.</p><div><button id="ckY" type="button">Aceitar</button><button id="ckN" type="button">Só o necessário</button></div></div><style>#ck{position:fixed;left:0;right:0;bottom:0;z-index:50;background:#16181b;color:#f1efe9;padding:10px 16px calc(10px + env(safe-area-inset-bottom));box-shadow:0 -4px 18px rgba(0,0,0,.3);font:14px/1.4 Archivo,system-ui,sans-serif;align-items:center;justify-content:center;gap:8px 18px;flex-wrap:wrap}#ck p{margin:0;flex:1 1 300px;max-width:620px}#ck a{color:#f28c00}#ck div{display:flex;gap:8px;flex:0 0 auto}#ck button{min-height:44px;border-radius:8px;padding:8px 16px;font:inherit;font-weight:700;cursor:pointer}#ckY{background:#f28c00;color:#111;border:0}#ckN{background:transparent;color:#f1efe9;border:1px solid #666}@media(max-width:600px){#ck{font-size:13px;padding-top:8px}#ck div{width:100%}#ck button{flex:1;min-height:42px;padding:6px 10px}}</style>
+<script>{const b=document.getElementById('ck');let v=null;try{v=localStorage.getItem('afil_ck')}catch(e){}const pad=()=>{document.body.style.paddingBottom=b.style.display==='none'?'':b.offsetHeight+'px'};if(v===null){b.style.display='flex';pad();addEventListener('resize',pad)}const set=x=>{try{localStorage.setItem('afil_ck',x)}catch(e){}b.style.display='none';pad();if(x==='1')afilPx()};document.getElementById('ckY').onclick=()=>set('1');document.getElementById('ckN').onclick=()=>set('0')}</script>
 </body></html>

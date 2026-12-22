@@ -154,10 +154,19 @@ def secoes():
     return lista
 
 
+def partes_titulo(t):
+    """Título do card em duas partes (nome + complemento), para nada ser cortado com reticências (pedido do Genario, 22/12).
+    Divide no primeiro ': ' ou ' – '; sem divisor, o título vai inteiro."""
+    m = re.match(r'^(.+?)(?::\s+|\s+[–-]\s+)(.+)$', t)
+    return (m.group(1), m.group(2)) if m else (t, '')
+
+
 def card_home(c):
     img = (f'<img src="{e(c["img"])}" alt="{e(c["titulo"])}" width="640" height="360" loading="lazy" decoding="async">' if c.get('img') else '')
+    t1, t2 = partes_titulo(c['titulo'])
+    st = f'<span class="st">{e(t2)}</span>' if t2 else ''
     return (f'<a class="p" href="{c["slug"]}/"><div class="th" style="background:{e(c["cor"])}">{img}<em>{e(c["cat"])}</em></div>'
-            f'<div class="bd"><b>{e(c["titulo"])}</b><span class="pr">{e(c["preco"])}</span><span class="in">{e(c["parcela"])}</span>'
+            f'<div class="bd"><b>{e(t1)}</b>{st}<span class="pr">{e(c["preco"])}</span><span class="in">{e(c["parcela"])}</span>'
             f'<span class="go">Ver curso</span></div></a>')
 
 
