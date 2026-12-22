@@ -23,7 +23,8 @@ def card(s):
     c = cursos.get(s)
     if not c:
         return ''
-    img = f'<img src="{e(c["img"])}" alt="{e(c["titulo"])}" width="640" height="360" loading="lazy" decoding="async">' if c.get('img') else ''
+    src = c.get('img', '') if str(c.get('img', '')).startswith('http') else '../' + str(c.get('img', ''))
+    img = f'<img src="{e(src)}" alt="{e(c["titulo"])}" width="640" height="360" loading="lazy" decoding="async">' if c.get('img') else ''
     return (f'<a class="pc" href="../{s}/"><div class="th">{img}</div><div class="bd"><small>{e(c["cat"])}</small>'
             f'<b>{e(c["titulo"])}</b><span class="pr">{e(c["preco"])}</span><span>{e(c["parcela"])}</span><span class="go">Ver curso →</span></div></a>')
 
