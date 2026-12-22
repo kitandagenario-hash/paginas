@@ -5028,5 +5028,108 @@
    "ebook-orcamento-rapido-com-ia"
   ],
   "filtro_preco": "R$ 19,90"
+ },
+ {
+  "slug": "ebook-cuidados-caneta-tirzepatida",
+  "cat": "Saúde",
+  "plat": "Kiwify",
+  "produtor": "Genario Santos",
+  "titulo": "Ebook Cuidados com a Caneta de Tirzepatida: Guia Prático + 12 Receitas",
+  "preco": "R$ 19,90",
+  "parcela": "à vista, ou parcelado no cartão",
+  "valor": 19.9,
+  "seo_titulo": "Caneta de tirzepatida: onde aplicar, enjoo e receitas | Afil",
+  "seo_desc": "Começou a caneta de tirzepatida e ficou com dúvida? Onde aplicar e rodiziar, como lidar com enjoo e pouca fome, proteína, 12 receitas leves e exercícios.",
+  "h1": "E-book Completo: <span>Cuidados com a Caneta de Tirzepatida</span> — Guia Prático",
+  "lead": "Começou a caneta e ficou com medo de aplicar errado, com enjoo e sem saber o que comer? Um guia simples para os dias de tratamento, sempre junto com o seu médico.",
+  "cta": "Comprar agora",
+  "link": "https://pay.kiwify.com.br/1dSyP0L",
+  "img": "img/ebook-caneta-tirzepatida-card.webp?v=1",
+  "hero": "https://afillink.com.br/img/ebook-caneta-tirzepatida-hero.jpg?v=1",
+  "foto2": "https://afillink.com.br/img/ebook-caneta-tirzepatida-paginas.jpg?v=1",
+  "alt_hero": "Capa do ebook Cuidados com a Caneta de Tirzepatida com prato saudável e garrafa de água",
+  "alt_foto2": "Páginas do ebook com o mapa dos locais de aplicação, a tabela de proteína e as receitas",
+  "legenda": "Locais de aplicação e rodízio, sinais de alerta, proteína no prato, 12 receitas e um plano de 4 semanas.",
+  "h2_dor": "Começou a caneta e bateu a insegurança?",
+  "seo_texto": "Se você procura onde aplicar a caneta de tirzepatida, como fazer o rodízio entre barriga, coxa e braço, o que comer com enjoo e pouca fome, quanta proteína colocar no prato para não perder músculo ou como evitar o efeito rebote, este ebook reúne os cuidados da bula ao paciente, a orientação de sociedades médicas brasileiras, 12 receitas leves e um plano de exercícios para fazer junto com o acompanhamento do seu médico.",
+  "dores": [
+   [
+    "Medo de aplicar errado",
+    "Não sabe qual local usar nem como fazer o rodízio."
+   ],
+   [
+    "Enjoo e pouca fome",
+    "Come pouco, passa mal e não sabe o que colocar no prato."
+   ],
+   [
+    "Medo de perder músculo",
+    "Ouviu que dá para perder massa magra junto com o peso."
+   ],
+   [
+    "Medo do efeito rebote",
+    "Tem receio de recuperar tudo quando parar a caneta."
+   ]
+  ],
+  "aprende": [
+   [
+    "A caneta no dia a dia",
+    [
+     "Onde e como aplicar, com rodízio",
+     "Passo a passo da aplicação",
+     "Guardar, viajar e descartar",
+     "Sinais de alerta para procurar ajuda",
+     "Perguntas para levar à consulta"
+    ]
+   ],
+   [
+    "Comer, treinar e manter",
+    [
+     "Enjoo e intestino preso",
+     "Proteína em cada refeição",
+     "Montar o prato com pouca fome",
+     "12 receitas leves",
+     "Exercícios de força e caminhada",
+     "Hábitos contra o efeito rebote",
+     "Plano de 4 semanas com diário"
+    ]
+   ]
+  ],
+  "inclui": [
+   "Ebook em PDF com 23 páginas",
+   "Mapa dos locais de aplicação",
+   "12 receitas leves e proteicas",
+   "Plano de 4 semanas com diário",
+   "Fontes oficiais citadas",
+   "Garantia de 7 dias"
+  ],
+  "quem": "Material para quem já usa caneta com tirzepatida prescrita pelo médico e quer cuidar da aplicação, da alimentação e dos hábitos no dia a dia. Conferido em 22/12/2026 com a bula ao paciente e orientações de sociedades médicas brasileiras. É um guia de cuidados: não indica dose, não promete quilos perdidos e não substitui o seu médico ou nutricionista.",
+  "faq": [
+   [
+    "O ebook ensina a dose?",
+    "Não. Dose, aumento e troca de remédio são sempre decisão do seu médico. O guia fala de aplicação, alimentação e hábitos."
+   ],
+   [
+    "Serve para quem ainda não começou?",
+    "Serve para entender os cuidados, mas a caneta só deve ser usada com prescrição e acompanhamento médico."
+   ],
+   [
+    "As receitas são difíceis?",
+    "Não. São porções pequenas, com ingredientes de mercado e preparo rápido, pensadas para os dias de pouca fome."
+   ],
+   [
+    "E se eu não gostar?",
+    "Você tem 7 dias de garantia para pedir o reembolso pela Kiwify."
+   ]
+  ],
+  "fim": "Faça o tratamento com mais segurança e menos dúvida",
+  "busca": "caneta tirzepatida onde aplicar rodízio locais de aplicação enjoo o que comer proteína receitas leves caneta emagrecedora efeito rebote exercícios",
+  "cor": "#1d3b3a",
+  "ac": "#e0661f",
+  "ac2": "#c4551a",
+  "rel": [
+   "treinos-funcionais-em-casa",
+   "sistema-transformacao-corporal-stc"
+  ],
+  "filtro_preco": "R$ 19,90"
  }
 ]
