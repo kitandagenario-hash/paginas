@@ -5131,5 +5131,315 @@
    "sistema-transformacao-corporal-stc"
   ],
   "filtro_preco": "R$ 19,90"
+ },
+ {
+  "slug": "ebook-social-media-iniciante-com-ia",
+  "cat": "Carreira",
+  "plat": "Kiwify",
+  "produtor": "Genario Santos",
+  "titulo": "Ebook Social Media Iniciante com IA: Portfólio, Preço e Primeiros Clientes",
+  "preco": "R$ 19,90",
+  "parcela": "à vista, ou parcelado no cartão",
+  "valor": 19.9,
+  "seo_titulo": "Social media iniciante: quanto cobrar e como começar | Afil",
+  "seo_desc": "Quer trabalhar como social media mas não tem cliente nem portfólio? Monte o portfólio, calcule o preço e consiga os primeiros clientes usando IA gratuita.",
+  "h1": "E-book Completo: <span>Social Media Iniciante com IA</span> — Guia Prático",
+  "lead": "Quer cuidar das redes de pequenos negócios, mas não tem portfólio, não sabe quanto cobrar e trava na hora de oferecer? Veja o caminho do zero ao primeiro cliente, com a IA adiantando posts, legendas e relatórios.",
+  "cta": "Comprar agora",
+  "link": "https://pay.kiwify.com.br/ZSLIxxh",
+  "img": "img/ebook-ia-social-card.webp?v=1",
+  "hero": "https://afillink.com.br/img/ebook-ia-social-hero.jpg?v=1",
+  "foto2": "https://afillink.com.br/img/ebook-ia-social-paginas.jpg?v=1",
+  "alt_hero": "Capa e páginas do ebook Social Media Iniciante com IA",
+  "alt_foto2": "Páginas do ebook com o planejamento do mês e o cálculo do preço do pacote",
+  "legenda": "14 capítulos do portfólio ao relatório do mês, com 6 prompts prontos.",
+  "h2_dor": "Quer ser social media, mas não sabe por onde começar nem quanto cobrar?",
+  "seo_texto": "Se você procura como começar como social media iniciante, quanto cobrar por gestão de Instagram de pequeno negócio, como montar portfólio sem ter cliente ou como conseguir os primeiros clientes de social media, este ebook mostra o trabalho completo: planejamento do mês com IA, legendas e roteiros, artes no Canva, agendamento no Meta Business Suite, relatório do mês, cálculo do preço, contrato simples e plano de 30 dias.",
+  "dores": [
+   [
+    "Sem portfólio",
+    "Ninguém contrata sem ver trabalho, e você ainda não tem cliente para mostrar."
+   ],
+   [
+    "Não sabe quanto cobrar",
+    "Fica entre cobrar barato demais e assustar o cliente com o preço."
+   ],
+   [
+    "Muito trabalho por cliente",
+    "Posts, legendas, artes e respostas tomam o dia inteiro."
+   ],
+   [
+    "Medo de oferecer",
+    "Não quer parecer insistente com o dono do negócio."
+   ]
+  ],
+  "aprende": [
+   [
+    "Fazer o trabalho",
+    [
+     "O que uma social media faz",
+     "Ferramentas gratuitas",
+     "Portfólio sem ter cliente",
+     "Planejamento do mês com IA",
+     "Legendas e roteiros que soam humanos",
+     "Artes no Canva e agendamento",
+     "Relatório do mês"
+    ]
+   ],
+   [
+    "Vender o trabalho",
+    [
+     "Quanto cobrar, com exemplo de cálculo",
+     "Os primeiros clientes sem spam",
+     "Combinados por escrito",
+     "Cuidados com direitos de imagem e LGPD",
+     "6 prompts prontos",
+     "Plano de 30 dias"
+    ]
+   ]
+  ],
+  "inclui": [
+   "Ebook em PDF com 18 páginas",
+   "14 capítulos passo a passo",
+   "6 prompts prontos para copiar",
+   "Exemplo de cálculo do preço do pacote",
+   "Plano de 30 dias",
+   "Garantia de 7 dias"
+  ],
+  "quem": "Material para quem quer começar como social media de pequenos negócios da região, usando ferramentas gratuitas como ChatGPT, Canva e Meta Business Suite. Conferido em 22/12/2026. É um guia prático: não promete ganhos e o resultado depende do seu trabalho.",
+  "faq": [
+   [
+    "Preciso de curso de marketing?",
+    "Não. O ebook mostra o trabalho do começo ao fim, com a IA ajudando no texto e no planejamento."
+   ],
+   [
+    "Preciso pagar alguma ferramenta?",
+    "Não para começar. As versões gratuitas do ChatGPT, do Canva e o Meta Business Suite dão conta. O ebook diz quando um plano pago ajuda e quanto custa."
+   ],
+   [
+    "Como montar portfólio sem cliente?",
+    "O capítulo 3 mostra como criar peças de exemplo para negócios fictícios ou de conhecidos, deixando claro que são exemplos."
+   ],
+   [
+    "E se eu não gostar?",
+    "Você tem 7 dias de garantia para pedir o reembolso pela Kiwify."
+   ]
+  ],
+  "fim": "Monte o seu portfólio ainda esta semana",
+  "busca": "social media iniciante quanto cobrar como começar social media portfólio sem cliente gestão de instagram pequeno negócio clientes de social media",
+  "cor": "#0f3b3a",
+  "ac": "#f28c28",
+  "ac2": "#e2701a",
+  "rel": [
+   "ebook-assistente-virtual-remota-com-ia",
+   "ebook-vender-pelo-whatsapp-com-ia"
+  ],
+  "filtro_preco": "R$ 19,90"
+ },
+ {
+  "slug": "ebook-assistente-virtual-remota-com-ia",
+  "cat": "Carreira",
+  "plat": "Kiwify",
+  "produtor": "Genario Santos",
+  "titulo": "Ebook Assistente Virtual Remota com IA: Comece sem Experiência",
+  "preco": "R$ 19,90",
+  "parcela": "à vista, ou parcelado no cartão",
+  "valor": 19.9,
+  "seo_titulo": "Assistente virtual remoto sem experiência: como começar | Afil",
+  "seo_desc": "Quer trabalhar de casa como assistente virtual, mas nunca fez isso? 5 serviços para autônomos, acesso seguro às contas, preço e primeiros clientes, com IA.",
+  "h1": "E-book Completo: <span>Assistente Virtual Remota com IA</span> — Guia Prático",
+  "lead": "Quer trabalhar de casa, mas acha que precisa de experiência? Organizar agenda, WhatsApp, planilhas e documentos de autônomos já é um serviço, e a IA ajuda você a entregar mais rápido.",
+  "cta": "Comprar agora",
+  "link": "https://pay.kiwify.com.br/MY2cTnC",
+  "img": "img/ebook-ia-assist-card.webp?v=1",
+  "hero": "https://afillink.com.br/img/ebook-ia-assist-hero.jpg?v=1",
+  "foto2": "https://afillink.com.br/img/ebook-ia-assist-paginas.jpg?v=1",
+  "alt_hero": "Capa e páginas do ebook Assistente Virtual Remota com IA",
+  "alt_foto2": "Páginas do ebook com os serviços de agenda e planilhas e o cálculo do preço",
+  "legenda": "5 serviços explicados, acesso seguro às contas do cliente e 6 prompts prontos.",
+  "h2_dor": "Quer trabalhar de casa, mas não sabe que serviço oferecer?",
+  "seo_texto": "Se você procura como ser assistente virtual remoto sem experiência, quanto cobrar como assistente virtual, que serviços oferecer para autônomos ou como acessar as contas do cliente com segurança, este ebook mostra 5 serviços que dentistas, advogados, manicures e corretores precisam, ferramentas gratuitas, como cuidar dos dados (LGPD), como montar o preço, os primeiros clientes e um plano de 30 dias.",
+  "dores": [
+   [
+    "Acha que precisa de experiência",
+    "Vê vagas pedindo anos de prática e desiste antes de tentar."
+   ],
+   [
+    "Não sabe o que oferecer",
+    "Assistente virtual faz o quê, exatamente, e para quem?"
+   ],
+   [
+    "Medo de mexer em conta de cliente",
+    "Senhas, e-mails e dados de terceiros dão insegurança."
+   ],
+   [
+    "Não sabe quanto cobrar",
+    "Por hora, por mês ou por tarefa?"
+   ]
+  ],
+  "aprende": [
+   [
+    "Os 5 serviços",
+    [
+     "Agenda e lembretes",
+     "E-mail e WhatsApp",
+     "Planilhas e contas a pagar",
+     "Documentos e propostas",
+     "Arquivos e pesquisas",
+     "O que você já sabe que vale"
+    ]
+   ],
+   [
+    "Trabalhar com segurança",
+    [
+     "Acesso às contas sem pedir senha",
+     "Gerenciador de senhas e verificação em duas etapas",
+     "Quanto cobrar, com exemplo",
+     "Os primeiros clientes",
+     "Rotina e prestação de contas",
+     "6 prompts e plano de 30 dias"
+    ]
+   ]
+  ],
+  "inclui": [
+   "Ebook em PDF com 18 páginas",
+   "5 serviços explicados passo a passo",
+   "6 prompts prontos para copiar",
+   "Checklist de confiança e LGPD",
+   "Plano de 30 dias",
+   "Garantia de 7 dias"
+  ],
+  "quem": "Material para quem quer trabalhar de casa prestando apoio administrativo a autônomos e pequenos negócios, usando ferramentas gratuitas e IA. Conferido em 22/12/2026. É um guia prático: não promete ganhos e o resultado depende do seu trabalho.",
+  "faq": [
+   [
+    "Preciso de experiência ou faculdade?",
+    "Não. O ebook mostra como transformar o que você já sabe fazer, como organizar agenda e planilhas, em serviço."
+   ],
+   [
+    "Vou precisar da senha do cliente?",
+    "O ideal é não. O ebook mostra como usar acesso compartilhado, gerenciador de senhas e verificação em duas etapas."
+   ],
+   [
+    "Posso colocar dados do cliente na IA?",
+    "Não devem entrar dados pessoais reais. O ebook explica como usar a IA com dados trocados e o que a LGPD exige."
+   ],
+   [
+    "E se eu não gostar?",
+    "Você tem 7 dias de garantia para pedir o reembolso pela Kiwify."
+   ]
+  ],
+  "fim": "Ofereça o seu primeiro serviço ainda esta semana",
+  "busca": "assistente virtual remoto sem experiência como ser assistente virtual quanto cobrar assistente virtual trabalhar de casa autônomos agenda planilhas",
+  "cor": "#2b2350",
+  "ac": "#f28c28",
+  "ac2": "#e2701a",
+  "rel": [
+   "ebook-social-media-iniciante-com-ia",
+   "ebook-vender-pelo-whatsapp-com-ia"
+  ],
+  "filtro_preco": "R$ 19,90"
+ },
+ {
+  "slug": "ebook-vender-pelo-whatsapp-com-ia",
+  "cat": "Carreira",
+  "plat": "Kiwify",
+  "produtor": "Genario Santos",
+  "titulo": "Ebook Vender pelo WhatsApp com IA: Catálogo, Respostas e Pedidos",
+  "preco": "R$ 19,90",
+  "parcela": "à vista, ou parcelado no cartão",
+  "valor": 19.9,
+  "seo_titulo": "Como vender pelo WhatsApp sendo iniciante | Afil",
+  "seo_desc": "O cliente pergunta \"quanto custa?\" e some? Monte o WhatsApp Business, o catálogo e respostas prontas com IA e leve a conversa até o pedido.",
+  "h1": "E-book Completo: <span>Vender pelo WhatsApp com IA</span> — Guia Prático",
+  "lead": "O cliente pergunta \"quanto custa?\", você responde e ele some? Veja como organizar o WhatsApp Business, o catálogo e as respostas, e conduzir a conversa até o pedido, com a IA escrevendo mais rápido.",
+  "cta": "Comprar agora",
+  "link": "https://pay.kiwify.com.br/XNsr7mT",
+  "img": "img/ebook-ia-whats-card.webp?v=1",
+  "hero": "https://afillink.com.br/img/ebook-ia-whats-hero.jpg?v=1",
+  "foto2": "https://afillink.com.br/img/ebook-ia-whats-paginas.jpg?v=1",
+  "alt_hero": "Capa e páginas do ebook Vender pelo WhatsApp com IA",
+  "alt_foto2": "Páginas do ebook com respostas prontas e o roteiro do quanto custa até o pedido",
+  "legenda": "13 capítulos do perfil comercial ao pós-venda, com 6 prompts prontos.",
+  "h2_dor": "Recebe mensagem todo dia, mas pouca conversa vira pedido?",
+  "seo_texto": "Se você procura como vender pelo WhatsApp sendo iniciante, como responder o cliente que pergunta o preço e some, como montar catálogo no WhatsApp Business, como usar status para vender ou como vender no WhatsApp com IA, este ebook mostra o caminho completo: perfil comercial, catálogo, status, respostas rápidas, objeções como \"tá caro\" e \"vou pensar\", pagamento seguro, pós-venda, listas de transmissão sem spam e as regras do CDC e da LGPD.",
+  "dores": [
+   [
+    "O cliente some depois do preço",
+    "Você manda o valor e a conversa morre ali."
+   ],
+   [
+    "Responde tudo na mão",
+    "As mesmas perguntas o dia inteiro, uma por uma."
+   ],
+   [
+    "Não sabe responder objeção",
+    "Trava quando o cliente diz \"tá caro\" ou \"vou pensar\"."
+   ],
+   [
+    "Medo de incomodar",
+    "Não quer virar aquele contato chato que manda propaganda todo dia."
+   ]
+  ],
+  "aprende": [
+   [
+    "Organizar o WhatsApp",
+    [
+     "WhatsApp Business configurado",
+     "Catálogo que vende",
+     "Status que vende",
+     "Respostas prontas",
+     "Organizar os pedidos numa planilha"
+    ]
+   ],
+   [
+    "Conduzir a venda",
+    [
+     "Do \"quanto custa?\" ao pedido",
+     "Respostas para \"tá caro\" e \"vou pensar\"",
+     "Pagamento e entrega com segurança",
+     "Pós-venda e recompra",
+     "Grupos e listas sem incomodar",
+     "Regras do CDC e da LGPD",
+     "6 prompts e plano de 30 dias"
+    ]
+   ]
+  ],
+  "inclui": [
+   "Ebook em PDF com 17 páginas",
+   "13 capítulos passo a passo",
+   "6 prompts prontos para copiar",
+   "Roteiro do preço até o pedido",
+   "Plano de 30 dias",
+   "Garantia de 7 dias"
+  ],
+  "quem": "Material para quem vende pelo WhatsApp, como doceiras, lojinhas, revendedoras e prestadores de serviço, e quer organizar o atendimento com o WhatsApp Business gratuito e IA. Conferido em 22/12/2026. É um guia prático: não promete ganhos e o resultado depende do seu trabalho.",
+  "faq": [
+   [
+    "Preciso pagar o WhatsApp Business?",
+    "Não. O aplicativo WhatsApp Business é gratuito e tem catálogo, etiquetas e respostas rápidas."
+   ],
+   [
+    "A IA responde os clientes sozinha?",
+    "Não. A IA ajuda você a escrever as respostas e os textos. Quem conversa com o cliente é você."
+   ],
+   [
+    "Posso mandar promoção para todos os contatos?",
+    "Só para quem salvou o seu número e aceitou receber. O ebook mostra como usar listas sem fazer spam."
+   ],
+   [
+    "E se eu não gostar?",
+    "Você tem 7 dias de garantia para pedir o reembolso pela Kiwify."
+   ]
+  ],
+  "fim": "Organize o seu WhatsApp ainda esta semana",
+  "busca": "como vender pelo whatsapp sendo iniciante vender no whatsapp com ia catálogo whatsapp business respostas rápidas cliente some depois do preço",
+  "cor": "#0f3d2a",
+  "ac": "#f28c28",
+  "ac2": "#e2701a",
+  "rel": [
+   "ebook-social-media-iniciante-com-ia",
+   "ebook-assistente-virtual-remota-com-ia"
+  ],
+  "filtro_preco": "R$ 19,90"
  }
 ]
