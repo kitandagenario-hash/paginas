@@ -102,3 +102,7 @@
 ## 22/12 manhã – rodada sem curso novo e sem teste (rodou na nuvem, sem o Chrome do Genario)
 - Sem navegador: não deu para entrar na Kiwify/Hotmart, publicar, conferir pixel nem ver se Calheiro (XMupazdy) e Universo dos Penteados (KFXCQXL8) foram aprovados.
 - Leitura automática dos checkouts (pay.kiwify.com.br, pay/go.hotmart.com) e do afillink.com.br bloqueada pela permissão de rede desta rodada: nenhum link testado. Último teste OK: 21/12.
+
+## 22/12 tarde – rodada sem curso novo e sem teste (de novo na nuvem, sem o Chrome do Genario)
+- Sem navegador: nada publicado, pixel não conferido, Calheiro (XMupazdy) e Universo dos Penteados (KFXCQXL8) sem verificação.
+- Checkouts e afillink.com.br bloqueados pela rede da rodada e pela leitura de páginas (permissão não respondida). Nenhum link testado. Último teste OK: 21/12.
