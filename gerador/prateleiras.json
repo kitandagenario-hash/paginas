@@ -111,5 +111,22 @@
   "cor": "#0f2a1d",
   "ac": "#4ade80",
   "ac2": "#22c55e"
+ },
+ {
+  "slug": "concursos-publicos",
+  "seo_titulo": "Concursos Públicos 2027: Planos de Estudo e Datas | Afil",
+  "seo_desc": "Vai prestar OAB, PM SP, Banco do Brasil ou Receita Federal em 2027? Planos de estudo com o peso de cada matéria e as datas conferidas nos editais.",
+  "h1": "Quer passar em um concurso e <span>não sabe por onde começar</span>?",
+  "lead": "Planos de estudo diretos ao ponto para os concursos de 2027: onde estão os pontos, o que estudar primeiro e um cronograma semana a semana até a prova.",
+  "texto": "Escolha pelo concurso que você vai prestar. Cada guia mostra as datas, o peso de cada matéria, as regras que eliminam e um plano de estudos, com os dados conferidos no edital ou nas notícias oficiais. Para ver todas as datas de 2027, leia o calendário de concursos públicos 2027 na seção Dicas.",
+  "cursos": [
+   "ebook-concurso-pm-sp-soldado-2027",
+   "ebook-exame-oab-1a-fase-2027",
+   "ebook-concurso-receita-federal-2027",
+   "ebook-concurso-banco-do-brasil-2027"
+  ],
+  "cor": "#132a4a",
+  "ac": "#f2b705",
+  "ac2": "#d9a404"
  }
 ]

@@ -59,6 +59,9 @@ def bloco(b, cursos, art):
             else:
                 itens += f'<li>{e(i)}</li>'
         return f'<{k}>{itens}</{k}>'
+    if k == 'links':
+        itens = ''.join(f'<li><a href="../{e(sl)}/"><b>{e(lb)}</b></a> {e(tx)}</li>' for lb, sl, tx in v)
+        return f'<ul>{itens}</ul>'
     if k == 'dica':
         return f'<p class="dica">{e(v)}</p>'
     if k == 'prompt':

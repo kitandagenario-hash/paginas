@@ -1,10 +1,86 @@
 [
- {"id": "mecanica", "nome": "Mecânica e Conserto", "desc": "Carro, moto, indústria, celular e máquina de costura: serviços que sempre têm cliente.", "cats": ["Mecânica", "Indústria", "Tecnologia"], "capa": "curso-ar-condicionado-automotivo"},
- {"id": "construcao", "nome": "Construção e Elétrica", "desc": "Elétrica, energia solar e drywall para trabalhar por conta ou subir de função na obra.", "cats": ["Construção"], "capa": "curso-de-eletricista-residencial"},
- {"id": "beleza", "nome": "Beleza, Estética e Barbearia", "desc": "Unhas, sobrancelhas, maquiagem, pele e barbearia para atender em casa ou no salão.", "cats": ["Beleza"], "capa": "curso-design-de-sobrancelhas"},
- {"id": "carreira", "nome": "Carreira e Informática", "desc": "Office, Excel e Power BI para melhorar o currículo e o dia a dia no trabalho.", "cats": ["Carreira"], "capa": "curso-excel-power-bi"},
- {"id": "idiomas", "nome": "Idiomas", "desc": "Inglês para entender, falar e usar no trabalho.", "cats": ["Idiomas"], "capa": "curso-de-ingles-online"},
- {"id": "artesanato", "nome": "Artesanato, Costura e Confeitaria", "desc": "Trabalhos feitos à mão que podem virar renda extra.", "cats": ["Artesanato", "Renda extra"], "capa": "curso-de-costura-do-zero"},
- {"id": "musica", "nome": "Música", "desc": "Violão e guitarra para aprender no seu ritmo.", "cats": ["Música"], "capa": "curso-de-violao-online"},
- {"id": "saude", "nome": "Saúde e Treinos", "desc": "Treinos para fazer em casa, sem academia.", "cats": ["Saúde"], "capa": "treinos-funcionais-em-casa"}
+ {
+  "id": "mecanica",
+  "nome": "Mecânica e Conserto",
+  "desc": "Carro, moto, indústria, celular e máquina de costura: serviços que sempre têm cliente.",
+  "cats": [
+   "Mecânica",
+   "Indústria",
+   "Tecnologia"
+  ],
+  "capa": "curso-ar-condicionado-automotivo"
+ },
+ {
+  "id": "concursos",
+  "nome": "Concursos Públicos",
+  "desc": "Planos de estudo para OAB, PM SP, Banco do Brasil e Receita Federal, com datas conferidas nos editais.",
+  "cats": [
+   "Concursos"
+  ],
+  "capa": "ebook-concurso-pm-sp-soldado-2027"
+ },
+ {
+  "id": "construcao",
+  "nome": "Construção e Elétrica",
+  "desc": "Elétrica, energia solar e drywall para trabalhar por conta ou subir de função na obra.",
+  "cats": [
+   "Construção"
+  ],
+  "capa": "curso-de-eletricista-residencial"
+ },
+ {
+  "id": "beleza",
+  "nome": "Beleza, Estética e Barbearia",
+  "desc": "Unhas, sobrancelhas, maquiagem, pele e barbearia para atender em casa ou no salão.",
+  "cats": [
+   "Beleza"
+  ],
+  "capa": "curso-design-de-sobrancelhas"
+ },
+ {
+  "id": "carreira",
+  "nome": "Carreira e Informática",
+  "desc": "Office, Excel e Power BI para melhorar o currículo e o dia a dia no trabalho.",
+  "cats": [
+   "Carreira"
+  ],
+  "capa": "curso-excel-power-bi"
+ },
+ {
+  "id": "idiomas",
+  "nome": "Idiomas",
+  "desc": "Inglês para entender, falar e usar no trabalho.",
+  "cats": [
+   "Idiomas"
+  ],
+  "capa": "curso-de-ingles-online"
+ },
+ {
+  "id": "artesanato",
+  "nome": "Artesanato, Costura e Confeitaria",
+  "desc": "Trabalhos feitos à mão que podem virar renda extra.",
+  "cats": [
+   "Artesanato",
+   "Renda extra"
+  ],
+  "capa": "curso-de-costura-do-zero"
+ },
+ {
+  "id": "musica",
+  "nome": "Música",
+  "desc": "Violão e guitarra para aprender no seu ritmo.",
+  "cats": [
+   "Música"
+  ],
+  "capa": "curso-de-violao-online"
+ },
+ {
+  "id": "saude",
+  "nome": "Saúde e Treinos",
+  "desc": "Treinos para fazer em casa, sem academia.",
+  "cats": [
+   "Saúde"
+  ],
+  "capa": "treinos-funcionais-em-casa"
+ }
 ]
