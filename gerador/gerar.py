@@ -122,15 +122,15 @@ def pagina(c):
 <small>Pagamento seguro pela {plat}</small>
 </div>{img}</div></header>
 <section><div class="wrap"><h2>{e(c.get('h2_dor', 'Você se reconhece em alguma destas?'))}</h2>{('<p style="font-size:18px;max-width:52em">' + e(c['seo_texto']) + '</p>') if c.get('seo_texto') else ''}<div class="cards">{dores}</div></div></section>
-<section class="dk"><div class="wrap"><h2>O que você vai aprender</h2><div class="cols">{cols}</div>{gal}</div></section>
-<section><div class="wrap"><h2>{'O que vem no e-book' if ebook else 'O que vem com a inscrição'}</h2><ul class="ck">{inc}</ul></div></section>
-<section class="dk"><div class="wrap" style="max-width:860px"><h2>Quem ensina</h2><p style="font-size:19px">{e(c['quem'])}</p></div></section>
-{shot}<section class="price"><div class="wrap">
+<section class="dk" id="aprender"><div class="wrap"><h2>O que você vai aprender</h2><div class="cols">{cols}</div>{gal}</div></section>
+<section id="conteudo"><div class="wrap"><h2>{'O que vem no e-book' if ebook else 'O que vem com a inscrição'}</h2><ul class="ck">{inc}</ul></div></section>
+<section class="dk" id="autor"><div class="wrap" style="max-width:860px"><h2>Quem ensina</h2><p style="font-size:19px">{e(c['quem'])}</p></div></section>
+{shot}<section class="price" id="garantia"><div class="wrap">
 <div class="box"><div style="font-size:18px">{'E-book completo' if ebook else 'Inscrição'}</div><div class="big">{e(c['preco'])}</div><p>{e(c['parcela'])}</p>{flt}<a class="btn" href="{e(link)}_preco">{e(cta)}</a></div>
 <div class="seal"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="46" fill="var(--ac)"/><circle cx="50" cy="50" r="36" fill="none" stroke="#111" stroke-width="3"/><text x="50" y="47" text-anchor="middle" font-size="26" font-weight="800" fill="#111" font-family="Archivo,sans-serif">{gar}</text><text x="50" y="66" text-anchor="middle" font-size="12" font-weight="800" fill="#111" font-family="Archivo,sans-serif">DIAS</text></svg>
 <div><h2 style="font-size:28px;margin-bottom:.3em">Garantia de {gar} dias</h2>Pediu o reembolso dentro de {gar} dias pela própria {plat}, recebe o valor de volta, sem precisar explicar o motivo.</div></div>
 </div></section>
-<section class="faq"><div class="wrap" style="max-width:820px"><h2>Perguntas frequentes</h2>{faq}</div></section>
+<section class="faq" id="perguntas"><div class="wrap" style="max-width:820px"><h2>Perguntas frequentes</h2>{faq}</div></section>
 <section class="end"><div class="wrap"><h2>{e(c['fim'])}</h2>{flt}{pz}<a class="btn" href="{e(link)}_fim">{e(cta)}</a></div></section>
 '''
     rels = ''.join(card_rel(s, c['slug']) for s in c.get('rel', []))
