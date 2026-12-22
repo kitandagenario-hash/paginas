@@ -98,3 +98,7 @@
 ## 21/12 tarde – rodada sem curso novo (rodou na nuvem, sem o Chrome do Genario)
 - Sem navegador nesta rodada: não deu para entrar na Kiwify/Hotmart, pedir afiliação, conferir pixel nem ver se Calheiro (XMupazdy) e Universo dos Penteados (KFXCQXL8) foram aprovados.
 - Links testados por leitura de página: 31 Kiwify abrem o checkout com o produto certo (sem erro de afiliado); 9 pay.hotmart.com abrem com produto e preço; go.hotmart.com: só +500 Treinos testado (OK), os outros 8 bloqueados para leitura automática. Home no ar com 48 cursos. Nenhum link quebrado.
+
+## 22/12 manhã – rodada sem curso novo e sem teste (rodou na nuvem, sem o Chrome do Genario)
+- Sem navegador: não deu para entrar na Kiwify/Hotmart, publicar, conferir pixel nem ver se Calheiro (XMupazdy) e Universo dos Penteados (KFXCQXL8) foram aprovados.
+- Leitura automática dos checkouts (pay.kiwify.com.br, pay/go.hotmart.com) e do afillink.com.br bloqueada pela permissão de rede desta rodada: nenhum link testado. Último teste OK: 21/12.
