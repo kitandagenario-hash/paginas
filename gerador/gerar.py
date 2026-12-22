@@ -49,6 +49,26 @@ def card_rel(slug, origem):
             f'<b>{e(c["titulo"])}</b><span>{e(c["preco"])}</span></a>')
 
 
+CSS_CRO = '<style>p.flt,.hero p.flt{font-size:14.5px;font-weight:600;line-height:1.45;margin:16px 0 10px;max-width:40em}.hero p.flt{color:#ece9e2}.box p.flt{color:var(--ink);margin:0 0 14px}.end p.flt{margin:0 auto 14px;color:#1a0b06}@media(max-width:760px){.hero{padding:22px 0 36px}.hero .wrap{gap:20px}.hero h1{font-size:30px}.hero p{font-size:17px}.hero .ph,.hero img.pi{order:1}}</style>\n'
+
+
+def filtro(c):
+    """Linha de filtro acima de cada botão: deixa claro que é produto pago, o formato, o preço e a garantia (pedido do Genario, 22/12)."""
+    pr = c.get('filtro_preco', '')
+    if eh_ebook(c):
+        partes = ['Acesso imediato', 'E-book digital (PDF)', 'Conteúdo completo e pago']
+        if pr:
+            partes.append('A partir de ' + pr)
+    else:
+        partes = ['Acesso imediato', 'Curso online pago']
+        if c.get('certificado'):
+            partes.append('Certificado incluso')
+        if pr:
+            partes.append('A partir de ' + pr)
+        partes.append(f"Garantia de {c.get('garantia', 7)} dias")
+    return ' • '.join(partes)
+
+
 def pagina(c):
     url = SITE + c['slug'] + '/'
     link = c['link'] + ('&' if '?' in c['link'] else '?') + 'src=' + c['slug'][:20]
@@ -84,23 +104,26 @@ def pagina(c):
     if c.get('galeria'):
         gal = '<div class="gal">' + ''.join(f'<img src="{e(u)}" alt="{e(c["titulo"])}" loading="lazy">' for u in c['galeria']) + '</div>'
     plat = c['plat']
-    corpo = f'''<header class="hero"><div class="wrap"><div>
+    ebook = eh_ebook(c)
+    gar = c.get('garantia', 7)
+    flt = f'<p class="flt">{e(filtro(c))}</p>'
+    corpo = CSS_CRO + f'''<header class="hero"><div class="wrap"><div>
 <h1>{c['h1']}</h1>
 <p>{e(c['lead'])}</p>
-<a class="btn" href="{e(link)}_topo">{e(c['cta'])}</a>
-<small><b style="font-size:15px">{e(c['preco'])}</b> · {e(c['parcela'])}<br>Pagamento seguro pela {plat} · Garantia de 7 dias</small>
+{flt}<a class="btn" href="{e(link)}_topo">{e(c['cta'])}</a>
+<small>Pagamento seguro pela {plat}</small>
 </div>{img}</div></header>
 <section><div class="wrap"><h2>{e(c.get('h2_dor', 'Você se reconhece em alguma destas?'))}</h2>{('<p style="font-size:18px;max-width:52em">' + e(c['seo_texto']) + '</p>') if c.get('seo_texto') else ''}<div class="cards">{dores}</div></div></section>
 <section class="dk"><div class="wrap"><h2>O que você vai aprender</h2><div class="cols">{cols}</div>{gal}</div></section>
-<section><div class="wrap"><h2>O que vem com a inscrição</h2><ul class="ck">{inc}</ul></div></section>
+<section><div class="wrap"><h2>{'O que vem no e-book' if ebook else 'O que vem com a inscrição'}</h2><ul class="ck">{inc}</ul></div></section>
 <section class="dk"><div class="wrap" style="max-width:860px"><h2>Quem ensina</h2><p style="font-size:19px">{e(c['quem'])}</p></div></section>
 {shot}<section class="price"><div class="wrap">
-<div class="box"><div style="font-size:18px">Inscrição</div><div class="big">{e(c['preco'])}</div><p>{e(c['parcela'])}</p><a class="btn" href="{e(link)}_preco">Quero me inscrever agora</a></div>
-<div class="seal"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="46" fill="var(--ac)"/><circle cx="50" cy="50" r="36" fill="none" stroke="#111" stroke-width="3"/><text x="50" y="47" text-anchor="middle" font-size="26" font-weight="800" fill="#111" font-family="Archivo,sans-serif">7</text><text x="50" y="66" text-anchor="middle" font-size="12" font-weight="800" fill="#111" font-family="Archivo,sans-serif">DIAS</text></svg>
-<div><h2 style="font-size:28px;margin-bottom:.3em">Garantia de 7 dias</h2>Pediu o reembolso dentro de 7 dias pela própria {plat}, recebe o valor de volta, sem precisar explicar o motivo.</div></div>
+<div class="box"><div style="font-size:18px">{'E-book completo' if ebook else 'Inscrição'}</div><div class="big">{e(c['preco'])}</div><p>{e(c['parcela'])}</p>{flt}<a class="btn" href="{e(link)}_preco">{e(c['cta'])}</a></div>
+<div class="seal"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="46" fill="var(--ac)"/><circle cx="50" cy="50" r="36" fill="none" stroke="#111" stroke-width="3"/><text x="50" y="47" text-anchor="middle" font-size="26" font-weight="800" fill="#111" font-family="Archivo,sans-serif">{gar}</text><text x="50" y="66" text-anchor="middle" font-size="12" font-weight="800" fill="#111" font-family="Archivo,sans-serif">DIAS</text></svg>
+<div><h2 style="font-size:28px;margin-bottom:.3em">Garantia de {gar} dias</h2>Pediu o reembolso dentro de {gar} dias pela própria {plat}, recebe o valor de volta, sem precisar explicar o motivo.</div></div>
 </div></section>
 <section class="faq"><div class="wrap" style="max-width:820px"><h2>Perguntas frequentes</h2>{faq}</div></section>
-<section class="end"><div class="wrap"><h2>{e(c['fim'])}</h2><a class="btn" href="{e(link)}_fim">Garantir minha vaga</a></div></section>
+<section class="end"><div class="wrap"><h2>{e(c['fim'])}</h2>{flt}<a class="btn" href="{e(link)}_fim">{e(c['cta'])}</a></div></section>
 '''
     rels = ''.join(card_rel(s, c['slug']) for s in c.get('rel', []))
     rel_dicas = bloco_dicas(c['slug'])
