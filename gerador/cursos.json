@@ -4614,5 +4614,316 @@
   "filtro_preco": "R$ 97 à vista ou 12x de R$ 10,03",
   "certificado": false,
   "garantia": 7
+ },
+ {
+  "slug": "ebook-servicos-com-ia-negocios-do-bairro",
+  "cat": "Carreira",
+  "plat": "Kiwify",
+  "produtor": "Genario Santos",
+  "titulo": "Ebook Serviços com IA para Negócios do Bairro: 7 Serviços para Vender",
+  "preco": "R$ 19,90",
+  "parcela": "à vista, ou parcelado no cartão",
+  "valor": 19.9,
+  "seo_titulo": "Como ganhar dinheiro com IA no seu bairro | Afil",
+  "seo_desc": "Quer ganhar dinheiro com IA mas não sabe para quem vender? 7 serviços para padarias, salões e lojas do seu bairro, com preço, prompts e plano de 30 dias.",
+  "h1": "E-book Completo: <span>Serviços com IA para Negócios do Bairro</span> — Guia Prático",
+  "lead": "Vê todo mundo falando em ganhar dinheiro com IA e não sabe por onde começar? Ofereça 7 serviços simples para a padaria, o salão e a loja da sua rua, usando IA gratuita no celular.",
+  "cta": "Comprar agora",
+  "link": "https://pay.kiwify.com.br/OvIofKS",
+  "img": "img/ebook-ia-bairro-card.webp?v=1",
+  "hero": "https://afillink.com.br/img/ebook-ia-bairro-hero.jpg?v=1",
+  "foto2": "https://afillink.com.br/img/ebook-ia-bairro-paginas.jpg?v=1",
+  "alt_hero": "Capa e páginas do ebook Serviços com IA para Negócios do Bairro",
+  "alt_foto2": "Páginas do ebook com o serviço de perfil no Google e o cálculo do preço",
+  "legenda": "7 serviços explicados passo a passo, com quanto cobrar e 9 prompts prontos.",
+  "h2_dor": "Quer uma renda com IA, mas não sabe o que vender nem para quem?",
+  "seo_texto": "Se você procura como ganhar dinheiro com IA no seu bairro, que serviço vender para pequenos negócios, como cuidar do perfil no Google de uma padaria ou quanto cobrar por posts de Instagram para uma loja, este ebook mostra 7 serviços que o comerciante entende na hora, um método para montar o preço, como conseguir os três primeiros clientes sem incomodar ninguém e um plano de 30 dias.",
+  "dores": [
+   [
+    "Não sabe o que vender",
+    "Vê vídeos sobre IA, mas nenhum diz que serviço oferecer amanhã."
+   ],
+   [
+    "Cursos caros e genéricos",
+    "Promessas de renda fácil que não mostram nem para quem vender."
+   ],
+   [
+    "Medo de cobrar",
+    "Não sabe se pede R$ 30 ou R$ 300 e acaba não oferecendo."
+   ],
+   [
+    "Vergonha de abordar",
+    "Não quer parecer vendedor chato com o dono da padaria."
+   ]
+  ],
+  "aprende": [
+   [
+    "Os 7 serviços",
+    [
+     "Perfil no Google em ordem",
+     "Fotos de produto com o celular",
+     "Posts e legendas do mês",
+     "WhatsApp Business organizado",
+     "Vídeos curtos",
+     "Promoção da semana e panfleto",
+     "Cardápio e catálogo com link e QR"
+    ]
+   ],
+   [
+    "Vender e entregar",
+    [
+     "Escolher o primeiro serviço",
+     "Método para montar o preço",
+     "Os três primeiros clientes",
+     "Cuidados com marca e dados (LGPD)",
+     "9 prompts prontos",
+     "Plano de 30 dias e checklist"
+    ]
+   ]
+  ],
+  "inclui": [
+   "Ebook em PDF com 20 páginas",
+   "7 serviços explicados passo a passo",
+   "9 prompts prontos para copiar",
+   "Método para calcular o preço",
+   "Plano de 30 dias e checklist",
+   "Garantia de 7 dias"
+  ],
+  "quem": "Material para quem quer uma renda extra prestando serviços simples a pequenos comércios da própria região, usando ferramentas gratuitas como ChatGPT e Canva. Conferido em 22/12/2026. É um guia prático: não promete ganhos e o resultado depende do seu trabalho.",
+  "faq": [
+   [
+    "Preciso pagar alguma IA?",
+    "Não. Tudo pode ser feito com as versões gratuitas do ChatGPT, do Gemini e do Canva. O ebook diz quando um plano pago ajuda e quanto custa."
+   ],
+   [
+    "Preciso saber design ou marketing?",
+    "Não. Cada serviço tem o passo a passo e os prompts para a IA fazer a parte difícil."
+   ],
+   [
+    "Preciso abrir MEI?",
+    "Para começar, não. O ebook explica quando o MEI passa a valer a pena e o limite de faturamento de 2027."
+   ],
+   [
+    "E se eu não gostar?",
+    "Você tem 7 dias de garantia para pedir o reembolso pela Kiwify."
+   ]
+  ],
+  "fim": "Ofereça o primeiro serviço ainda esta semana",
+  "busca": "como ganhar dinheiro com ia no bairro local serviços com ia para pequenos negócios perfil google padaria posts instagram loja renda extra",
+  "cor": "#1d2b4f",
+  "ac": "#f28c28",
+  "ac2": "#e2701a",
+  "rel": [
+   "ebook-renda-extra-com-ia-depois-do-expediente",
+   "ebook-renda-extra-com-ia-para-maes"
+  ],
+  "filtro_preco": "R$ 19,90"
+ },
+ {
+  "slug": "ebook-renda-extra-com-ia-para-maes",
+  "cat": "Carreira",
+  "plat": "Kiwify",
+  "produtor": "Genario Santos",
+  "titulo": "Ebook Renda Extra com IA para Mães em Casa: 7 Formas que Cabem na Rotina",
+  "preco": "R$ 19,90",
+  "parcela": "à vista, ou parcelado no cartão",
+  "valor": 19.9,
+  "seo_titulo": "Renda extra com IA para mães em casa | Afil",
+  "seo_desc": "Quer ganhar um dinheiro sem sair de casa e sem deixar os filhos? 7 formas de renda extra com IA que cabem nos intervalos do dia, com preços e prompts.",
+  "h1": "E-book Completo: <span>Renda Extra com IA para Mães em Casa</span> — Guia Prático",
+  "lead": "Quer ajudar nas contas, mas o dia é dos filhos? Conheça 7 serviços que você faz pelo celular nos intervalos da rotina, com a IA fazendo a parte pesada.",
+  "cta": "Comprar agora",
+  "link": "https://pay.kiwify.com.br/Kz2ZhQi",
+  "img": "img/ebook-ia-maes-card.webp?v=1",
+  "hero": "https://afillink.com.br/img/ebook-ia-maes-hero.jpg?v=1",
+  "foto2": "https://afillink.com.br/img/ebook-ia-maes-paginas.jpg?v=1",
+  "alt_hero": "Capa e páginas do ebook Renda Extra com IA para Mães em Casa",
+  "alt_foto2": "Páginas do ebook com convites de festa e etiquetas escolares feitos com IA",
+  "legenda": "7 formas de renda extra, como trabalhar nos intervalos e 8 prompts prontos.",
+  "h2_dor": "Quer ajudar em casa com dinheiro, mas o seu tempo é picado?",
+  "seo_texto": "Se você procura renda extra para mães em casa, como ganhar dinheiro pelo celular com os filhos pequenos, como fazer convite de aniversário com IA para vender, etiquetas escolares personalizadas ou atividades para imprimir, este ebook mostra 7 formas que cabem em blocos de 20 a 40 minutos, quanto cobrar, onde achar clientes sem fazer spam e os cuidados com personagens, Bolsa Família e MEI.",
+  "dores": [
+   [
+    "Tempo picado",
+    "Nunca tem duas horas seguidas livres para trabalhar."
+   ],
+   [
+    "Depender de alguém",
+    "Queria ter o seu próprio dinheiro para os gastos da casa e das crianças."
+   ],
+   [
+    "Não sabe o que oferecer",
+    "Vê mães vendendo coisas, mas não sabe o que daria para fazer em casa."
+   ],
+   [
+    "Medo de errar",
+    "Tem receio de usar personagem de desenho ou de perder um benefício."
+   ]
+  ],
+  "aprende": [
+   [
+    "As 7 formas",
+    [
+     "Convites e artes de festa",
+     "Etiquetas escolares personalizadas",
+     "Atividades para imprimir",
+     "Currículos",
+     "Assistente virtual de autônomas",
+     "Posts para lojinhas e doceiras",
+     "Formatação de trabalhos na ABNT"
+    ]
+   ],
+   [
+    "Rotina e vendas",
+    [
+     "Escolher pela sua rotina",
+     "Trabalhar nos intervalos",
+     "Quanto cobrar e como receber",
+     "Clientes sem incomodar ninguém",
+     "Cuidados com personagens, Bolsa Família e MEI",
+     "8 prompts e plano de 30 dias"
+    ]
+   ]
+  ],
+  "inclui": [
+   "Ebook em PDF com 18 páginas",
+   "7 formas de renda extra explicadas",
+   "8 prompts prontos para copiar",
+   "Tabela de preços de referência",
+   "Plano de 30 dias",
+   "Garantia de 7 dias"
+  ],
+  "quem": "Material para mães que ficam em casa e querem uma renda extra com o celular e ferramentas gratuitas como ChatGPT e Canva. Conferido em 22/12/2026. É um guia prático: não promete ganhos e o resultado depende do seu trabalho.",
+  "faq": [
+   [
+    "Preciso de computador?",
+    "Não. A maior parte dá para fazer no celular com as versões gratuitas do ChatGPT e do Canva."
+   ],
+   [
+    "Posso usar personagens de desenho nos convites?",
+    "O ebook explica por que não usar personagens com marca registrada e como fazer temas próprios que vendem igual."
+   ],
+   [
+    "Recebo Bolsa Família. Posso ter essa renda?",
+    "O ebook mostra o que diz a regra do Cadastro Único e por que vale atualizar a renda, para não ter problema com o benefício."
+   ],
+   [
+    "E se eu não gostar?",
+    "Você tem 7 dias de garantia para pedir o reembolso pela Kiwify."
+   ]
+  ],
+  "fim": "Comece pelo serviço que cabe na sua semana",
+  "busca": "renda extra para mães em casa ganhar dinheiro com ia pelo celular convite de aniversário com ia etiquetas escolares atividades para imprimir trabalhar em casa com filhos",
+  "cor": "#3b1f4a",
+  "ac": "#f28c28",
+  "ac2": "#e2701a",
+  "rel": [
+   "ebook-servicos-com-ia-negocios-do-bairro",
+   "ebook-renda-extra-com-ia-depois-do-expediente"
+  ],
+  "filtro_preco": "R$ 19,90"
+ },
+ {
+  "slug": "ebook-renda-extra-com-ia-depois-do-expediente",
+  "cat": "Carreira",
+  "plat": "Kiwify",
+  "produtor": "Genario Santos",
+  "titulo": "Ebook Renda Extra com IA Depois do Expediente: 7 Formas para Quem Tem Carteira Assinada",
+  "preco": "R$ 19,90",
+  "parcela": "à vista, ou parcelado no cartão",
+  "valor": 19.9,
+  "seo_titulo": "Renda extra com IA para quem trabalha CLT | Afil",
+  "seo_desc": "O salário não fecha o mês? 7 formas de renda extra com IA à noite e no fim de semana, sem colocar o emprego em risco: o que a CLT permite, preço e MEI.",
+  "h1": "E-book Completo: <span>Renda Extra com IA Depois do Expediente</span> — Guia Prático",
+  "lead": "O salário cai e a conta não fecha com folga? Use o que você já sabe do trabalho para vender 7 serviços com IA à noite e no fim de semana, sem arriscar o emprego.",
+  "cta": "Comprar agora",
+  "link": "https://pay.kiwify.com.br/yp6XnJj",
+  "img": "img/ebook-ia-clt-card.webp?v=1",
+  "hero": "https://afillink.com.br/img/ebook-ia-clt-hero.jpg?v=1",
+  "foto2": "https://afillink.com.br/img/ebook-ia-clt-paginas.jpg?v=1",
+  "alt_hero": "Capa e páginas do ebook Renda Extra com IA Depois do Expediente",
+  "alt_foto2": "Páginas do ebook com a tabela de serviços por perfil e o capítulo de aulas",
+  "legenda": "O que o contrato permite, 7 serviços, seis horas por semana e 7 prompts prontos.",
+  "h2_dor": "Trabalha o mês inteiro e o salário mal chega no dia 30?",
+  "seo_texto": "Se você procura renda extra para quem trabalha CLT, como ganhar dinheiro com IA depois do trabalho, se quem tem carteira assinada pode abrir MEI ou que freelas fazer à noite e no fim de semana, este ebook começa pelo que a CLT proíbe (artigo 482), mostra 7 serviços com IA, como encaixar o trabalho em cerca de seis horas por semana, como cobrar e o que muda no imposto com MEI ou carnê-leão.",
+  "dores": [
+   [
+    "Salário que não fecha",
+    "Trabalha o mês todo e ainda falta para as contas."
+   ],
+   [
+    "Medo de perder o emprego",
+    "Não sabe o que a empresa pode considerar conflito ou justa causa."
+   ],
+   [
+    "Pouco tempo",
+    "Sobram só as noites e um pedaço do sábado."
+   ],
+   [
+    "Não sabe o que vender",
+    "Acha que o que faz no trabalho não vale nada fora dele."
+   ]
+  ],
+  "aprende": [
+   [
+    "Antes de começar",
+    [
+     "O que o seu contrato permite",
+     "Encontrar o seu ponto de partida",
+     "Seis horas por semana",
+     "Preço, clientes e plataformas",
+     "Impostos, MEI e carteira assinada"
+    ]
+   ],
+   [
+    "As 7 formas",
+    [
+     "Textos e revisão como freelancer",
+     "Planilhas para pequenos negócios",
+     "Apresentações e documentos",
+     "Edição de vídeos curtos",
+     "Tradução e legendas",
+     "Aulas do que você sabe",
+     "Um produto digital"
+    ]
+   ]
+  ],
+  "inclui": [
+   "Ebook em PDF com 18 páginas",
+   "7 serviços explicados passo a passo",
+   "7 prompts prontos para copiar",
+   "O que a CLT permite e proíbe",
+   "Plano de 30 dias",
+   "Garantia de 7 dias"
+  ],
+  "quem": "Material para quem tem carteira assinada e quer uma renda extra nas horas livres, usando IA gratuita e o que já sabe fazer no trabalho. Conferido em 22/12/2026. É um guia prático: não promete ganhos e não substitui a orientação de um contador ou advogado.",
+  "faq": [
+   [
+    "Quem tem carteira assinada pode ter renda extra?",
+    "Pode, desde que não concorra com a empresa nem use informações dela. O ebook explica as alíneas c e g do artigo 482 da CLT."
+   ],
+   [
+    "CLT pode abrir MEI?",
+    "Pode. O ebook mostra o que muda no seguro-desemprego e quando o carnê-leão é o caminho mais simples."
+   ],
+   [
+    "Preciso pagar alguma IA?",
+    "Não. Os prompts funcionam nas versões gratuitas do ChatGPT e do Gemini."
+   ],
+   [
+    "E se eu não gostar?",
+    "Você tem 7 dias de garantia para pedir o reembolso pela Kiwify."
+   ]
+  ],
+  "fim": "Transforme suas noites livres em renda extra",
+  "busca": "renda extra para quem trabalha clt ganhar dinheiro com ia depois do trabalho clt pode abrir mei freela à noite fim de semana carteira assinada",
+  "cor": "#122544",
+  "ac": "#f28c28",
+  "ac2": "#e2701a",
+  "rel": [
+   "ebook-servicos-com-ia-negocios-do-bairro",
+   "ebook-orcamento-rapido-com-ia"
+  ],
+  "filtro_preco": "R$ 19,90"
  }
 ]
