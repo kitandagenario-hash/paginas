@@ -49,24 +49,30 @@ def card_rel(slug, origem):
             f'<b>{e(c["titulo"])}</b><span>{e(c["preco"])}</span></a>')
 
 
-CSS_CRO = '<style>p.flt,.hero p.flt{font-size:14.5px;font-weight:600;line-height:1.45;margin:16px 0 10px;max-width:40em}.hero p.flt{color:#ece9e2}.box p.flt{color:var(--ink);margin:0 0 14px}.end p.flt{margin:0 auto 14px;color:#1a0b06}@media(max-width:760px){.hero{padding:22px 0 36px}.hero .wrap{gap:20px}.hero h1{font-size:30px}.hero p{font-size:17px}.hero .ph,.hero img.pi{order:1}}</style>\n'
+CSS_CRO = '<style>p.flt,.hero p.flt{font-size:14.5px;font-weight:600;line-height:1.45;margin:16px 0 10px;max-width:40em}.hero p.flt{color:#ece9e2}.box p.flt{color:var(--ink);margin:0 0 14px}.end p.flt{margin:0 auto 14px;color:#1a0b06}.pz{margin:4px 0 14px;line-height:1.2}.pz b{display:block;font-family:Archivo,sans-serif;font-stretch:112%;font-weight:800;font-size:44px;line-height:1.05}.hero .pz b{color:var(--ac)}.pz span{display:block;font-size:16px;font-weight:600;margin-top:2px}.hero .pz span{color:#ece9e2}.end .pz b,.end .pz span{color:#1a0b06}@media(max-width:760px){.pz b{font-size:38px}.hero{padding:22px 0 36px}.hero .wrap{gap:20px}.hero h1{font-size:30px}.hero p{font-size:17px}.hero .ph,.hero img.pi{order:1}}</style>\n'
 
 
 def filtro(c):
     """Linha de filtro acima de cada botão: deixa claro que é produto pago, o formato, o preço e a garantia (pedido do Genario, 22/12)."""
-    pr = c.get('filtro_preco', '')
     if eh_ebook(c):
         partes = ['Acesso imediato', 'E-book digital (PDF)', 'Conteúdo completo e pago']
-        if pr:
-            partes.append('A partir de ' + pr)
     else:
         partes = ['Acesso imediato', 'Curso online pago']
         if c.get('certificado'):
             partes.append('Certificado incluso')
-        if pr:
-            partes.append('A partir de ' + pr)
         partes.append(f"Garantia de {c.get('garantia', 7)} dias")
     return ' • '.join(partes)
+
+
+def preco_destaque(c):
+    """Preço grande logo acima do botão (pedido do Genario, 22/12: quem clica já sabe quanto custa).
+    Usa "filtro_preco" (ex.: "R$ 597 à vista ou 10x de R$ 71,75"); vazio = não mostra (preço a confirmar)."""
+    pr = c.get('filtro_preco', '')
+    m = re.match(r'(R\$ [\d.,]+)\s*(.*)$', pr)
+    if not m:
+        return ''
+    sub = m.group(2) or (c.get('parcela', '') if eh_ebook(c) else '')
+    return f'<div class="pz"><b>{e(m.group(1))}</b>' + (f'<span>{e(sub)}</span>' if sub else '') + '</div>'
 
 
 def pagina(c):
@@ -105,13 +111,14 @@ def pagina(c):
         gal = '<div class="gal">' + ''.join(f'<img src="{e(u)}" alt="{e(c["titulo"])}" loading="lazy">' for u in c['galeria']) + '</div>'
     plat = c['plat']
     ebook = eh_ebook(c)
-    cta = 'Comprar agora' if ebook else c['cta']  # botão dos e-books: pedido do Genario, 22/12
+    cta = 'Comprar agora'  # todos os botões (pedido do Genario, 22/12)
+    pz = preco_destaque(c)
     gar = c.get('garantia', 7)
     flt = f'<p class="flt">{e(filtro(c))}</p>'
     corpo = CSS_CRO + f'''<header class="hero"><div class="wrap"><div>
 <h1>{c['h1']}</h1>
 <p>{e(c['lead'])}</p>
-{flt}<a class="btn" href="{e(link)}_topo">{e(cta)}</a>
+{flt}{pz}<a class="btn" href="{e(link)}_topo">{e(cta)}</a>
 <small>Pagamento seguro pela {plat}</small>
 </div>{img}</div></header>
 <section><div class="wrap"><h2>{e(c.get('h2_dor', 'Você se reconhece em alguma destas?'))}</h2>{('<p style="font-size:18px;max-width:52em">' + e(c['seo_texto']) + '</p>') if c.get('seo_texto') else ''}<div class="cards">{dores}</div></div></section>
@@ -124,7 +131,7 @@ def pagina(c):
 <div><h2 style="font-size:28px;margin-bottom:.3em">Garantia de {gar} dias</h2>Pediu o reembolso dentro de {gar} dias pela própria {plat}, recebe o valor de volta, sem precisar explicar o motivo.</div></div>
 </div></section>
 <section class="faq"><div class="wrap" style="max-width:820px"><h2>Perguntas frequentes</h2>{faq}</div></section>
-<section class="end"><div class="wrap"><h2>{e(c['fim'])}</h2>{flt}<a class="btn" href="{e(link)}_fim">{e(cta)}</a></div></section>
+<section class="end"><div class="wrap"><h2>{e(c['fim'])}</h2>{flt}{pz}<a class="btn" href="{e(link)}_fim">{e(cta)}</a></div></section>
 '''
     rels = ''.join(card_rel(s, c['slug']) for s in c.get('rel', []))
     rel_dicas = bloco_dicas(c['slug'])
