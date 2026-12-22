@@ -7237,5 +7237,117 @@
     "Não é obrigatório, salvo se o contrato ou o regulamento interno pedir. Em caso de dúvida, peça autorização por escrito ao RH."
    ]
   ]
+ },
+ {
+  "slug": "como-participar-de-licitacao-compras-gov-br",
+  "produto": "ebook-licitacao-compras-gov-br",
+  "data": "2026-12-22",
+  "titulo": "Como participar de licitação pelo Compras.gov.br: o passo a passo para MEI e pequena empresa",
+  "seo_titulo": "Licitação para MEI: passo a passo no Compras.gov.br",
+  "seo_desc": "Quer vender para o governo e não sabe por onde começar? Veja o cadastro no Sicaf, onde achar editais, como mandar a proposta e os prazos dos lances.",
+  "h1": "Quer vender para o governo e <span>não sabe por onde começar</span>?",
+  "lead": "O governo federal compra quase tudo pela internet, e o cadastro é gratuito. Veja as etapas na ordem em que acontecem, com as regras do manual oficial do fornecedor e da Lei 14.133.",
+  "oferta_texto": "Guia de 28 páginas com o passo a passo completo: Sicaf nível a nível, como ler o edital, calcular o preço, cadastrar a proposta, os três modos de disputa, habilitação, recurso, dispensa eletrônica, 15 erros comuns e plano de 30 dias.",
+  "corpo": [
+   [
+    "h2",
+    "As 6 etapas"
+   ],
+   [
+    "ol",
+    [
+     [
+      "Conta gov.br:",
+      "o acesso ao Compras.gov.br é pela conta gov.br, no perfil de fornecedor. Os serviços mais sensíveis pedem conta prata ou ouro."
+     ],
+     [
+      "Cadastro no Sicaf:",
+      "gratuito e feito pela própria empresa. Só o nível I (credenciamento) é obrigatório para participar."
+     ],
+     [
+      "Achar a compra:",
+      "no PNCP (pncp.gov.br), em Contratações, você filtra os editais abertos e baixa o edital e a relação de itens."
+     ],
+     [
+      "Ler o edital:",
+      "objeto, data da sessão, modo de disputa, documentos de habilitação, prazo de entrega e pagamento."
+     ],
+     [
+      "Cadastrar a proposta:",
+      "antes da sessão, com valor, marca, modelo e descrição de cada item, e as declarações obrigatórias."
+     ],
+     [
+      "Disputar e se habilitar:",
+      "lances ao vivo no dia marcado e, se ficar em primeiro, envio da proposta ajustada e dos documentos."
+     ]
+    ]
+   ],
+   [
+    "dica",
+    "Cuidado com golpe: o próprio governo avisa que o cadastro no Sicaf não custa nada. Quem cobra para cadastrar ou para liberar a sua participação não é oficial."
+   ],
+   [
+    "h2",
+    "Os prazos que pegam os iniciantes"
+   ],
+   [
+    "ul",
+    [
+     [
+      "Proposta no pregão:",
+      "o edital fica publicado por no mínimo 8 dias úteis para bens e 10 dias úteis para serviços comuns."
+     ],
+     [
+      "Dúvidas e impugnação:",
+      "até 3 dias úteis antes da abertura da sessão (IN 73/2022)."
+     ],
+     [
+      "Proposta ajustada e documentos:",
+      "no mínimo 2 horas depois que o agente pedir, prorrogáveis uma vez."
+     ],
+     [
+      "Intenção de recurso:",
+      "no prazo aberto na sessão, de no mínimo 10 minutos. Quem não registra perde o direito de recorrer."
+     ]
+    ]
+   ],
+   [
+    "oferta"
+   ],
+   [
+    "h2",
+    "Comece pela dispensa eletrônica"
+   ],
+   [
+    "p",
+    "Compras de valor menor podem ser feitas por dispensa eletrônica, uma disputa simplificada no próprio sistema. Em 2026 o limite é de R$ 65.492,11 para compras e serviços comuns e de R$ 130.984,20 para obras e serviços de engenharia (Decreto 12.807/2025). A disputa de lances dura de 6 a 10 horas, o que dá mais tempo para quem está começando."
+   ],
+   [
+    "h2",
+    "Vantagens de MEI, ME e EPP"
+   ],
+   [
+    "p",
+    "No pregão, a proposta da pequena empresa até 5% acima da melhor é considerada empatada, e ela pode cobrir a oferta. Itens de até R$ 80 mil são destinados às pequenas, e quem tiver pendência fiscal ou trabalhista ao vencer tem 5 dias úteis, prorrogáveis por mais 5, para regularizar."
+   ],
+   [
+    "p",
+    "Este artigo é informativo e foi conferido em dezembro de 2026. Ele não substitui o edital, a legislação nem a orientação de um advogado ou contador, e não promete vitória em licitações."
+   ]
+  ],
+  "faq": [
+   [
+    "MEI pode participar de licitação?",
+    "Pode. MEI, ME e EPP têm tratamento diferenciado pela Lei Complementar 123/2006, como o empate ficto de 5% no pregão e itens exclusivos."
+   ],
+   [
+    "Preciso mandar documentos junto com a proposta?",
+    "Não. Pelo manual oficial, os documentos de habilitação são pedidos só de quem ficar em primeiro lugar."
+   ],
+   [
+    "O Compras.gov.br serve para prefeituras?",
+    "Muitos estados e municípios usam o Compras.gov.br, mas alguns têm portais próprios. O edital sempre informa onde é a disputa."
+   ]
+  ]
  }
 ]

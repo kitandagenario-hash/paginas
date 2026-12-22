@@ -1,5 +1,108 @@
 [
  {
+  "slug": "ebook-licitacao-compras-gov-br",
+  "cat": "Carreira",
+  "plat": "Kiwify",
+  "produtor": "Genario Santos",
+  "titulo": "Ebook Licitação sem Medo: Venda para o Governo pelo Compras.gov.br",
+  "preco": "R$ 19,90",
+  "parcela": "à vista, ou parcelado no cartão",
+  "valor": 19.9,
+  "seo_titulo": "Como participar de licitação pelo Compras.gov.br | Afil",
+  "seo_desc": "Quer vender para o governo mas trava no edital e no Sicaf? Passo a passo para MEI e pequena empresa: cadastro, proposta, lances e habilitação.",
+  "h1": "E-book Completo: <span>Licitação sem Medo pelo Compras.gov.br</span> — Guia Prático",
+  "lead": "Quer vender para o governo, mas trava no edital, no cadastro do Sicaf e na hora dos lances? Siga o caminho na ordem em que ele acontece, do cadastro gratuito à habilitação, feito a partir do manual oficial do fornecedor.",
+  "cta": "Comprar agora",
+  "link": "https://pay.kiwify.com.br/VpM7LvV",
+  "img": "img/ebook-licitacao-card.webp?v=1",
+  "hero": "https://afillink.com.br/img/ebook-licitacao-hero.jpg?v=1",
+  "foto2": "https://afillink.com.br/img/ebook-licitacao-paginas.jpg?v=1",
+  "alt_hero": "Capa e páginas do ebook Licitação sem Medo pelo Compras.gov.br",
+  "alt_foto2": "Páginas do ebook com a sessão de lances e o cadastro no Sicaf",
+  "legenda": "Do cadastro no Sicaf à habilitação, com os modos de disputa, prazos e checklists.",
+  "h2_dor": "Quer vender para o governo, mas o edital parece escrito para afastar quem é pequeno?",
+  "seo_texto": "Se você procura como participar de licitação pelo Compras.gov.br, como se cadastrar no Sicaf, como achar editais no PNCP, como cadastrar proposta no pregão eletrônico ou como funciona a dispensa eletrônica para MEI, este ebook mostra o passo a passo na ordem em que acontece, com os modos de disputa aberto e aberto e fechado, os prazos de habilitação e recurso da IN 73/2022, os valores de dispensa de 2026 e os 15 erros que mais eliminam iniciantes.",
+  "dores": [
+   [
+    "Edital confuso",
+    "Dezenas de páginas, anexos e termos como UASG, Sicaf e habilitação."
+   ],
+   [
+    "Medo de ser desclassificado",
+    "Um campo errado na proposta ou uma certidão vencida e a compra vai embora."
+   ],
+   [
+    "Lances no susto",
+    "A disputa é rápida e você acaba ganhando com um preço que não paga a conta."
+   ],
+   [
+    "Não sabe por onde começar",
+    "Pregão, dispensa, concorrência: qual é a porta de entrada para quem é pequeno?"
+   ]
+  ],
+  "aprende": [
+   [
+    "Preparar e cadastrar",
+    [
+     "Conta gov.br e documentos",
+     "Sicaf nível a nível",
+     "Onde achar oportunidades no PNCP",
+     "Como ler o edital",
+     "Quanto cobrar sem perder dinheiro",
+     "Cadastrar a proposta"
+    ]
+   ],
+   [
+    "Disputar e entregar",
+    [
+     "Modos de disputa e regras do lance",
+     "Desempate e vantagens de ME, EPP e MEI",
+     "Proposta ajustada e habilitação",
+     "Prazos de recurso",
+     "Dispensa eletrônica",
+     "O que fazer depois de ganhar"
+    ]
+   ]
+  ],
+  "inclui": [
+   "Ebook em PDF com 28 páginas",
+   "Passo a passo do cadastro ao contrato",
+   "Os 15 erros que mais eliminam iniciantes",
+   "Checklists e plano de 30 dias",
+   "Fontes oficiais conferidas em dez/2026",
+   "Garantia de 7 dias"
+  ],
+  "quem": "Material para MEI, microempresa e pequena empresa que querem vender produtos ou serviços para órgãos públicos pelo Compras.gov.br. Escrito a partir do manual oficial do fornecedor, da Lei 14.133/2021 e da IN 73/2022, conferido em 22/12/2026. É um guia prático: não promete vitória em licitações e não substitui o edital nem a orientação de um advogado ou contador.",
+  "faq": [
+   [
+    "MEI pode participar de licitação?",
+    "Pode. MEI, microempresa e empresa de pequeno porte têm tratamento diferenciado pela Lei Complementar 123/2006, como o empate ficto e itens exclusivos, e o ebook explica cada um."
+   ],
+   [
+    "O cadastro no Sicaf é pago?",
+    "Não. O cadastro é gratuito e feito pelo próprio fornecedor na internet. O ebook mostra o passo a passo e alerta para sites que cobram."
+   ],
+   [
+    "Serve para prefeituras e estados?",
+    "O ebook trata do Compras.gov.br, usado pelo governo federal e por muitos estados e municípios. Outros órgãos usam portais próprios, e o edital sempre diz qual."
+   ],
+   [
+    "E se eu não gostar?",
+    "Você tem 7 dias de garantia para pedir o reembolso pela Kiwify."
+   ]
+  ],
+  "fim": "Prepare a sua empresa para a primeira disputa",
+  "busca": "como participar de licitação compras.gov.br sicaf cadastro pregão eletrônico dispensa eletrônica mei vender para o governo pncp edital",
+  "cor": "#1d2b4f",
+  "ac": "#f28c28",
+  "ac2": "#e2701a",
+  "rel": [
+   "ebook-servicos-com-ia-negocios-do-bairro",
+   "ebook-orcamento-rapido-com-ia"
+  ],
+  "filtro_preco": "R$ 19,90"
+ },
+ {
   "slug": "ebook-concurso-pm-sp-soldado-2027",
   "cat": "Concursos",
   "plat": "Kiwify",
