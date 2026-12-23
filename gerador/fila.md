@@ -111,3 +111,7 @@
 ## 23/12 manhã – rodada sem curso novo e sem teste (de novo na nuvem, sem o Chrome do Genario)
 - Sem navegador: nada publicado, pixel não conferido, Calheiro (XMupazdy) e Universo dos Penteados (KFXCQXL8) sem verificação.
 - Checkouts e afillink.com.br bloqueados pela rede da rodada e pela leitura de páginas (permissão não respondida). Nenhum link testado. Último teste OK: 21/12.
+
+## 23/12 tarde – rodada sem curso novo (na nuvem, sem o Chrome do Genario)
+- Sem navegador: nada publicado, pixel não conferido, Calheiro (XMupazdy) e Universo dos Penteados (KFXCQXL8) sem verificação.
+- Links testados por leitura de página (parte em cópia de 15 a 22/12): 50 checkouts abriram com o produto certo, nenhum aviso de indisponível/afiliado inválido. Não lidos: 2 Kiwify (aMmV33r, ZSLIxxh, limite de leitura) e 5 go.hotmart (Excel S92302552X, Violão D108818574U, Guitarra A108810747D, STC B74847263P, Manicure I51377236S – bloqueio da leitura automática). Home no ar OK.
