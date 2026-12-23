@@ -1,5 +1,108 @@
 [
  {
+  "slug": "ebook-como-tirar-ouro-de-placa-eletronica",
+  "cat": "Renda extra",
+  "plat": "Kiwify",
+  "produtor": "Genario Santos",
+  "titulo": "Ebook Ouro das Placas Eletrônicas: Rota Completa Sem Queima e Sem Cianeto",
+  "preco": "R$ 39,90",
+  "parcela": "à vista, ou parcelado no cartão",
+  "valor": 39.9,
+  "seo_titulo": "Como tirar ouro de placa eletrônica sem queimar | Afil",
+  "seo_desc": "Tem placas velhas paradas e não sabe se dá para tirar o ouro com segurança? Rota completa sem queima e sem cianeto, com contas reais e como vender.",
+  "h1": "E-book Completo: <span>Ouro das Placas Eletrônicas</span> — Rota Sem Queima e Sem Cianeto",
+  "lead": "Tem placas e sucata eletrônica paradas e não sabe se compensa tirar o ouro, nem como fazer isso sem se intoxicar ou levar multa? Veja a rota inteira, da triagem ao botão de ouro e ao cobre, com as contas de quando vale a pena.",
+  "cta": "Comprar agora",
+  "link": "https://pay.kiwify.com.br/Xf9vKO1",
+  "img": "img/ebook-ouro-placas-card.webp?v=1",
+  "hero": "https://afillink.com.br/img/ebook-ouro-placas-hero.jpg?v=1",
+  "foto2": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/caxULmNgMGhq7NDngh79/mcl6OlTvSpUDz0o5xDs9Y_ceee55958a07497d8eaef1a2554522bd_1798058105343_cb16fa6c.png",
+  "alt_hero": "Capa do ebook Ouro das Placas Eletrônicas com placa de circuito e botão de ouro",
+  "alt_foto2": "Técnica de jaleco e luvas separando pentes dourados e processadores com um botão de ouro na bancada",
+  "legenda": "Triagem por classe, moagem, gravidade, lingote, ataque com solução de bateria e água oxigenada, botão de ouro e cobre.",
+  "h2_dor": "Tem placa velha parada e não sabe se o ouro dela compensa?",
+  "seo_texto": "Se você procura como tirar ouro de placa eletrônica, quanto ouro tem em placa de celular e de computador, como recuperar ouro sem cianeto e sem mercúrio, por que não queimar placa, como usar solução de bateria e água oxigenada para separar o cobre, como fundir o botão de ouro com bórax ou quanto pagam pelo quilo de placa, este ebook mostra a rota completa com moagem e concentração por gravidade, as regras de segurança, o que a lei permite e as contas reais de quando vale a pena processar ou vender a sucata.",
+  "dores": [
+   [
+    "Não sabe quanto ouro tem",
+    "Ouve falar de ouro no celular velho, mas ninguém mostra o teor real."
+   ],
+   [
+    "Medo de se intoxicar",
+    "Vídeos ensinam a queimar placa e usar produtos perigosos sem proteção."
+   ],
+   [
+    "Medo da lei",
+    "Não sabe o que é permitido comprar, processar e vender."
+   ],
+   [
+    "Não sabe se compensa",
+    "Gastar com ácido, gás e tempo pode sair mais caro que vender a sucata."
+   ]
+  ],
+  "aprende": [
+   [
+    "Separar e concentrar",
+    [
+     "Onde está o ouro e quanto tem",
+     "Triagem das placas por classe",
+     "Rota curta com pentes dourados",
+     "Moagem e peneiramento",
+     "Concentração por gravidade",
+     "Lingote e laminação"
+    ]
+   ],
+   [
+    "Recuperar e vender",
+    [
+     "Ataque com solução de bateria e água oxigenada",
+     "Da lama ao botão de ouro",
+     "Recuperação do cobre",
+     "Descarte correto",
+     "Contas reais com números de 2026",
+     "Como e para quem vender"
+    ]
+   ]
+  ],
+  "inclui": [
+   "Ebook em PDF com 27 páginas",
+   "Fluxograma da rota completa",
+   "Tabela de insumos por kg de cobre",
+   "Lista de equipamentos recomendados",
+   "Checklist do primeiro lote",
+   "Garantia de 7 dias"
+  ],
+  "quem": "Material para quem tem sucata eletrônica, garimpeiros, recicladores, assistências técnicas e ferro-velhos que querem entender a recuperação de ouro e cobre de placas. Conferido em 23/12/2026 com estudos publicados e a legislação brasileira. É um guia educativo: não promete lucro, não usa cianeto nem mercúrio e não substitui a licença ambiental nem as normas de segurança.",
+  "faq": [
+   [
+    "Precisa de cianeto ou mercúrio?",
+    "Não. A rota usa moagem, gravidade, fusão com bórax e um ataque com solução de bateria e água oxigenada, produtos de venda livre no varejo."
+   ],
+   [
+    "O ouro sai puro?",
+    "Não. Sai um botão de ouro impuro, que é vendido para refinadora. O ebook explica por quê e como vender."
+   ],
+   [
+    "Dá lucro com poucas placas?",
+    "Com pouca placa comum, vender a sucata separada costuma pagar mais. O ebook mostra a conta e quando processar começa a valer."
+   ],
+   [
+    "E se eu não gostar?",
+    "Você tem 7 dias de garantia para pedir o reembolso pela Kiwify."
+   ]
+  ],
+  "fim": "Descubra quanto vale a sua sucata antes de vender",
+  "busca": "como tirar ouro de placa eletrônica recuperar ouro placa celular computador sem cianeto sem queimar sucata eletrônica cobre bórax renda extra",
+  "cor": "#12382a",
+  "ac": "#c8961e",
+  "ac2": "#a8740c",
+  "rel": [
+   "ebook-renda-extra-com-ia-depois-do-expediente",
+   "ebook-orcamento-rapido-com-ia"
+  ],
+  "filtro_preco": "R$ 39,90"
+ },
+ {
   "slug": "ebook-licitacao-compras-gov-br",
   "cat": "Carreira",
   "plat": "Kiwify",
