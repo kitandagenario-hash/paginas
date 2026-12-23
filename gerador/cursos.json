@@ -108,9 +108,9 @@
   "plat": "Kiwify",
   "produtor": "Genario Santos",
   "titulo": "Ebook Concurso PM SP Soldado 2027: Plano de 9 Semanas até a Prova",
-  "preco": "R$ 19,90",
+  "preco": "R$ 49,90",
   "parcela": "à vista, ou parcelado no cartão",
-  "valor": 19.9,
+  "valor": 49.9,
   "seo_titulo": "Concurso PM SP Soldado 2027: plano de estudos | Afil",
   "seo_desc": "Prova da PM SP em 28/02/2027 e pouco tempo? Plano de 9 semanas: onde estão os pontos, a redação de 40 pontos, os índices do TAF e o que estudar primeiro.",
   "h1": "E-book Completo: <span>Concurso PM SP Soldado 2027</span> — Guia Prático",
@@ -207,7 +207,7 @@
    "ebook-concurso-banco-do-brasil-2027",
    "ebook-concurso-receita-federal-2027"
   ],
-  "filtro_preco": "R$ 19,90"
+  "filtro_preco": "R$ 49,90"
  },
  {
   "slug": "ebook-exame-oab-1a-fase-2027",
