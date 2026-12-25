@@ -136,6 +136,8 @@ def indice(artigos, cursos, head_t, tail_t):
 
 def gerar_todos():
     cursos, artigos, head_t, tail_t = carregar()
+    import regra_seo
+    regra_seo.checar_todos(artigos, [])
     for a in artigos:
         assert len(a['seo_titulo']) <= 62 and len(a['seo_desc']) <= 158, ('título ou descrição longos', a['slug'])
         assert a['produto'] in cursos, ('produto não existe', a['slug'])

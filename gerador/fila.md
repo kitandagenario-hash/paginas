@@ -1,6 +1,13 @@
 # Fila da Afil (rodadas automáticas)
 
 ## Regras de toda rodada
+- REGRA DE SEO OBRIGATÓRIA (Genario, 25/12; vale para curso, ebook, artigo e prateleira; o gerar.py PARA se quebrar, ver gerador/regra_seo.py):
+  1. A mesma frase de busca, idêntica, no link (slug), no título, no H1 e na descrição. Cada ficha tem o campo "frase"; o slug é a frase sem acento, com hífens.
+  2. Título = frase + ": " + complemento que diz qual pergunta a página responde + " | Afil" (até 62 caracteres). Ex.: "Unha de gel descolando: causas e como evitar | Afil".
+  3. Descrição (até 158) e 1º parágrafo do artigo ("lead") começam pela frase e já dão a resposta direta, sem abrir com outra pergunta. Ex.: "Unha de gel descolando é quase sempre falha na preparação: cutícula na placa, oleosidade ou gel encostado na pele. Saiba como evitar." Artigo guarda a resposta no campo "resposta".
+  4. Páginas de venda, ebooks e artigos não podem ter títulos parecidos entre si: quando dois disputam o mesmo termo, um usa um termo parecido que também tenha busca.
+  5. A frase é escolhida no Google Trends (a mais buscada) e conferida na busca do Google (o que ele põe em negrito é a resposta esperada). Todo assunto novo ganha ebook e artigo.
+  6. Página que já tem impressões no Search Console mantém o link; endereço trocado sempre ganha página de redirecionamento que passa ?parâmetros (anúncios continuam funcionando).
 - Links internos sempre limpos, sem ?utm_ (vitrine, relacionados, entre páginas). Cada curso novo precisa de seo_titulo (até 60 caracteres, palavra-chave + dor), seo_desc (até 155), h2_dor e seo_texto (termos que a pessoa digita no Google, em frase natural) no cursos.json. Endereços novos de 14/12: /curso-ar-condicionado-automotivo/, /curso-alongamento-de-unhas/, /curso-mecanica-industrial/ (os antigos só redirecionam; não subir cópia velha por cima).
 - Título, descrição e link (slug) sempre otimizados para busca e escritos a partir da DOR do cliente ("rolo para dor nas costas", não "rolo para exercícios").
 - Só usar no site o que está na página do produtor (módulos, bônus, preço, garantia). Nada de depoimento, nota ou número inventado; números do produtor vão como "o produtor informa".

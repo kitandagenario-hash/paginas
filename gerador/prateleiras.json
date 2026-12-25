@@ -1,9 +1,9 @@
 [
  {
-  "slug": "cursos-para-renda-extra",
-  "seo_titulo": "Cursos Online para Renda Extra: Aprenda uma Profissão | Afil",
-  "seo_desc": "Salário não fecha o mês? Cursos online de profissões para fazer por conta: eletricista, drywall, barbeiro, sobrancelhas, limpeza de pele, celular e mais.",
-  "h1": "O salário <span>não fecha o mês</span>?",
+  "slug": "curso-profissionalizante",
+  "seo_titulo": "Curso profissionalizante: aprenda uma profissão | Afil",
+  "seo_desc": "Curso profissionalizante online para ter renda extra: eletricista, drywall, barbeiro, sobrancelhas, limpeza de pele, celular e mais, com garantia de 7 dias.",
+  "h1": "Curso profissionalizante: <span>uma profissão para a renda extra</span>",
   "lead": "Uma profissão que você faz com as mãos pode virar renda extra nas horas vagas. Separamos cursos online de serviços que têm procura todo dia, do mais barato ao mais completo.",
   "texto": "Escolha pela dor que você quer resolver: casa (elétrica, drywall), beleza (sobrancelhas, unhas, barbearia, limpeza de pele) ou conserto (celular, máquina de costura, ar-condicionado, motos). Cada curso abre a página com o conteúdo, o preço e a garantia de 7 dias da plataforma.",
   "cursos": [
@@ -31,13 +31,14 @@
   ],
   "cor": "#14202b",
   "ac": "#f28c00",
-  "ac2": "#d97800"
+  "ac2": "#d97800",
+  "frase": "curso profissionalizante"
  },
  {
   "slug": "cursos-de-beleza-para-trabalhar-em-casa",
-  "seo_titulo": "Cursos de Beleza para Trabalhar em Casa com Certificado | Afil",
-  "seo_desc": "Quer atender em casa e fazer seus horários? Cursos online de sobrancelhas, unhas, manicure, limpeza de pele, maquiagem e barbearia, a partir de R$ 39,90.",
-  "h1": "Quer atender <span>em casa</span> e fazer seus horários?",
+  "seo_titulo": "Cursos de beleza para trabalhar em casa: no seu horário | Afil",
+  "seo_desc": "Quer atender em casa e fazer seus horários? Cursos de beleza para trabalhar em casa: sobrancelhas, unhas, limpeza de pele, maquiagem e barbearia.",
+  "h1": "Cursos de beleza para trabalhar em casa <span>e fazer seus horários</span>",
   "lead": "Cursos de beleza para começar com estrutura simples: sobrancelhas, unhas, limpeza de pele, maquiagem e barbearia.",
   "texto": "Os cursos mais baratos começam em R$ 39,90. Confira em cada página o que vem na inscrição, como certificado e acesso vitalício, conforme informado pelo produtor.",
   "cursos": [
@@ -55,13 +56,14 @@
   ],
   "cor": "#3b1d2c",
   "ac": "#ff8fb3",
-  "ac2": "#f06d97"
+  "ac2": "#f06d97",
+  "frase": "cursos de beleza para trabalhar em casa"
  },
  {
   "slug": "cursos-de-construcao-civil-online",
-  "seo_titulo": "Cursos de Construção Civil Online: Elétrica e Drywall | Afil",
-  "seo_desc": "Cansado de ganhar pouco como ajudante? Cursos online de eletricista residencial, instalador de energia solar, drywall e forro de drywall, a partir de R$ 38.",
-  "h1": "Cansado de ganhar pouco <span>como ajudante</span>?",
+  "seo_titulo": "Cursos de construção civil online: elétrica e drywall | Afil",
+  "seo_desc": "Cansado de ganhar pouco como ajudante? Veja os cursos de construção civil online de eletricista residencial, energia solar, drywall e forro, desde R$ 38.",
+  "h1": "Cursos de construção civil online: <span>cansado de ser ajudante?</span>",
   "lead": "Aprenda um serviço de obra que você pode cobrar sozinho: elétrica residencial, energia solar, drywall e forro.",
   "texto": "Comece pelo que tem mais procura na sua região. Elétrica residencial é a base para quem quer depois trabalhar com energia solar; drywall e forro atendem reformas de casa e comércio.",
   "cursos": [
@@ -73,13 +75,14 @@
   ],
   "cor": "#1c1917",
   "ac": "#facc15",
-  "ac2": "#eab308"
+  "ac2": "#eab308",
+  "frase": "cursos de construção civil online"
  },
  {
   "slug": "cursos-de-ingles-para-destravar-a-fala",
-  "seo_titulo": "Curso de Inglês Online para Destravar a Conversação | Afil",
-  "seo_desc": "Entende inglês mas trava na hora de falar? Compare cursos online de inglês com aulas práticas, conversação ao vivo e preço à vista ou parcelado.",
-  "h1": "Entende inglês mas <span>trava na hora de falar</span>?",
+  "seo_titulo": "Cursos de inglês para destravar a fala: compare opções | Afil",
+  "seo_desc": "Entende inglês mas trava na hora de falar? Compare cursos de inglês para destravar a fala, com aulas práticas, situações reais e conversação ao vivo.",
+  "h1": "Cursos de inglês para destravar a fala: <span>trava na hora de falar?</span>",
   "lead": "Cursos de inglês focados em fala e situações reais, do básico ao avançado.",
   "texto": "O Método Talkers tem plano anual e grupo com professor; o Starway to Fluency usa filmes, séries e conversação ao vivo quinzenal. Veja os detalhes de cada um antes de escolher.",
   "cursos": [
@@ -88,13 +91,14 @@
   ],
   "cor": "#1e3a8a",
   "ac": "#fb923c",
-  "ac2": "#f97316"
+  "ac2": "#f97316",
+  "frase": "cursos de inglês para destravar a fala"
  },
  {
   "slug": "cursos-baratos-com-certificado",
-  "seo_titulo": "Cursos Online Baratos com Certificado (até R$ 50) | Afil",
-  "seo_desc": "Quer aprender uma profissão gastando pouco? Cursos online até R$ 50: eletricista, instalador solar, barbeiro, sobrancelhas, limpeza de pele e unhas.",
-  "h1": "Quer aprender uma profissão <span>gastando pouco</span>?",
+  "seo_titulo": "Cursos baratos com certificado: até R$ 50 | Afil",
+  "seo_desc": "Quer aprender uma profissão gastando pouco? Cursos baratos com certificado, até R$ 50: eletricista, barbeiro, sobrancelhas, limpeza de pele, unhas e mais.",
+  "h1": "Cursos baratos com certificado: <span>aprenda uma profissão gastando pouco</span>",
   "lead": "Cursos online de até R$ 50 para começar sem pesar no bolso, com garantia de 7 dias da plataforma.",
   "texto": "Todos os cursos desta lista custam até R$ 50 na data da publicação. O certificado e o que vem na inscrição estão descritos na página de cada curso, conforme informado pelo produtor.",
   "cursos": [
@@ -110,23 +114,25 @@
   ],
   "cor": "#0f2a1d",
   "ac": "#4ade80",
-  "ac2": "#22c55e"
+  "ac2": "#22c55e",
+  "frase": "cursos baratos com certificado"
  },
  {
-  "slug": "concursos-publicos",
-  "seo_titulo": "Concursos Públicos 2027: Planos de Estudo e Datas | Afil",
-  "seo_desc": "Vai prestar OAB, PM SP, Banco do Brasil ou Receita Federal em 2027? Planos de estudo com o peso de cada matéria e as datas conferidas nos editais.",
-  "h1": "Quer passar em um concurso e <span>não sabe por onde começar</span>?",
+  "slug": "apostilas-para-concurso",
+  "seo_titulo": "Apostilas para concurso: planos de estudo 2027 | Afil",
+  "seo_desc": "Apostilas para concurso 2027 da OAB, PM SP, Banco do Brasil e Receita Federal, com o peso de cada matéria, as datas do edital e um plano por semana.",
+  "h1": "Apostilas para concurso: <span>o que estudar primeiro</span>",
   "lead": "Planos de estudo diretos ao ponto para os concursos de 2027: onde estão os pontos, o que estudar primeiro e um cronograma semana a semana até a prova.",
   "texto": "Escolha pelo concurso que você vai prestar. Cada guia mostra as datas, o peso de cada matéria, as regras que eliminam e um plano de estudos, com os dados conferidos no edital ou nas notícias oficiais. Para ver todas as datas de 2027, leia o calendário de concursos públicos 2027 na seção Dicas.",
   "cursos": [
-   "ebook-concurso-pm-sp-soldado-2027",
-   "ebook-exame-oab-1a-fase-2027",
-   "ebook-concurso-receita-federal-2027",
-   "ebook-concurso-banco-do-brasil-2027"
+   "concurso-pm-sp",
+   "prova-oab-2027",
+   "concurso-da-receita-federal",
+   "concurso-para-banco-do-brasil"
   ],
   "cor": "#132a4a",
   "ac": "#f2b705",
-  "ac2": "#d9a404"
+  "ac2": "#d9a404",
+  "frase": "apostilas para concurso"
  }
 ]

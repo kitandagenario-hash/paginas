@@ -77,7 +77,7 @@ def preco_destaque(c):
 
 def pagina(c):
     url = SITE + c['slug'] + '/'
-    link = c['link'] + ('&' if '?' in c['link'] else '?') + 'src=' + c['slug'][:20]
+    link = c['link'] + ('&' if '?' in c['link'] else '?') + 'src=' + c.get('src', c['slug'][:20])
     imgs = ([x for x in (c.get('hero'), c.get('foto2')) if x] or abs_img(c.get('img', '')))
     if eh_ebook(c):
         # ebook próprio: Product (dados de produto para a busca do Google)
@@ -263,6 +263,10 @@ if __name__ == '__main__':
         for s_ in faltam:
             print('  -', s_)
         sys.exit(1)
+    # Regra de SEO (25/12): frase idêntica no link, título, H1 e descrição; sem frases repetidas. Ver regra_seo.py.
+    import regra_seo
+    _pp = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'prateleiras.json')
+    regra_seo.checar_todos(artigos, cursos + (json.load(open(_pp, encoding='utf-8')) if os.path.exists(_pp) else []))
     n = 0
     for c in cursos:
         if not c.get('manual'):

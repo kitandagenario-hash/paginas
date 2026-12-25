@@ -50,5 +50,7 @@ def pagina(p):
 
 
 if __name__ == '__main__':
+    import regra_seo
+    regra_seo.checar_todos([], prats)
     for p in prats:
         print(p['slug'], pagina(p), 'cursos')
