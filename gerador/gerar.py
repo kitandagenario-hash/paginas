@@ -140,6 +140,11 @@ def pagina(c):
     t = tail_t.replace('{{PRODUTOR}}', e(c['produtor'])).replace('{{PLAT}}', plat).replace('{{SLUG}}', c['slug']).replace('{{VAL}}', str(c['valor']))
     os.makedirs(os.path.join(RAIZ, c['slug']), exist_ok=True)
     open(os.path.join(RAIZ, c['slug'], 'index.html'), 'w', encoding='utf-8').write(h + corpo + rel + rel_dicas + t)
+    # Endereço antigo (link trocado pela regra de SEO): página completa, com canonical para o novo,
+    # porque pode estar em anúncio. Fica fora do sitemap.
+    if c.get('antigo'):
+        os.makedirs(os.path.join(RAIZ, c['antigo']), exist_ok=True)
+        open(os.path.join(RAIZ, c['antigo'], 'index.html'), 'w', encoding='utf-8').write(h + corpo + rel + rel_dicas + t)
 
 
 HOME_FOTO = 'https://cdn.openart.ai/openart-ai/production/2026-12/create-image/caxULmNgMGhq7NDngh79/image_1797217908542_06284795_1797217908778_96d6a103.png'

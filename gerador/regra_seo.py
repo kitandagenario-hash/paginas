@@ -36,9 +36,17 @@ def checar(item, artigo=False):
     if nf not in norm(d): erros.append(f'{s}: descrição sem a frase')
     if len(d) > 158: erros.append(f'{s}: descrição com mais de 158 caracteres')
     if nf not in norm(item.get('h1', '')): erros.append(f'{s}: H1 sem a frase')
-    if artigo:
-        if not norm(d).startswith(nf): erros.append(f'{s}: descrição do artigo não começa com a frase')
-        if not norm(item.get('lead', '')).startswith(nf): erros.append(f'{s}: 1º parágrafo não começa com a frase')
+    # Resposta direta: descrição e 1º parágrafo começam pela frase; a única pergunta permitida
+    # é a própria frase logo no início ("Quando é o Dia das Mães 2027? Domingo, 9 de maio..."), seguida da resposta.
+    for nome, txt in (('descrição', d), ('1º parágrafo', item.get('lead'))):
+        if txt is None:
+            if artigo: erros.append(f'{s}: falta o 1º parágrafo')
+            continue
+        if not norm(txt).startswith(nf): erros.append(f'{s}: {nome} não começa com a frase')
+        partes = [p for p in re.split(r'(?<=[.!?])\s+', txt.strip()) if p]
+        for k, p in enumerate(partes):
+            if p.endswith('?') and not (k == 0 and len(partes) > 1):
+                erros.append(f'{s}: {nome} pergunta sem responder ("{p[:40]}")')
     return erros
 
 def checar_todos(itens_artigo, outros):
