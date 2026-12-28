@@ -11,6 +11,15 @@
   "capa": "curso-ar-condicionado-automotivo"
  },
  {
+  "id": "garimpo",
+  "nome": "Garimpo e Ouro",
+  "desc": "Regulagem de calha e recuperação de ouro fino, com estudo de campo e planilha.",
+  "cats": [
+   "Garimpo"
+  ],
+  "capa": "calha-concentradora-de-ouro"
+ },
+ {
   "id": "concursos",
   "nome": "Concursos Públicos",
   "desc": "Planos de estudo para OAB, PM SP, Banco do Brasil e Receita Federal, com datas conferidas nos editais.",
