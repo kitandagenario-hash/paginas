@@ -162,3 +162,7 @@
 ## 01/01 manhã – rodada sem curso novo e sem teste (na nuvem, sem o Chrome do Genario)
 - Sem navegador: nada publicado, pixel não conferido, Calheiro (XMupazdy) e Universo dos Penteados (KFXCQXL8) sem verificação.
 - Checkouts (pay.kiwify, pay/go.hotmart) e afillink.com.br bloqueados pela rede da rodada (proxy 403) e pela leitura de páginas (permissão não respondida). Nenhum link testado. Último teste OK: 31/12 tarde.
+
+## 01/01 tarde – rodada sem curso novo e sem teste (na nuvem, sem o Chrome do Genario)
+- Sem navegador: nada publicado, pixel não conferido, Calheiro (XMupazdy) e Universo dos Penteados (KFXCQXL8) sem verificação.
+- Checkouts (pay.kiwify, pay/go.hotmart) e afillink.com.br bloqueados pela rede da rodada (proxy 403) e pela leitura de páginas (permissão não respondida). Nenhum link testado. Último teste OK: 31/12 tarde.
