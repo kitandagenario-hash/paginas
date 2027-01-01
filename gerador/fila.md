@@ -158,3 +158,7 @@
 ## 31/12 tarde – rodada sem curso novo (na nuvem, sem o Chrome do Genario)
 - Sem navegador: nada publicado, pixel não conferido, Calheiro (XMupazdy) e Universo dos Penteados (KFXCQXL8) sem verificação.
 - Links testados por leitura de página (parte em cópia de 15 a 23/12): 50 checkouts (Kiwify e pay.hotmart) abriram com o produto certo, nenhum aviso de indisponível/afiliado inválido. go.hotmart: Office (B90067358R) redireciona ao checkout (302); os outros 7 bloqueados para leitura automática. Home no ar com 61 cursos. Nenhum link quebrado.
+
+## 01/01 manhã – rodada sem curso novo e sem teste (na nuvem, sem o Chrome do Genario)
+- Sem navegador: nada publicado, pixel não conferido, Calheiro (XMupazdy) e Universo dos Penteados (KFXCQXL8) sem verificação.
+- Checkouts (pay.kiwify, pay/go.hotmart) e afillink.com.br bloqueados pela rede da rodada (proxy 403) e pela leitura de páginas (permissão não respondida). Nenhum link testado. Último teste OK: 31/12 tarde.
